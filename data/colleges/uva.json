@@ -4,8 +4,9 @@
  "short": "UVA",
  "state": "VA",
  "groups": [
-  "rhs",
-  "national"
+  "dmv",
+  "national",
+  "rhs"
  ],
  "type": "Public university",
  "checked": "2026-12-21",

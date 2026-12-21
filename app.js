@@ -27,7 +27,7 @@
   const LANGS = ["Arabic","Chinese","French","German","Hindi","Italian","Japanese","Korean","Portuguese","Russian","Spanish"];
   const IB_LANGS = [];
   LANGS.forEach(l => { IB_LANGS.push(l + " A", l + " B", l + " ab initio"); });
-  const GROUPS = [["all","All"],["md","Maryland"],["rhs","Where RHS students go"],["njny","NJ / NY"],["national","National"]];
+  const GROUPS = [["all","All"],["md","Maryland"],["dmv","DC / VA"],["rhs","Where RHS students go"],["njny","NJ / NY"],["national","National"]];
 
   const $ = s => document.querySelector(s);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
