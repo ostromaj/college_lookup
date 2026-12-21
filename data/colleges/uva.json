@@ -1,0 +1,674 @@
+{
+ "id": "uva",
+ "name": "University of Virginia",
+ "short": "UVA",
+ "state": "VA",
+ "groups": [
+  "rhs",
+  "national"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "From UVA's Undergraduate Record 2026–2027.",
+ "sources": [
+  {
+   "label": "UVA Undergraduate Record 2026–27: Advanced Examinations (AP & IB tables)",
+   "url": "https://records.ureg.virginia.edu/content.php?catoid=72&navoid=6694"
+  },
+  {
+   "label": "UVA College: Test Credit",
+   "url": "https://college.as.virginia.edu/ap-credit"
+  }
+ ],
+ "policy": [
+  "Most AP exams need a 4 or 5 at UVA. A 3 earns credit only in CS Principles and Psychology.",
+  "No credit for AP Human Geography, AP Precalculus, AP Research or AP Seminar (not on UVA's list).",
+  "Credits ending in 'T' (e.g. HIST 1000T) are elective credits: they count toward 120 credits but don't satisfy specific requirements like the writing or language requirement.",
+  "If you take a UVA course you already have exam credit for, the exam credit is deleted.",
+  "Engineering students get different math and physics awards (noted in the rows).",
+  "Send scores with UVA code 5820. At least half of your degree credits must be earned at UVA."
+ ],
+ "ibDiploma": "UVA gives credit per HL exam only. No extra credit for the full Diploma.",
+ "ibNote": "Credit is for Higher Level exams with 5, 6 or 7 (CS SL is the one SL exception listed). Lower HL scores may still help placement, but no credit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "AAS 1000T (elective)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "ARTS 1000T (elective)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "ARTS 1000T (elective)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "ARTS 1000T (elective)"
+   ]
+  ],
+  "Art History": [
+   [
+    "4",
+    3,
+    "ARTH 1000T (elective)"
+   ],
+   [
+    "5",
+    4,
+    "ARTH 1051"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    6,
+    "BIOL 1000T (elective)"
+   ],
+   [
+    "5",
+    8,
+    "BIOL 2100 + BIOL 2200"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    6,
+    "CHEM 1410 + 1420 (no lab credit)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4",
+    4,
+    "CHIN 2010"
+   ],
+   [
+    "5",
+    8,
+    "CHIN 2010 + CHIN 2020"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CS 1110 (see Record footnote)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CS 1010"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4",
+    3,
+    "ECON 1000T (elective)"
+   ],
+   [
+    "5",
+    3,
+    "ECON 2010"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4",
+    3,
+    "ECON 1000T (elective)"
+   ],
+   [
+    "5",
+    3,
+    "ECON 2020"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "ENWR 1000T (elective)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 1000T (elective)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "EVSC 1010"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    0,
+    "Exemption from FREN 2020 (no credit)"
+   ],
+   [
+    "4-5",
+    3,
+    "Exemption from FREN 2020 + FREN 3031"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    3,
+    "GERM 2010"
+   ],
+   [
+    "5",
+    6,
+    "GERM 2010 + GERM 2020"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PLAP 1000T (elective)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PLCP 1000T (elective)"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HIST 1000T (elective)"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST 1000T (elective)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST 1000T (elective)"
+   ]
+  ],
+  "Human Geography": [],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    6,
+    "ITAL 2010 + 2020"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "Exemption from JAPN 2020 + JAPN 1000T"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "Exemption from LATI 2010 & 2020 + LATI 3000T"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 1310 (Engineering: score 5 = APMA 1090, 3 cr)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 1310 + 1320 (Engineering: 4 = APMA 1090; 5 = APMA 1090 + APMA 1110, 7 cr)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "MUSI 2000T (elective)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    3,
+    "PHYS 1000T (College & Architecture); Engineering: PHYS 1429, 1 cr"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    3,
+    "PHYS 1000T (College & Architecture); Engineering: PHYS 2419, 1 cr"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    3,
+    "PHYS 1425"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    3,
+    "PHYS 2415"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 1010"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 2010 + 2020"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 2010 + 2020"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4",
+    3,
+    "STAT 1120 (College)"
+   ],
+   [
+    "5",
+    4,
+    "STAT 2120 (College)"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic B": {
+   "HL": [
+    [
+     "5-6",
+     0,
+     "Exemption only, no credit"
+    ],
+    [
+     "7",
+     null,
+     "3000-level course set by dept."
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-6",
+     0,
+     "No credit"
+    ],
+    [
+     "7",
+     3,
+     "ARTS 1000T (listed as Art/Design)"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "BIOL 2100 + BIOL 2200"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "COMM 1800"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CHEM 1410 + 1420"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CS 1010"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     3,
+     "CS 1110"
+    ],
+    [
+     "6-7",
+     7,
+     "CS 1110 + CS 2100"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECON 2010 + 2020"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 1000T (elective)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 1000T (elective)"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "EVSC 1000T (elective)"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "FREN 2010 + 2020"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "FREN 2010 (placement into FREN 2020)"
+    ],
+    [
+     "7",
+     6,
+     "FREN 2010 + FREN 2020"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GERM 2010 + 2020"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "GERM 2010"
+    ],
+    [
+     "7",
+     6,
+     "GERM 2010 + 2020"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "EVSC 1000T (elective)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "6",
+     3,
+     "HIST 2000T (elective)"
+    ],
+    [
+     "7",
+     6,
+     "HIST 2000T (elective)"
+    ]
+   ]
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ITAL 2010 + 2020"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Confer with Italian placement coordinator"
+    ]
+   ]
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Confer with Asian language placement coordinator"
+    ]
+   ]
+  },
+  "Chinese (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Confer with foreign language coordinator"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "LATI 2020"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MATH 1310, 2000T as listed (UVA's 'Mathematics' HL row has a footnote — confirm which IB math course it covers). Engineering: APMA 1090"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Same 'Mathematics' HL row as AA — footnoted in UVA's Record; confirm it applies to AI HL"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Confer with Music undergraduate director"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "PHIL 1000T (elective)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PHYS 2010 + 2020"
+    ]
+   ]
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PORT 1110 + 2120"
+    ]
+   ]
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "5-6",
+     4,
+     "PORT 1110"
+    ],
+    [
+     "7",
+     8,
+     "PORT 1110 + 2120"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSYC 1010"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 1010"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "SPAN 2010, 2020, 3010 (as listed)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "SPAN 2010"
+    ],
+    [
+     "7",
+     6,
+     "SPAN 2010 + 2020"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4",
+     3,
+     "DRAM 1010 (as listed: score 4)"
+    ]
+   ]
+  }
+ }
+}

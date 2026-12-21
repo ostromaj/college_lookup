@@ -1,0 +1,1158 @@
+{
+ "id": "umd",
+ "name": "University of Maryland, College Park",
+ "short": "UMD",
+ "state": "MD",
+ "groups": [
+  "md",
+  "rhs"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "AP chart covers exams taken May 2023 – May 2026. IB chart covers exams Nov 2023 – May 2026. UMD uses the chart for the year you took the exam; check for a newer chart if you test in 2027 or later.",
+ "sources": [
+  {
+   "label": "UMD Prior Learning Credit page (all charts)",
+   "url": "https://registrar.umd.edu/transfer-credit/prior-learning-credit"
+  },
+  {
+   "label": "AP chart, exams May 2023–2026 (PDF)",
+   "url": "https://registrar.umd.edu/sites/default/files/2023-03/ap-gen-ed.pdf"
+  },
+  {
+   "label": "IB chart, exams Nov 2023–May 2026 (PDF)",
+   "url": "https://registrar.umd.edu/sites/default/files/2024-07/ib-gen-ed-may-2024.pdf"
+  }
+ ],
+ "policy": [
+  "Scores must be sent directly from College Board (UMD code 5814) or IB.",
+  "Max 60 credits of prior learning credit (AP, IB, A-Level, CLEP combined).",
+  "No credit for exams repeated or taken after starting at UMD.",
+  "If you take the matching UMD course, the exam credit is removed (no double credit).",
+  "\"Lower Level Elective\" credit counts toward the 120 credits to graduate but doesn't satisfy a specific major or gen-ed requirement.",
+  "Calculus: credit for AB or BC, not both."
+ ],
+ "ibDiploma": "UMD's chart awards credit per exam. It does not list extra credit for earning the full IB Diploma.",
+ "ibNote": "UMD gives credit for some Standard Level (SL) exams, not just HL. World-language rows cover all exam types (A, B, ab initio) unless noted.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "AASP 100"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ARTH 200 or ARTH 201"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ARTT 110"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ARTT 100"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective (option for portfolio review at 4-5)"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "Lab Science gen ed (DSNL)"
+   ],
+   [
+    "4-5",
+    8,
+    "BSCI 160/161 + BSCI 170/171"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 131 + CHEM 132"
+   ],
+   [
+    "5",
+    6,
+    "CHEM 131 + CHEM 132; CHEM 271"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    2,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "5",
+    4,
+    "CMSC 131"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3",
+    2,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    3,
+    "History/Social Science gen ed"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON 201"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    3,
+    "History/Social Science gen ed"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON 200"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "Academic Writing (FSAW) — first-year writing"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 278 + Lower Level Elective"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "Non-lab Science gen ed (DSNS)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    4,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    4,
+    "FREN 203"
+   ],
+   [
+    "5",
+    6,
+    "FREN 204 + Lower Level Elective"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3",
+    3,
+    "History/Social Science gen ed"
+   ],
+   [
+    "4-5",
+    3,
+    "GEOG 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    4,
+    "GERS 203"
+   ],
+   [
+    "5",
+    7,
+    "GERS 203 + GERS 204"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    3,
+    "History/Social Science gen ed"
+   ],
+   [
+    "4-5",
+    3,
+    "GVPT 170"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GVPT 280"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    3,
+    "HIST 200 or HIST 201"
+   ],
+   [
+    "5",
+    6,
+    "HIST 200 + HIST 201"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    3,
+    "HIST 113"
+   ],
+   [
+    "5",
+    6,
+    "HIST 112 + HIST 113"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    4,
+    "ITAL 103 (placement into ITAL 203)"
+   ],
+   [
+    "4",
+    4,
+    "ITAL 203 (placement into ITAL 204)"
+   ],
+   [
+    "5",
+    3,
+    "ITAL 204 (placement into ITAL 207)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "LATN 201"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "MATH 115"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 140"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 140 + MATH 141"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUSC 140"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "Lab Science gen ed (DSNL)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 161 + PHYS 261"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "Lab Science gen ed (DSNL)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 260 + PHYS 271"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "Lab Science gen ed (DSNL)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 121"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "Lab Science gen ed (DSNL)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 122"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "PSYC 100"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4",
+    3,
+    "SPAN 204"
+   ],
+   [
+    "5",
+    6,
+    "SPAN 204 + Lower Level Elective"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-4",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "5",
+    6,
+    "SPAN 207 + Lower Level Elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "Lower Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "STAT 100"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Lower Level Elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic (any)": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Biology": {
+   "SL": [],
+   "HL": [
+    [
+     "5",
+     4,
+     "Lab Science gen ed (no direct course)"
+    ],
+    [
+     "6-7",
+     8,
+     "BSCI 160/161 + BSCI 170/171"
+    ]
+   ]
+  },
+  "Business Management": {
+   "SL": [
+    [
+     "4",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     3,
+     "BMGT 110"
+    ]
+   ],
+   "HL": [
+    [
+     "4",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     3,
+     "BMGT 110"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "SL": [
+    [
+     "5",
+     4,
+     "Lab Science gen ed (no direct course)"
+    ],
+    [
+     "6-7",
+     4,
+     "CHEM 131 + CHEM 132"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "CHEM 131 + CHEM 132"
+    ],
+    [
+     "6-7",
+     6,
+     "CHEM 131 + CHEM 132 + CHEM 271"
+    ]
+   ]
+  },
+  "Chinese (any)": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "SL": [],
+   "HL": [
+    [
+     "5",
+     2,
+     "Lower Level Elective"
+    ],
+    [
+     "6-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Dance": {
+   "SL": [
+    [
+     "4",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     3,
+     "DANC 200"
+    ]
+   ],
+   "HL": [
+    [
+     "4",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     3,
+     "DANC 200"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "SL": [],
+   "HL": [
+    [
+     "5",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "6-7",
+     3,
+     "ARCH 170"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective (listed as Information Technology in a Global Society)"
+    ]
+   ]
+  },
+  "Economics": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Social Science gen ed (no direct course)"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECON 200 + ECON 201"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "6-7",
+     3,
+     "Non-lab Science gen ed (DSNS)"
+    ]
+   ]
+  },
+  "Film": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CINE 280"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CINE 280"
+    ]
+   ]
+  },
+  "French (any)": {
+   "SL": [
+    [
+     "5",
+     4,
+     "FREN 203 or FREN 204"
+    ],
+    [
+     "6-7",
+     6,
+     "FREN 204 + FREN 211"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     6,
+     "FREN 204 + FREN 250"
+    ],
+    [
+     "6-7",
+     9,
+     "FREN 204 + FREN 211 + FREN 250"
+    ]
+   ]
+  },
+  "Geography": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GEOG 100"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GEOG 100"
+    ]
+   ]
+  },
+  "German (any)": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "GERS 203"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "GERS 203"
+    ],
+    [
+     "6-7",
+     7,
+     "GERS 203 + GERS 204"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Hindi (any)": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "History": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Social Science gen ed — or by region: Americas 5 = HIST 200 or 201, 6-7 = HIST 200 + 201 (6 cr); Europe 5 = HIST 112 or 113, 6-7 = both (6 cr); Africa 5 = HIST 122 or 123, 6-7 = both (6 cr)"
+    ]
+   ]
+  },
+  "Italian (any)": {
+   "SL": [
+    [
+     "5",
+     4,
+     "ITAL 203"
+    ],
+    [
+     "6-7",
+     6,
+     "ITAL 204 + ITAL 211"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     6,
+     "ITAL 204 + ITAL 251"
+    ],
+    [
+     "6-7",
+     9,
+     "ITAL 204 + ITAL 211 + ITAL 251"
+    ]
+   ]
+  },
+  "Japanese (any)": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Korean (any)": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Latin": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LATN 201"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LATN 201"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "SL": [],
+   "HL": [
+    [
+     "4",
+     4,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     7,
+     "MATH 140 + STAT 100"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "SL": [],
+   "HL": [
+    [
+     "4",
+     4,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     7,
+     "MATH 140 + STAT 100"
+    ]
+   ]
+  },
+  "Music": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUSC 130"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUSC 130"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PHIL 100"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHIL 100"
+    ]
+   ]
+  },
+  "Physics": {
+   "SL": [
+    [
+     "4-7",
+     4,
+     "Lab Science gen ed (no direct course)"
+    ]
+   ],
+   "HL": [
+    [
+     "4",
+     4,
+     "Lab Science gen ed (no direct course)"
+    ],
+    [
+     "5-7",
+     8,
+     "PHYS 121 + PHYS 122"
+    ]
+   ]
+  },
+  "Psychology": {
+   "SL": [
+    [
+     "5",
+     3,
+     "Social Science gen ed (no direct course)"
+    ],
+    [
+     "6-7",
+     3,
+     "PSYC 100"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     3,
+     "Social Science gen ed (no direct course)"
+    ],
+    [
+     "6-7",
+     3,
+     "PSYC 100"
+    ]
+   ]
+  },
+  "Russian (any)": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ANTH 260"
+    ]
+   ],
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ANTH 260"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "SL": [
+    [
+     "5",
+     4,
+     "SPAN 203"
+    ],
+    [
+     "6-7",
+     6,
+     "SPAN 204 + SPAN 207"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     6,
+     "SPAN 204 + SPAN 207"
+    ],
+    [
+     "6-7",
+     9,
+     "SPAN 204 + SPAN 207 + SPAN 221"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Theatre": {
+   "SL": [
+    [
+     "4",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     3,
+     "THET 110"
+    ]
+   ],
+   "HL": [
+    [
+     "4",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "5-7",
+     3,
+     "THET 110"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "SL": [],
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ARTT 100 + ARTT 150"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5",
+     3,
+     "Lower Level Elective"
+    ],
+    [
+     "6-7",
+     3,
+     "Humanities gen ed (no direct course)"
+    ]
+   ]
+  }
+ }
+}

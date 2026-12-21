@@ -1,0 +1,1044 @@
+{
+ "id": "salisbury",
+ "name": "Salisbury University",
+ "short": "Salisbury",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "AP table last updated Oct 2022 with columns for courses granted after Fall 2024 (used here). IB table: 'Fall 2024 and beyond' column.",
+ "sources": [
+  {
+   "label": "SU Registrar: Transfer & Test Credit (AP, IB tables)",
+   "url": "https://www.salisbury.edu/administration/academic-affairs/registrar/transfer-credit/"
+  },
+  {
+   "label": "SU Admissions: Credit by Exam",
+   "url": "https://www.salisbury.edu/admissions/first-year-students/credit-by-exam.aspx"
+  }
+ ],
+ "policy": [
+  "AP scores of 3, 4 or 5 earn credit (SU College Board code 5403).",
+  "Max 60 credits by examination toward a bachelor's degree.",
+  "Credit by exam can count toward gen ed, major and minor requirements with approval.",
+  "Codes like HOS, HE, SC, QA are SU general-education categories — credit counts toward gen ed rather than a specific course.",
+  "No AP credit listed for a Calculus BC score of 3."
+ ],
+ "ibDiploma": "Diploma holders get 3–8 credits per exam for scores of 3+ on BOTH Higher and Standard Level exams, up to 30 credits. Without the Diploma (certificate students), only HL exams with 3+ count.",
+ "ibNote": "Salisbury accepts IB scores as low as 3 — unusually generous. Its table doesn't split SL/HL; SL rows below only apply to Diploma students. Math SL isn't listed.",
+ "ap": {
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    4,
+    "ART 130"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    4,
+    "ART 121"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    4,
+    "ART elective"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    4,
+    "ART 201"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "BIOL 101"
+   ],
+   [
+    "4-5",
+    8,
+    "BIOL 201 + BIOL 202"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "Science gen ed (CHEM HOS)"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 121"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 121 + CHEM 122"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    4,
+    "COSC elective"
+   ],
+   [
+    "4-5",
+    4,
+    "COSC 117"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    4,
+    "COSC elective"
+   ],
+   [
+    "4-5",
+    4,
+    "COSC 116"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 212"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 211"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    4,
+    "ENGL 103 (starting Fall 2026; was ENGL elective)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    4,
+    "ENGL elective (starting Fall 2026; was ENGL 103)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    4,
+    "BIOL/GEOG 150"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-4",
+    8,
+    "FREN 101 + FREN 102"
+   ],
+   [
+    "5",
+    8,
+    "FREN 102 + FREN 201"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 100"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-4",
+    8,
+    "GERM 101 + GERM 102"
+   ],
+   [
+    "5",
+    8,
+    "GERM 102 + GERM 201"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    4,
+    "POSC 101"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    4,
+    "Social science gen ed"
+   ],
+   [
+    "4-5",
+    4,
+    "POSC 110"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    4,
+    "Gen ed credit (GENE)"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    4,
+    "HIST elective"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    4,
+    "History gen ed credit (HIST HIC)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    4,
+    "History gen ed credit (HIST SC)"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 140"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH 160"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 201"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 201 + MATH 202"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 155"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    4,
+    "MUSC 201"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "Science gen ed (PHYS HOS)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 121"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "Science gen ed (PHYS HOS)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 123"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "Science gen ed (PHYS HOS)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 221"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "Science gen ed (PHYS HOS)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    4,
+    "PSYC 101"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-4",
+    8,
+    "SPAN 101 + SPAN 102"
+   ],
+   [
+    "5",
+    8,
+    "SPAN 102 + SPAN 201"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    4,
+    "SPAN elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Lower-level elective"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Lower-level elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Visual Arts": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Arts & Humanities gen ed (listed as Art/Design)"
+    ],
+    [
+     "4-7",
+     4,
+     "ART 121"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "Arts & Humanities gen ed (listed as Art/Design) — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "ART 121 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Science gen ed (BIOL HOS)"
+    ],
+    [
+     "4",
+     8,
+     "Science gen ed + BIOL elective"
+    ],
+    [
+     "5-7",
+     4,
+     "Science gen ed (as listed; Biology majors also get 4 cr BIOL elective)"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "Science gen ed (BIOL HOS) — SL counts only with the IB Diploma"
+    ],
+    [
+     "4",
+     8,
+     "Science gen ed + BIOL elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "5-7",
+     4,
+     "Science gen ed (as listed; Biology majors also get 4 cr BIOL elective) — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "3",
+     4,
+     "BUAD elective"
+    ],
+    [
+     "4-7",
+     4,
+     "BUAD 103"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "BUAD elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "BUAD 103 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Science gen ed (CHEM HOS)"
+    ],
+    [
+     "4-7",
+     8,
+     "CHEM 121 + CHEM 122"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "Science gen ed (CHEM HOS) — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "CHEM 121 + CHEM 122 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "3",
+     4,
+     "COSC gen ed credit"
+    ],
+    [
+     "4-7",
+     8,
+     "COSC 116 + COSC elective"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "COSC gen ed credit — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "COSC 116 + COSC elective — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "3",
+     3,
+     "ECON elective"
+    ],
+    [
+     "4-7",
+     6,
+     "ECON 211 + ECON 212"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     3,
+     "ECON elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     6,
+     "ECON 211 + ECON 212 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "3",
+     4,
+     "ENGL elective"
+    ],
+    [
+     "4-7",
+     4,
+     "ENGL 103"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "ENGL elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "ENGL 103 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "3",
+     4,
+     "ENGL elective (listed as English)"
+    ],
+    [
+     "4-7",
+     4,
+     "ENGL 103 (listed as English)"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "ENGL elective (listed as English) — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "ENGL 103 (listed as English) — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "3",
+     4,
+     "ENVH elective"
+    ],
+    [
+     "4-7",
+     4,
+     "ENVH 110"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "ENVH elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "ENVH 110 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "3",
+     4,
+     "FREN 101"
+    ],
+    [
+     "4-7",
+     8,
+     "FREN 101 + FREN 102"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "FREN 101 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "FREN 101 + FREN 102 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "3",
+     4,
+     "FREN 201"
+    ],
+    [
+     "4-7",
+     8,
+     "FREN 201 + FREN 202"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "FREN 201 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "FREN 201 + FREN 202 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "3",
+     4,
+     "GERM 101"
+    ],
+    [
+     "4-7",
+     8,
+     "GERM 101 + GERM 102"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "GERM 101 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "GERM 101 + GERM 102 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "3",
+     4,
+     "GERM 201"
+    ],
+    [
+     "4-7",
+     8,
+     "GERM 201 + GERM 202"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "GERM 201 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "GERM 201 + GERM 202 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Social science gen ed"
+    ],
+    [
+     "4-7",
+     6,
+     "GEOG 100 + GEOG elective"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "Social science gen ed — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     6,
+     "GEOG 100 + GEOG elective — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "3",
+     4,
+     "HIST elective"
+    ],
+    [
+     "4-7",
+     4,
+     "History gen ed credit (all regional options)"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "HIST elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "History gen ed credit (all regional options) — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "3",
+     4,
+     "COSC elective (listed as ITGS)"
+    ],
+    [
+     "4-7",
+     4,
+     "Gen ed credit (listed as ITGS)"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "COSC elective (listed as ITGS) — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "Gen ed credit (listed as ITGS) — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "3",
+     4,
+     "LATN 101"
+    ],
+    [
+     "4-7",
+     8,
+     "LATN 101 + LATN 102"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "LATN 101 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "LATN 101 + LATN 102 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Math gen ed (QA)"
+    ],
+    [
+     "4-7",
+     7,
+     "MATH 155 + MATH 201"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Math gen ed (QA) — listed as 'Math Higher Level'"
+    ],
+    [
+     "4-7",
+     7,
+     "MATH 155 + MATH 201 — listed as 'Math Higher Level'"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "3",
+     4,
+     "MUSC elective"
+    ],
+    [
+     "4-7",
+     4,
+     "Humanities gen ed"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "MUSC elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "Humanities gen ed — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "3",
+     4,
+     "PHIL elective"
+    ],
+    [
+     "4-7",
+     8,
+     "PHIL 101 + PHIL elective"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "PHIL elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "PHIL 101 + PHIL elective — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Science gen ed (PHYS HOS)"
+    ],
+    [
+     "4-7",
+     8,
+     "PHYS 121 + PHYS 123"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "Science gen ed (PHYS HOS) — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "PHYS 121 + PHYS 123 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "3",
+     4,
+     "PSYC elective"
+    ],
+    [
+     "4-7",
+     8,
+     "PSYC 101 + PSYC elective"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "PSYC elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "PSYC 101 + PSYC elective — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "3",
+     4,
+     "ANTH elective"
+    ],
+    [
+     "4-7",
+     4,
+     "ANTH 100"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "ANTH elective — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     4,
+     "ANTH 100 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "3",
+     4,
+     "SPAN 101"
+    ],
+    [
+     "4-7",
+     8,
+     "SPAN 101 + SPAN 102"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "SPAN 101 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "SPAN 101 + SPAN 102 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "3",
+     4,
+     "SPAN 201"
+    ],
+    [
+     "4-7",
+     8,
+     "SPAN 201 + SPAN 202"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "SPAN 201 — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "SPAN 201 + SPAN 202 — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Humanities gen ed"
+    ],
+    [
+     "4-7",
+     8,
+     "THEA 100 + THEA elective"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     4,
+     "Humanities gen ed — SL counts only with the IB Diploma"
+    ],
+    [
+     "4-7",
+     8,
+     "THEA 100 + THEA elective — SL counts only with the IB Diploma"
+    ]
+   ]
+  }
+ }
+}

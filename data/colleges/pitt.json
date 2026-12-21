@@ -1,0 +1,486 @@
+{
+ "id": "pitt",
+ "name": "University of Pittsburgh",
+ "short": "Pitt",
+ "state": "PA",
+ "groups": [
+  "rhs"
+ ],
+ "type": "Public university (state-related)",
+ "checked": "2026-12-21",
+ "coverage": "Pitt Admissions' current AP/IB/A-Level credit table. Some rows are marked 'effective Fall 2026' or 'Fall 2027'.",
+ "sources": [
+  {
+   "label": "Pitt Admissions: AP, IB, and A-Level Credit",
+   "url": "https://admissions.pitt.edu/first-year-student/ap-ib-credit/"
+  },
+  {
+   "label": "Swanson School of Engineering: Advanced Standing",
+   "url": "https://engineering.pitt.edu/academics/undergraduate-admissions/ap-courses/"
+  }
+ ],
+ "policy": [
+  "Most AP exams need a 4 or 5 at Pitt (3 counts only for Art History, Chemistry and Music Listening).",
+  "Credit you receive may depend on your school/major. Check with your professional school (e.g. Engineering, Business, Nursing).",
+  "Students may choose whether or not to accept AP/IB credit.",
+  "Engineering: unlimited math/science AP-IB credit, but no more than two humanities/social-science electives from AP/IB/A-Level.",
+  "No AP Precalculus, Research, Seminar or 3-D Design credit listed."
+ ],
+ "ibDiploma": "Pitt gives credit per HL exam only. No extra credit for the full Diploma.",
+ "ibNote": "Pitt only awards credit for Higher Level (HL) exams.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "HA&A 0000 (elective)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    3,
+    "BIOSC 0150"
+   ],
+   [
+    "5",
+    6,
+    "BIOSC 0150 + BIOSC 0160"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 0220"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 0220 + MATH 0230 (AB subscore 4-5 = MATH 0220)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-4",
+    4,
+    "CHEM 0110"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 0110 + CHEM 0120"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    10,
+    "CHIN 0001 + CHIN 0002"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PS 0300"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CMPINF 0401"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CS 0000 (elective)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 0110"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 0100"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    6,
+    "ENGCMP 0200 + ENGLIT 0000 (effective Fall 2026)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    6,
+    "ENGCMP 0200 + ENGLIT 0000 (effective Fall 2026)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "GEOL 0840"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST 0100 or HIST 0101 (credit for one course)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    3,
+    "FR 0103"
+   ],
+   [
+    "5",
+    6,
+    "FR 0103 + FR 0104"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    3,
+    "GER 0201"
+   ],
+   [
+    "5",
+    6,
+    "GER 0201 + GER 0202"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "GEOL 0000 (elective)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    3,
+    "ITAL 0113"
+   ],
+   [
+    "5",
+    6,
+    "ITAL 0113 + ITAL 0115 (plus ITAL 0055 or 0061 after a faculty interview)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    3,
+    "JPNSE 1901"
+   ],
+   [
+    "5",
+    5,
+    "JPNSE 1901"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    6,
+    "LATIN 0210 + LATIN 0220"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "MUSIC 0100"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    3,
+    "Credit requires taking BOTH Physics 1 and 2: 4+5 (either order) = PHYS 0110 (3 cr); 5 on both = PHYS 0110 + 0111 (6 cr)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    3,
+    "Credit requires taking BOTH Physics 1 and 2: 4+5 (either order) = PHYS 0110 (3 cr); 5 on both = PHYS 0110 + 0111 (6 cr)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    4,
+    "PHYS 0174"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSY 0010"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    0,
+    "Placement into SPAN 0103, no credit"
+   ],
+   [
+    "4",
+    3,
+    "SPAN 0103"
+   ],
+   [
+    "5",
+    6,
+    "SPAN 0103 + SPAN 0104"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 0104 + SPAN 0120"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "STAT 0800 (Pitt lists this as effective Fall 2027)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "SA 0130"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "SA 0110"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HIST 0600 or HIST 0601 (credit for one course)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PS 0200"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST 0700"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     3,
+     "BIOSC 0150"
+    ],
+    [
+     "6-7",
+     6,
+     "BIOSC 0150 + BIOSC 0160"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CHEM 0110"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 0110 + CHEM 0120"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "ECON 0100 + ECON 0110"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGCMP 0200 + ENGLIT 0000 (effective Fall 2026; listed as English A1 HL)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGCMP 0200 + ENGLIT 0000 (listed as English A1 HL — confirm for Lang & Lit)"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FMST 0120"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Check with French department for credit or waiver"
+    ]
+   ]
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GER 0000 (elective)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5",
+     3,
+     "Americas: HIST 0600 / Europe: HIST 0100"
+    ],
+    [
+     "6-7",
+     6,
+     "Americas: HIST 0600 + 0601 / Europe: HIST 0100 + 0101 (Asia & Oceania also listed)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 0220 (listed as Math HL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 0220 (listed as Math HL)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUSIC 0000 (elective)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5",
+     3,
+     "PHYS 0110"
+    ],
+    [
+     "6-7",
+     6,
+     "PHYS 0110 + PHYS 0111"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PSY 0010"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 0780"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THEA 0505"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SA 0000 (elective)"
+    ]
+   ]
+  }
+ }
+}

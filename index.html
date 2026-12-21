@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AP &amp; IB College Credit Lookup</title>
+<meta name="description" content="Check how AP and IB exam scores turn into college credit at specific colleges, with a link to each college's official policy.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2313294b%22/%3E%3Ctext x=%2250%22 y=%2266%22 font-size=%2246%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22%3ECR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#lookup">AP&nbsp;+&nbsp;IB <span>Credit Lookup</span></a>
+    <nav id="tabs" aria-label="Sections">
+      <a href="#lookup" data-tab="lookup">Look up</a>
+      <a href="#compare" data-tab="compare">Compare colleges</a>
+      <a href="#mine" data-tab="mine">My scores</a>
+      <a href="#learn" data-tab="learn">How it works</a>
+      <a href="#sources" data-tab="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="trust" id="trust">
+    Every rule on this site comes from the college's own published policy, linked under each college with the date it was checked.
+    Policies change every year, so <strong>always confirm with the college before you count on credit</strong>.
+  </div>
+
+  <!-- LOOKUP -->
+  <section id="tab-lookup" class="tab">
+    <h1>What does one college give for AP and IB?</h1>
+    <div class="controls">
+      <label>College
+        <select id="lk-college"></select>
+      </label>
+      <label>Exam type
+        <select id="lk-type">
+          <option value="ap">AP</option>
+          <option value="ib">IB</option>
+        </select>
+      </label>
+      <label class="grow">Filter exams
+        <input id="lk-filter" type="search" placeholder="e.g. calculus, biology, spanish">
+      </label>
+    </div>
+    <div id="lk-out"></div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="tab-compare" class="tab" hidden>
+    <h1>Same exam, different colleges</h1>
+    <div class="controls">
+      <label>Exam type
+        <select id="cp-type">
+          <option value="ap">AP</option>
+          <option value="ib">IB</option>
+        </select>
+      </label>
+      <label class="grow">Exam
+        <select id="cp-exam"></select>
+      </label>
+      <label id="cp-level-wrap" hidden>Level
+        <select id="cp-level"><option>HL</option><option>SL</option></select>
+      </label>
+      <label>Your score
+        <select id="cp-score"></select>
+      </label>
+    </div>
+    <div class="groupfilter" id="cp-groups"></div>
+    <div id="cp-out"></div>
+  </section>
+
+  <!-- MY SCORES -->
+  <section id="tab-mine" class="tab" hidden>
+    <h1>Add up your scores</h1>
+    <p class="lede">Add the exams you took (or plan to take) and see roughly how many credits each college would give. Totals are estimates: they don't apply overlap rules (like getting credit for Calculus AB <em>or</em> BC, not both) or credit caps. Open a college in <a href="#lookup">Look up</a> for the full rules.</p>
+    <div class="controls" id="my-add">
+      <label>Type
+        <select id="my-type"><option value="ap">AP</option><option value="ib">IB</option></select>
+      </label>
+      <label class="grow">Exam
+        <select id="my-exam"></select>
+      </label>
+      <label id="my-level-wrap" hidden>Level
+        <select id="my-level"><option>HL</option><option>SL</option></select>
+      </label>
+      <label>Score
+        <select id="my-score"></select>
+      </label>
+      <button id="my-addbtn" type="button">Add exam</button>
+    </div>
+    <label class="check" id="my-dip-wrap"><input type="checkbox" id="my-diploma"> I'm earning (or have) the full IB Diploma</label>
+    <ul id="my-list" class="chips"></ul>
+    <div class="groupfilter" id="my-groups"></div>
+    <div id="my-out"></div>
+  </section>
+
+  <!-- LEARN -->
+  <section id="tab-learn" class="tab prose" hidden>
+    <h1>How AP and IB credit actually works</h1>
+
+    <h2>The short version</h2>
+    <ul>
+      <li><strong>Colleges decide, not College Board or IB.</strong> A score of 4 can earn 8 credits at one school and nothing at the next. There is no national rule.</li>
+      <li><strong>Each college publishes a chart</strong> (usually on the registrar or admissions site) that maps exam + score → credits and a course.</li>
+      <li><strong>Credit only shows up if you send official scores.</strong> AP scores come from College Board; IB results come from the IB. A transcript line from your high school doesn't count.</li>
+      <li><strong>Credit and placement are different.</strong> Sometimes a score lets you skip a course (placement or "exemption") but gives zero credits.</li>
+    </ul>
+
+    <h2>AP basics</h2>
+    <ul>
+      <li>AP exams are scored 1–5. Most public universities give credit starting at 3; many selective schools want a 4 or 5, and some give none at all.</li>
+      <li>You send scores through your College Board account. Each college has a code (for example UMD is 5814). Your first score send each year is free if you pick it by the deadline in June; later sends cost a fee.</li>
+      <li>Maryland law (the Prior Learning Credit Act, effective Oct. 2022) pushes Maryland public colleges to accept a 3 for credit, which is why UMD, Towson and others accept 3s on nearly every exam.</li>
+    </ul>
+
+    <h2>IB basics</h2>
+    <ul>
+      <li>IB exams are scored 1–7. Most colleges want a 5 or higher; a few accept 4, Salisbury accepts 3.</li>
+      <li><strong>HL vs SL matters a lot.</strong> Many colleges (Pitt, UVA, most selective schools) give credit for Higher Level exams only. Others give SL credit too, sometimes only if you earn the full Diploma.</li>
+      <li><strong>The full IB Diploma can be worth a lot</strong> at some schools. Towson gives 30 credits and sophomore standing for the Diploma; Montgomery College only counts SL exams if you have the Diploma. Many other colleges give nothing extra for it.</li>
+      <li>Request that the IB sends your results to each college (you or your IB coordinator set this up).</li>
+    </ul>
+
+    <h2>Reading a credit chart</h2>
+    <dl>
+      <dt>Course equivalent (e.g. "MATH 140")</dt>
+      <dd>You get credit as if you took that exact course. It can count toward your major, gen eds and prerequisites. This is the best kind.</dd>
+      <dt>Gen ed / distribution credit</dt>
+      <dd>Counts toward a general-education category (like "Lab Science") but not a specific course.</dd>
+      <dt>Elective credit (e.g. "Lower Level Elective", "HIST 1000T")</dt>
+      <dd>Counts toward the total credits you need to graduate (usually 120), but doesn't satisfy a specific requirement.</dd>
+      <dt>Exemption / placement</dt>
+      <dd>You can skip into a higher course, but you don't get the credits.</dd>
+    </dl>
+
+    <h2>Things that surprise families</h2>
+    <ul>
+      <li><strong>The exam year matters.</strong> UMD, for example, uses the chart for the year you took the exam, not the year you enroll.</li>
+      <li><strong>Caps.</strong> Most schools cap exam credit (UMD and UMBC at 60, Salisbury at 60, Towson at 45 for all non-traditional credit).</li>
+      <li><strong>No double dipping.</strong> If you take the college course you already have AP/IB credit for, the exam credit is usually removed.</li>
+      <li><strong>Your major can change the answer.</strong> Engineering, business and nursing schools often have their own rules.</li>
+      <li><strong>Credit from a community college doesn't automatically transfer the same way.</strong> If you go to Montgomery College and then transfer, the university re-evaluates your original AP/IB scores against its own chart.</li>
+      <li><strong>Taking the credit isn't always smart.</strong> Pre-med and some STEM students choose to retake intro science or math in college. Some schools (like Pitt) let you decline credit.</li>
+      <li><strong>Deadlines.</strong> Towson only accepts scores within one year of enrolling.</li>
+    </ul>
+
+    <h2>Before you count on credit</h2>
+    <ol>
+      <li>Find the college's current chart (we link it on every college).</li>
+      <li>Check the year it applies to, and whether your major has different rules.</li>
+      <li>Send official scores to every college you might attend.</li>
+      <li>After you enroll, check your transcript or degree audit and ask the registrar if something is missing.</li>
+    </ol>
+  </section>
+
+  <!-- SOURCES -->
+  <section id="tab-sources" class="tab prose" hidden>
+    <h1>Sources and how this was checked</h1>
+    <p>Every row on this site was copied from the college's own official page or PDF (registrar, admissions or catalog), not from third-party lists. Where a college's chart is unclear or looks odd, the row says so instead of guessing. Each college lists the date it was checked.</p>
+    <p>"Not listed" means the exam isn't on that college's chart. That usually means no credit, but contact the college to be sure.</p>
+    <div id="src-out"></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Built for students and families at Rockville High School and beyond. This is a guide, not an official source. The college's registrar always has the final word.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
