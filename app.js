@@ -5,12 +5,12 @@
    An empty list [] means "no credit"; a missing key means "not listed". */
 (() => {
   const AP_EXAMS = [
-    "African American Studies","Art History","Biology","Calculus AB","Calculus BC","Chemistry",
+    "African American Studies","Art History","Biology","Business Principles & Personal Finance","Calculus AB","Calculus BC","Chemistry",
     "Chinese Language & Culture","Comparative Government & Politics","Computer Science A",
-    "Computer Science Principles","English Language & Composition","English Literature & Composition",
+    "Computer Science Principles","Cybersecurity","English Language & Composition","English Literature & Composition",
     "Environmental Science","European History","French Language & Culture","German Language & Culture",
     "Human Geography","Italian Language & Culture","Japanese Language & Culture","Latin",
-    "Macroeconomics","Microeconomics","Music Theory","Physics 1","Physics 2",
+    "Macroeconomics","Microeconomics","Music Theory","Networking","Physics 1","Physics 2",
     "Physics C: Electricity & Magnetism","Physics C: Mechanics","Precalculus","Psychology","Research",
     "Seminar","Spanish Language & Culture","Spanish Literature & Culture","Statistics",
     "Studio Art: 2-D Design","Studio Art: 3-D Design","Studio Art: Drawing",
@@ -38,7 +38,7 @@
     const out = {};
     for (const [k, v] of Object.entries(ib || {})) {
       const m = k.match(/^(.+) \(any\)$/);
-      if (m && m[1] !== "Language B" && m[1] !== "Language ab initio") {
+      if (m && !["Language B", "Language ab initio", "Any subject"].includes(m[1])) {
         [" A", " B", " ab initio"].forEach(sfx => { if (!ib[m[1] + sfx]) out[m[1] + sfx] = Object.assign({ _any: true }, v); });
       } else out[k] = v;
     }
@@ -59,6 +59,7 @@
       if (/ B$/.test(exam)) ent = col.ib["Language B (any)"];
       else if (/ ab initio$/.test(exam)) ent = col.ib["Language ab initio (any)"];
     }
+    if (!ent) ent = col.ib["Any subject (any)"];
     if (!ent) return undefined;
     return ent[level];
   }
@@ -78,11 +79,11 @@
     return { status: "credit", credits: cr, award: hit[2], rows };
   }
   const numCredits = c => (c === null || c === undefined) ? 0 : (typeof c === "number" ? c : parseFloat(c) || 0);
-  const credText = c => c === null || c === undefined ? "credits not stated" : `${c} credit${c === 1 ? "" : "s"}`;
+  const credText = (c, u) => c === null || c === undefined ? "amount not stated" : u ? `${c} ${u}` : `${c} credit${c === 1 ? "" : "s"}`;
 
-  function resultBadge(r) {
+  function resultBadge(r, col) {
     switch (r.status) {
-      case "credit": return `<span class="res good">${esc(credText(r.credits))}</span>`;
+      case "credit": return `<span class="res good">${esc(credText(r.credits, col && col.unitLabel))}</span>`;
       case "diploma": return `<span class="res warn">Only with IB Diploma</span>`;
       case "placement": return `<span class="res warn">Placement only</span>`;
       case "below": return `<span class="res bad">Needs ${r.min}+</span>`;
@@ -90,9 +91,10 @@
       default: return `<span class="res none">Not listed</span>`;
     }
   }
-  function rowsHTML(rows) {
+  function rowsHTML(rows, col) {
+    const u = (col && col.unitShort) || "cr";
     if (!rows || !rows.length) return `<span class="res bad">No credit</span>`;
-    return rows.map(r => `<span class="tier"><span class="sc">${esc(r[0])}</span> ${r[1] === 0 ? '<span class="res warn">0 cr</span>' : `<strong>${esc(r[1] === null ? "?" : r[1])} cr</strong>`} · ${esc(r[2])}</span>`).join("");
+    return rows.map(r => `<span class="tier"><span class="sc">${esc(r[0])}</span> ${r[1] === 0 ? '<span class="res warn">0 cr</span>' : `<strong>${esc(r[1] === null ? "?" : r[1])} ${esc(u)}</strong>`} · ${esc(r[2])}</span>`).join("");
   }
 
   /* ---------- exam lists ---------- */
@@ -134,7 +136,7 @@
     const type = $("#lk-type").value;
     const f = $("#lk-filter").value.trim().toLowerCase();
     let h = `<div class="card"><h2>${esc(col.name)}</h2>
-      <div class="meta"><span class="pill">${esc(col.state)}</span>${esc(col.type)} · Checked ${esc(col.checked)}</div>
+      <div class="meta"><span class="pill">${esc(col.state)}</span>${esc(col.type)} · Checked ${esc(col.checked)}${col.unitLabel ? ` · Counts in <strong>${esc(col.unitLabel)}</strong>, not semester credits` : ""}</div>
       <div class="meta">${esc(col.coverage)}</div>
       <ul class="notes">${col.policy.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
       ${type === "ib" ? `<div class="callout"><strong>IB Diploma:</strong> ${esc(col.ibDiploma)}<br>${esc(col.ibNote || "")}</div>` : ""}
@@ -143,15 +145,21 @@
     if (type === "ap") {
       const keys = apList().filter(k => !f || k.toLowerCase().includes(f));
       h += `<div class="tablewrap"><table><thead><tr><th>AP exam</th><th>Score → credit</th></tr></thead><tbody>` +
-        keys.map(k => `<tr><td class="exam">${esc(k)}</td><td>${col.ap[k] === undefined ? '<span class="res none">Not listed</span>' : rowsHTML(col.ap[k])}</td></tr>`).join("") +
+        keys.map(k => `<tr><td class="exam">${esc(k)}</td><td>${col.ap[k] === undefined ? '<span class="res none">Not listed</span>' : rowsHTML(col.ap[k], col)}</td></tr>`).join("") +
         `</tbody></table></div>`;
     } else {
       const ib = col.ib;
+      if (Object.keys(ib).length === 1 && ib["Any subject (any)"]) {
+        const g = ib["Any subject (any)"];
+        const cell = r => r === undefined ? '<span class="res none">Not listed</span>' : rowsHTML(r, col);
+        $("#lk-out").innerHTML = h + `<div class="tablewrap"><table><thead><tr><th>IB subject</th><th>Higher Level (HL)</th><th>Standard Level (SL)</th></tr></thead><tbody><tr><td class="exam">Any IB subject</td><td>${cell(g.HL)}</td><td>${cell(g.SL)}</td></tr></tbody></table></div>`;
+        return;
+      }
       const shown = ibList().filter(k => !f || k.toLowerCase().includes(f)).filter(k => {
         // hide language variants nobody lists, to keep the table readable
         if (IB_LANGS.includes(k) && !ib[k]) {
           const base = k.replace(/ (A|B|ab initio)$/, "");
-          const viaAny = ib[base + " (any)"] || (/ B$/.test(k) && ib["Language B (any)"]) || (/ ab initio$/.test(k) && ib["Language ab initio (any)"]);
+          const viaAny = ib["Any subject (any)"] || ib[base + " (any)"] || (/ B$/.test(k) && ib["Language B (any)"]) || (/ ab initio$/.test(k) && ib["Language ab initio (any)"]);
           return !!viaAny || !!f;
         }
         return true;
@@ -159,7 +167,7 @@
       h += `<div class="tablewrap"><table><thead><tr><th>IB subject</th><th>Higher Level (HL)</th><th>Standard Level (SL)</th></tr></thead><tbody>` +
         shown.map(k => {
           const hl = ibRows(col, k, "HL"), sl = ibRows(col, k, "SL");
-          const cell = r => r === undefined ? '<span class="res none">Not listed</span>' : rowsHTML(r);
+          const cell = r => r === undefined ? '<span class="res none">Not listed</span>' : rowsHTML(r, col);
           return `<tr><td class="exam">${esc(k)}</td><td>${cell(hl)}</td><td>${cell(sl)}</td></tr>`;
         }).join("") + `</tbody></table></div>`;
     }
@@ -178,9 +186,9 @@
     const label = `${type.toUpperCase()} ${exam}${type === "ib" ? " " + level : ""}, score ${score}`;
     let h = `<div class="tablewrap"><table><thead><tr><th>College</th><th>${esc(label)}</th><th>What you'd get</th><th>Full rule at this college</th></tr></thead><tbody>`;
     h += res.map(({ c, r }) => `<tr><td class="exam">${esc(c.short)}<div class="meta">${esc(c.state)}</div></td>
-      <td>${resultBadge(r)}</td>
+      <td>${resultBadge(r, c)}</td>
       <td>${r.award ? esc(r.award) : (r.status === "below" ? "Score too low for credit" : r.status === "notlisted" ? "Not on this college's chart" : "—")}</td>
-      <td class="meta">${r.rows ? rowsHTML(r.rows) : "—"}</td></tr>`).join("");
+      <td class="meta">${r.rows ? rowsHTML(r.rows, c) : "—"}</td></tr>`).join("");
     h += `</tbody></table></div>`;
     if (type === "ib") h += `<p class="meta">IB Diploma rules can change these answers (e.g. SL credit only with the Diploma). See each college in <a href="#lookup">Look up</a>.</p>`;
     $("#cp-out").innerHTML = h;
@@ -212,8 +220,8 @@
     let h = `<div class="tablewrap"><table><thead><tr><th>College</th><th>Est. credits</th>` +
       myState.items.map(it => `<th>${esc((it.type === "ib" ? "IB " : "AP ") + it.exam + (it.type === "ib" ? " " + it.level : ""))} (${it.score})</th>`).join("") + `</tr></thead><tbody>`;
     h += rows.map(x => `<tr><td class="exam">${esc(x.c.short)}${dip && anyIB ? `<div class="diploma">${esc(x.c.ibDiploma)}</div>` : ""}</td>
-      <td class="num"><strong>${x.total}${x.unknown ? "+" : ""}</strong></td>` +
-      x.per.map(r => `<td>${resultBadge(r)}${r.award ? `<div class="meta">${esc(r.award)}</div>` : ""}</td>`).join("") + `</tr>`).join("");
+      <td class="num"><strong>${Math.round(x.total * 100) / 100}${x.unknown ? "+" : ""}</strong>${x.c.unitLabel ? `<div class="meta">${esc(x.c.unitLabel)}</div>` : ""}</td>` +
+      x.per.map(r => `<td>${resultBadge(r, x.c)}${r.award ? `<div class="meta">${esc(r.award)}</div>` : ""}</td>`).join("") + `</tr>`).join("");
     h += `</tbody></table></div><p class="meta">"+" means at least one award doesn't state a credit amount. Totals skip overlap rules and caps.</p>`;
     $("#my-out").innerHTML = h;
   }

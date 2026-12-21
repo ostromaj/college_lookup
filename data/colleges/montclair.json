@@ -1,0 +1,517 @@
+{
+ "id": "montclair",
+ "name": "Montclair State University",
+ "short": "Montclair State",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "Montclair State Registrar's current exam-credit tables (AP, IB, CLEP).",
+ "sources": [
+  {
+   "label": "Montclair State Registrar: Exam Credit & Equivalencies",
+   "url": "https://inside.montclair.edu/resources/red-hawk-central/registrars-office/transfer-credit-current-students"
+  },
+  {
+   "label": "Montclair: College Credit Earned in High School",
+   "url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/how-apply-montclairs-undergraduate-programs/college-credit-earned-high-school"
+  }
+ ],
+ "policy": [
+  "Official score reports are required (no high school transcript credit).",
+  "Credits are posted to your degree audit after you submit your enrollment deposit.",
+  "'DPT' / 'TRNS' codes mean department or general transfer credit rather than a specific course.",
+  "Some majors require you to take a Montclair course even if AP credit would cover it."
+ ],
+ "ibDiploma": "Montclair lists credit per HL exam; no extra Diploma credit is listed.",
+ "ibNote": "Only HL exams are listed. Most need a 4; Chemistry and Physics need a 5.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "Art history credit (ARHT DPT)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "Music credit (MUCP DPT)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ARFD 101"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "Art foundations credit (ARFD DPT)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "Drawing credit (ARDW DPT)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "WRIT 105"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "WRIT 106"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AFAM 100"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLS 201"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIST 105"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    4,
+    "EAES 161"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 101"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 102"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 101"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLS 101"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    3,
+    "HIST 117"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 103"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Free elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Free elective"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    3,
+    "Free elective"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MATH 111"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "AMAT 120 or MATH 122"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 122"
+   ],
+   [
+    "4-5",
+    8,
+    "AMAT 120 + AMAT 220, or MATH 122 + MATH 221"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CSIT 111"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSIT 100"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "STAT 109"
+   ],
+   [
+    "4-5",
+    3,
+    "STAT 230"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "BIOL 100"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    4,
+    "CHEM 100"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "EAES 101"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 193"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 194"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 192"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 191"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "CHIN 121"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    3,
+    "FREN 101"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    3,
+    "GERM 101"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    3,
+    "ITAL 140"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "JAPN 121"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    6,
+    "LATN 101 + LATN 102"
+   ],
+   [
+    "4-5",
+    6,
+    "LATN 102 + LATN 205"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 103"
+   ],
+   [
+    "4-5",
+    3,
+    "SPAN 104"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    3,
+    "Spanish literature elective"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    3,
+    "FINC 209"
+   ]
+  ],
+  "Networking": [
+   [
+    "3",
+    3,
+    "Free elective (only a score of 3 is listed)"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     4,
+     "BIOL 100"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MGMT 231"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CHEM 100"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CSIT 100"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "DNCE 105"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Free elective"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "WRIT 106 (listed as English A)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "WRIT 106 (listed as English A)"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "FMTV 120 or FMTV 252"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "EAES 100"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "POLS 104"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "General transfer credit (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "General transfer credit (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Music credit"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "PHYS 193/194"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSYC 101"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "THTR 100"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Free elective"
+    ]
+   ]
+  }
+ }
+}

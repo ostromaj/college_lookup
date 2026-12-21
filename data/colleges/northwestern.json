@@ -1,0 +1,756 @@
+{
+ "id": "northwestern",
+ "name": "Northwestern University",
+ "short": "Northwestern",
+ "state": "IL",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "unitLabel": "units",
+ "checked": "2026-12-21",
+ "coverage": "Northwestern Registrar AP and IB tables for students entering 2026–27.",
+ "sources": [
+  {
+   "label": "Northwestern Registrar: AP and IB credits",
+   "url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html"
+  }
+ ],
+ "policy": [
+  "Northwestern counts 'units' on a quarter system — 1 unit is one course, NOT one semester credit. Don't compare these numbers directly with other schools' credits.",
+  "Most AP exams need a 5; languages, CS and Statistics accept a 4.",
+  "If you take the matching Northwestern course, you lose the AP/IB credit.",
+  "No credit for AP Precalculus, Research, Seminar or Cybersecurity (not listed)."
+ ],
+ "ibDiploma": "No extra credit for the Diploma. HL exams only.",
+ "ibNote": "No credit for any SL exam. Most HL exams need a 6 or 7. IB Math HL 6-7 may earn more if the exam included the calculus or statistics option.",
+ "ap": {
+  "African American Studies": [
+   [
+    "5",
+    1,
+    "BLK_ST 2XX"
+   ]
+  ],
+  "Art History": [
+   [
+    "5",
+    1,
+    "ART_HIST 2XX"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "5",
+    1,
+    "ART 2XX"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "5",
+    1,
+    "ART 2XX"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "5",
+    1,
+    "ART 2XX"
+   ]
+  ],
+  "Biology": [
+   [
+    "5",
+    1,
+    "BIOL_SCI 1XX"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "5",
+    1,
+    "CHEM 1XX"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4",
+    1,
+    "CHINESE 1LN"
+   ],
+   [
+    "5",
+    2,
+    "CHINESE 1LN"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    1,
+    "COMP_SCI 1CA"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    1,
+    "COMP_SCI 1CP"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "5",
+    1,
+    "ECON 201-0"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "5",
+    1,
+    "ECON 202-0"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "5",
+    2,
+    "ENGLISH 1LC"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "5",
+    2,
+    "ENGLISH 1LT"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "5",
+    1,
+    "EARTH 1ES"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    1,
+    "FRENCH 1LN"
+   ],
+   [
+    "5",
+    2,
+    "FRENCH 2LN"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "5",
+    1,
+    "EARTH 1GE"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    1,
+    "GERMAN 1LN"
+   ],
+   [
+    "5",
+    2,
+    "GERMAN 2LN"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "5",
+    1,
+    "POLI_SCI 2XX"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "5",
+    1,
+    "POLI_SCI 2XX"
+   ]
+  ],
+  "European History": [
+   [
+    "5",
+    2,
+    "HISTORY 2EU"
+   ]
+  ],
+  "US History": [
+   [
+    "5",
+    2,
+    "HISTORY 2US"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "5",
+    2,
+    "HISTORY 2WL"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    1,
+    "ITALIAN 2LN"
+   ],
+   [
+    "5",
+    2,
+    "ITALIAN 2LN"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    1,
+    "JAPANESE 1LN"
+   ],
+   [
+    "5",
+    2,
+    "JAPANESE 1LN"
+   ]
+  ],
+  "Latin": [
+   [
+    "4",
+    1,
+    "LATIN 2LN"
+   ],
+   [
+    "5",
+    2,
+    "LATIN 2LN"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4",
+    1,
+    "MATH 220-1"
+   ],
+   [
+    "5",
+    2,
+    "MATH 220-1, 220-2"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    2,
+    "MATH 220-1, 220-2"
+   ],
+   [
+    "5",
+    3,
+    "MATH 220-1, 220-2 + MATH 226-0"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "5",
+    1,
+    "GEN_MUS 252-0"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "5",
+    1.34,
+    "PHYSICS 130-1 + lab"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "5",
+    1.34,
+    "PHYSICS 130-2 + lab"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    1.34,
+    "PHYSICS 135-1 + lab 136-1"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "5",
+    1.34,
+    "PHYSICS 135-2 + lab 136-2"
+   ]
+  ],
+  "Psychology": [
+   [
+    "5",
+    1,
+    "PSYCH 110-0"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    1,
+    "SPANISH 2LN"
+   ],
+   [
+    "5",
+    2,
+    "SPANISH 2LN"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    1,
+    "SPANISH 2LT"
+   ],
+   [
+    "5",
+    2,
+    "SPANISH 2LT"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    1,
+    "STAT 210-0"
+   ]
+  ]
+ },
+ "ib": {
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "ANTHRO 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "ART 2XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "BIOL_SCI 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "CHEM 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "COMP_SCI 1CA"
+    ]
+   ],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "DANCE 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "ECON 201-0 + 202-0"
+    ]
+   ],
+   "SL": []
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "EARTH 1ES"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "RTVF 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "EARTH 1GE"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "HISTORY 2AM / 2EU / 2XX depending on region"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "ENGLISH 1LT"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "ENGLISH 1LC"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6",
+     1,
+     "MATH 2XX"
+    ],
+    [
+     "7",
+     2,
+     "MATH 2XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6",
+     2,
+     "MATH 2XX + STAT 210-0"
+    ],
+    [
+     "7",
+     3,
+     "2 units MATH 2XX + STAT 210-0"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "GEN MUS 170-0"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "7",
+     1,
+     "PHIL 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     2.68,
+     "PHYSICS 130-1, 130-2 + labs"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "POLI_SCI 2XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "PSYCH 110-0"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "THEATRE 1XX"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "6",
+     1,
+     "1 unit of 1XX in the language"
+    ],
+    [
+     "7",
+     2,
+     "2 units of 1XX in the language"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "unitShort": "units"
+}

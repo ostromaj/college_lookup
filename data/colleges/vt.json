@@ -1,0 +1,881 @@
+{
+ "id": "vt",
+ "name": "Virginia Tech",
+ "short": "Virginia Tech",
+ "state": "VA",
+ "groups": [
+  "national"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "VT Registrar AP chart (April 2025) and IB Higher Level chart (March 2025), both for students entering Summer 2025 and later. VT also has a separate IB Standard Level chart (Diploma holders only).",
+ "sources": [
+  {
+   "label": "VT Registrar: Transfer credit (all charts)",
+   "url": "https://registrar.vt.edu/Transferable-Credit.html"
+  },
+  {
+   "label": "VT AP credit chart (PDF)",
+   "url": "https://registrar.vt.edu/content/dam/registrar_vt_edu/documents/Updates/ap_ib_clep/APCredit2025.pdf"
+  },
+  {
+   "label": "VT IB Higher Level chart (PDF)",
+   "url": "https://registrar.vt.edu/content/dam/registrar_vt_edu/documents/Updates/ap_ib_clep/IBHigherCredits2025.pdf"
+  }
+ ],
+ "policy": [
+  "AP scores of 3+ earn credit on nearly every exam.",
+  "Max 38 credit hours from AP.",
+  "Credit isn't given from a high school transcript; scores must come from College Board / IB."
+ ],
+ "ibDiploma": "Diploma holders can get up to 38 credit hours (certificate students up to 30), and SL exams count only with the Diploma (separate VT SL chart).",
+ "ibNote": "Most HL exams count with a 4. SL rows aren't loaded here yet — see VT's SL chart.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AFST 2XXX elective"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ART 1404"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ART elective"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "ART 2385"
+   ],
+   [
+    "4-5",
+    6,
+    "ART 2385 + 2386"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL 1014"
+   ],
+   [
+    "4-5",
+    8,
+    "BIOL 1105 + 1106 + labs 1115/1116"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    8,
+    "CHEM 1015 + 1016 + labs 1025/1026"
+   ],
+   [
+    "4-5",
+    8,
+    "CHEM 1035 + 1036 + labs 1045/1046"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "CHN 2XXX elective"
+   ],
+   [
+    "4",
+    3,
+    "CHN 3XXX elective"
+   ],
+   [
+    "5",
+    6,
+    "Two CHN 3XXX electives"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "CS 1114"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CS 1014"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    3,
+    "ECON elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON 2006"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    3,
+    "ECON elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON 2005"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3",
+    3,
+    "ENGL 1105 (Lang OR Lit, not both)"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 1105 + 1106 (Lang OR Lit, not both)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "ENGL 1105 (Lang OR Lit, not both)"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 1105 + 1106 (Lang OR Lit, not both)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "ENSC 1015"
+   ],
+   [
+    "4-5",
+    6,
+    "ENSC 1015 + 1016"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FR 2XXX"
+   ],
+   [
+    "4",
+    3,
+    "FR 3XXX"
+   ],
+   [
+    "5",
+    6,
+    "Two FR 3XXX"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 1004"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GER 2XXX"
+   ],
+   [
+    "4",
+    3,
+    "GER 3XXX"
+   ],
+   [
+    "5",
+    6,
+    "Two GER 3XXX"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 1115"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 1115 + 1116"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST 1025"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 1025 + 1026"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "HIST 1215"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 1215 + 1216"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "ITAL 2XXX"
+   ],
+   [
+    "4",
+    3,
+    "ITAL 3XXX"
+   ],
+   [
+    "5",
+    6,
+    "Two ITAL 3XXX"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "JPN 2XXX"
+   ],
+   [
+    "4",
+    3,
+    "JPN 3XXX"
+   ],
+   [
+    "5",
+    6,
+    "Two JPN 3XXX"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    3,
+    "LAT 2XXX"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    6,
+    "MATH 1025 + 1026"
+   ],
+   [
+    "4-5",
+    7,
+    "MATH 1225 + 1026 (ask advisor if your major needs 1225/1226)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    7,
+    "MATH 1225 + 1026"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 1225 + 1226"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    3,
+    "MATH 1014"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    3,
+    "MUS 2025"
+   ],
+   [
+    "4-5",
+    6,
+    "MUS 2025 + 2026"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 2205 + lab 2215"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 2206 + lab 2216"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "PHYS 2205 + lab"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 2305"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "PHYS 2206 + lab"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 2306"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PSCI 1014 (PSCI/IS/IREL majors: 3 = PSCI elective)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PSCI 1024 (PSCI/IS/IREL majors: 3 = PSCI elective)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    3,
+    "PSYC elective"
+   ],
+   [
+    "4-5",
+    3,
+    "PSYC 1004"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 2XXX"
+   ],
+   [
+    "4",
+    3,
+    "SPAN 3XXX"
+   ],
+   [
+    "5",
+    6,
+    "Two SPAN 3XXX"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 2XXX"
+   ],
+   [
+    "4-5",
+    6,
+    "Two SPAN 3XXX"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-4",
+    3,
+    "STAT 2004"
+   ],
+   [
+    "5",
+    3,
+    "STAT 3604"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ARBC 2106"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ART elective"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4",
+     3,
+     "BIOL 1014"
+    ],
+    [
+     "5-7",
+     8,
+     "BIOL 1105 + 1106 + labs"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MGT 1104"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4",
+     8,
+     "CHEM 1015 + 1016 + labs"
+    ],
+    [
+     "5-7",
+     8,
+     "CHEM 1035 + 1036 + labs"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CHN 2XXX"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CS 1114 (non-Java exams need faculty review)"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "TA 2204"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Two IDS electives"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4",
+     3,
+     "VT elective"
+    ],
+    [
+     "5-7",
+     6,
+     "ECON 2005 + 2006"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ENGL 1105"
+    ],
+    [
+     "5-7",
+     6,
+     "ENGL 1105 + 1106"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ENGL 1105"
+    ],
+    [
+     "5-7",
+     6,
+     "ENGL 1105 + 1106"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CINE 2054"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "FR 2106"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4",
+     3,
+     "GEOG 1004"
+    ],
+    [
+     "5-7",
+     6,
+     "GEOG 1004 + 1014"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "GER 2106"
+    ]
+   ]
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Foreign language elective"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4",
+     3,
+     "Intro history course (varies by region)"
+    ],
+    [
+     "5",
+     6,
+     "Two intro history courses"
+    ],
+    [
+     "6",
+     9,
+     "Three history courses — Score 7 isn't on VT's chart (likely same as 6 — confirm)"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HNFE elective"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4",
+     3,
+     "IS 2054"
+    ],
+    [
+     "5",
+     6,
+     "IS 2054 + IS elective"
+    ],
+    [
+     "6-7",
+     9,
+     "IS 2054 + two IS electives"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ITAL 2106"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "JPN 2106"
+    ]
+   ]
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "KOR elective"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "LAT 1106"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     4,
+     "MATH elective"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4",
+     6,
+     "MATH 1025 + 1026"
+    ],
+    [
+     "5",
+     7,
+     "MATH 1225 + 1026"
+    ],
+    [
+     "6-7",
+     8,
+     "MATH 1225 + 1226"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MUS 1005"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4",
+     3,
+     "PHIL 1204"
+    ],
+    [
+     "5-7",
+     6,
+     "PHIL 1204 + 1304"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4",
+     5,
+     "PHYS 2205 + lab (as listed)"
+    ],
+    [
+     "5",
+     8,
+     "PHYS 2205/2206 + labs"
+    ],
+    [
+     "6-7",
+     9,
+     "PHYS 2205/2206 + labs + elective"
+    ]
+   ]
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PORT elective"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4",
+     3,
+     "PSYC 1004"
+    ],
+    [
+     "5-7",
+     6,
+     "PSYC 1004 + 2034"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "RUS 2106"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4",
+     3,
+     "SOC 1004"
+    ],
+    [
+     "5-7",
+     6,
+     "SOC 1004 + 1014"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "SPAN 2106"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "STS elective"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "TA 2024"
+    ]
+   ]
+  }
+ }
+}

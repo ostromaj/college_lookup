@@ -1,0 +1,258 @@
+{
+ "id": "dartmouth",
+ "name": "Dartmouth College",
+ "short": "Dartmouth",
+ "state": "NH",
+ "groups": [
+  "national"
+ ],
+ "type": "Private college",
+ "unitLabel": "course credits",
+ "checked": "2026-12-21",
+ "coverage": "Dartmouth Registrar 'Credit on Entrance / Exemption' charts, effective March 27, 2026.",
+ "sources": [
+  {
+   "label": "Dartmouth Registrar: Credit on Entrance / Exemption charts",
+   "url": "https://www.dartmouth.edu/~reg/enrollment/credit_on_entrance_exemption_charts.html"
+  }
+ ],
+ "policy": [
+  "Only the AP exams listed earn anything. Everything else (biology, English, history, psychology, etc.) earns no credit.",
+  "'Credit on entrance' = one Dartmouth course credit, not semester hours.",
+  "Many language scores give an exemption (skip a course) but no credit."
+ ],
+ "ibDiploma": "No Diploma credit.",
+ "ibNote": "IB HL scores of 6 or 7 in the subjects listed can earn credit on entrance. No SL credit.",
+ "ap": {
+  "Calculus AB": [
+   [
+    "4-5",
+    1,
+    "Math 3 credit; placement into Math 8"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    2,
+    "Math 3 + Math 8 credit; placement into Math 9 or 11"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    1,
+    "Chemistry 5 credit; placement into Chemistry 11"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    1,
+    "Computer Science 1 credit; placement into CS 10 or 30"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "5",
+    1,
+    "Economics 1 credit"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    1,
+    "Environmental Studies 2 credit"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    0,
+    "French 2 exemption"
+   ],
+   [
+    "5",
+    0,
+    "French 3 exemption + placement"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4",
+    0,
+    "Exemption from Geography 02.01"
+   ],
+   [
+    "5",
+    1,
+    "Geography 02.01 credit"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    0,
+    "German 1 & 2 exemption; German 3 placement"
+   ],
+   [
+    "5",
+    0,
+    "German 1-3 exemption; German 10 placement"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    0,
+    "Italian 2 exemption"
+   ],
+   [
+    "5",
+    0,
+    "Italian 3 exemption + placement"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    0,
+    "Latin 3 exemption; Latin 10 placement"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    1,
+    "Physics 3 credit"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    1,
+    "Physics 4 credit"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    0,
+    "Spanish 3 exemption"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    0,
+    "Spanish 3 exemption"
+   ],
+   [
+    "5",
+    1,
+    "Spanish 3 exemption + Spanish 9 credit on entrance"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    1,
+    "Math 10 credit"
+   ]
+  ]
+ },
+ "ib": {
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "Chemistry 5 credit; placement into Chemistry 11"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "Economics 1 credit"
+    ]
+   ],
+   "SL": []
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "Consult department; invitation to take the Advanced Proficiency Exam"
+    ]
+   ],
+   "SL": []
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "6-7",
+     0,
+     "German 1-3 exemption; German 10 placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "Geography 02.01 credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "Math 3 credit; placement into Math 8 (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "Math 3 credit; placement into Math 8 (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "Unspecified credit; invitation to take dept. tests for Physics 3 & 4"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "Spanish 3 exemption + Spanish 9 credit on entrance"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "unitShort": "course cr"
+}

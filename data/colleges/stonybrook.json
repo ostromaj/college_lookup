@@ -1,0 +1,439 @@
+{
+ "id": "stonybrook",
+ "name": "Stony Brook University (SUNY)",
+ "short": "Stony Brook",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "Stony Brook Undergraduate Admissions AP chart and IB policy (current page).",
+ "sources": [
+  {
+   "label": "Stony Brook: Transfer and Test-Based Credit (AP chart + IB policy)",
+   "url": "https://www.stonybrook.edu/undergraduate-admissions/apply/ap-college-credit.php"
+  }
+ ],
+ "policy": [
+  "AP scores of 3+ earn credit (code 2548). Many 3s earn credits but no specific course.",
+  "Max 30 credits by examination toward the bachelor's degree.",
+  "Each academic department sets the minimum score for course equivalency.",
+  "Calculus and precalculus scores also set your math placement level."
+ ],
+ "ibDiploma": "Stony Brook doesn't list extra credit for the Diploma.",
+ "ibNote": "Stony Brook awards 6 credits for each HL exam with 5+ (year-long courses). It doesn't publish a subject-by-subject IB table, so the specific course is decided after you enroll. No SL credit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "AFS 101"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    6,
+    "ARH 202 + ARH 204"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "ARS 154"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only) — science gen ed"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    4,
+    "MAT 131 (placement level 7)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    8,
+    "MAT 131 + MAT 132 (placement level 9)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    4,
+    "CHE 131 (waives CHE 133)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "CHI 212"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    4,
+    "CSE 101"
+   ],
+   [
+    "4-5",
+    4,
+    "CSE 114 (waives CSE 101)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSE 101"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "ECO 111"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "ECO 110"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "WRT 101 (partially satisfies writing req.)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "EGL 192 + waiver of WRT 101"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "SUS 111"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-4",
+    3,
+    "FRN 211"
+   ],
+   [
+    "5",
+    3,
+    "FRN 212"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-4",
+    3,
+    "GER 211"
+   ],
+   [
+    "5",
+    3,
+    "GER 212"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "POL 103"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "POL 102"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "HIS 101, HIS 102 (as listed)"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    6,
+    "HIS 103 + HIS 104"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-4",
+    3,
+    "ITL 211"
+   ],
+   [
+    "5",
+    3,
+    "ITL 212"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "JPN 212"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    3,
+    "LAT 251"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUS 119"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only) — science gen ed"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only) — science gen ed"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    2,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "PHY 125"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    2,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "PHY 127"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "MAP 103 (placement 3)"
+   ],
+   [
+    "4",
+    3,
+    "MAT 123 (placement 4)"
+   ],
+   [
+    "5",
+    3,
+    "MAT 123 (placement 5)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    3,
+    "no specific course (credit only)"
+   ],
+   [
+    "4-5",
+    3,
+    "PSY 103"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-4",
+    3,
+    "SPN 211"
+   ],
+   [
+    "5",
+    3,
+    "SPN 212"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    3,
+    "no specific course (credit only)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "AMS 102"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    3,
+    "BUS 230"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "6 credits; course equivalency decided by the department"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

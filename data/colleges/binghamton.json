@@ -1,0 +1,941 @@
+{
+ "id": "binghamton",
+ "name": "Binghamton University (SUNY)",
+ "short": "Binghamton",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "Harpur College AP equivalencies for students entering 2026–2027; IB page last updated 3/31/2026. Binghamton uses the year you ENROLL, not the year you test.",
+ "sources": [
+  {
+   "label": "Binghamton AP equivalencies, entering 2026–27",
+   "url": "https://www.binghamton.edu/harpur/advising/transfer-credit/ap-equivalencies/ap-equivalencies-26-27.html"
+  },
+  {
+   "label": "Binghamton IB policies and equivalencies",
+   "url": "https://www.binghamton.edu/harpur/advising/transfer-credit/international-baccalaureate.html"
+  }
+ ],
+ "policy": [
+  "AP scores of 3–5 earn credit (school code 2535).",
+  "Max 32 exam credits from all sources (AP, IB, CLEP, A-Level).",
+  "AP credit can't be turned down, and you lose it if you retake the course.",
+  "Binghamton courses are mostly 4 credits, so each AP usually = 4 credits.",
+  "AP Computer Science A isn't on Harpur College's chart — check with the Watson engineering/computing school.",
+  "Some awards let you choose (e.g. Biology 4 = BIOL 113 or 114) via a preference form."
+ ],
+ "ibDiploma": "Diploma holders with 30+ points AND at least three HL exams scored 5+ get their exam credits topped up with electives to a total of 32 credits.",
+ "ibNote": "Credit only for HL exams: 4–5 = 4 credits, 6–7 = 8 credits. SL language scores of 4+ only waive the language requirement.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    4,
+    "AFST 101"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    4,
+    "Elective (Aesthetics gen ed)"
+   ],
+   [
+    "4-5",
+    4,
+    "ARTH 110"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "Elective credit"
+   ],
+   [
+    "4",
+    4,
+    "BIOL 113 or BIOL 114 (your choice)"
+   ],
+   [
+    "5",
+    8,
+    "BIOL 113 + BIOL 114"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "Liberal arts elective (LART XXX)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "Math/science elective (Math gen ed)"
+   ],
+   [
+    "4",
+    4,
+    "MATH 224 + 225 (or MATH XXX if your major needs Calc II)"
+   ],
+   [
+    "5",
+    4,
+    "MATH 224 + MATH 225"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    8,
+    "MATH 223 + 224 + 225 + 226 (or 226 swapped for MATH XXX)"
+   ],
+   [
+    "5",
+    8,
+    "MATH 224 + 225 + 226 + elective (option to test out of MATH 227)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM elective"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 104, 107 or 111"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 107 + CHEM 108"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    4,
+    "CHIN 2XX"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    4,
+    "PLSC 1CP"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    4,
+    "Elective credit"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    4,
+    "Elective (NLIB XXX)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    4,
+    "Elective credit (does NOT satisfy the Harpur writing requirement)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    4,
+    "Elective credit, Humanities gen ed (not the writing requirement)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    4,
+    "ENVI 101"
+   ],
+   [
+    "4-5",
+    4,
+    "ENVI 101 (Lab Science gen ed)"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    4,
+    "Elective (Social Science gen ed)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    4,
+    "FREN 211"
+   ],
+   [
+    "4-5",
+    4,
+    "FREN 215"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-4",
+    4,
+    "Elective (World Language gen ed)"
+   ],
+   [
+    "5",
+    4,
+    "GERM 203 or GERM 2XX"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    4,
+    "GEOG 101"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    4,
+    "ITAL 211"
+   ],
+   [
+    "4-5",
+    4,
+    "ITAL 215"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    4,
+    "JPN 2XX"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    4,
+    "Elective (World Language gen ed)"
+   ],
+   [
+    "4-5",
+    4,
+    "LAT 2XX"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    4,
+    "Elective (Social Science gen ed)"
+   ],
+   [
+    "4-5",
+    4,
+    "ECON 162"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    4,
+    "Elective (Social Science gen ed)"
+   ],
+   [
+    "4-5",
+    4,
+    "ECON 160"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    4,
+    "Elective (Aesthetics gen ed)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-4",
+    4,
+    "Elective credit"
+   ],
+   [
+    "5",
+    4,
+    "PHYS 121"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-4",
+    4,
+    "Elective credit"
+   ],
+   [
+    "5",
+    4,
+    "PHYS 122"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-4",
+    4,
+    "Elective credit"
+   ],
+   [
+    "5",
+    4,
+    "PHYS 132"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-4",
+    4,
+    "Elective credit"
+   ],
+   [
+    "5",
+    4,
+    "PHYS 131"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    4,
+    "Liberal arts elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PSYC 111"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    4,
+    "Elective credit"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    4,
+    "Elective credit"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    4,
+    "SPAN 211"
+   ],
+   [
+    "4-5",
+    4,
+    "SPAN 215"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    4,
+    "SPAN 215"
+   ],
+   [
+    "4-5",
+    4,
+    "SPAN 241"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    4,
+    "MATH 147A (or MATH 1ST)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    4,
+    "Elective (Aesthetics gen ed)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    4,
+    "Elective (Aesthetics gen ed)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    4,
+    "Elective (Aesthetics gen ed)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    4,
+    "PLSC 1AM"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    4,
+    "Elective (Social Science gen ed)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    4,
+    "Elective (Social Science gen ed)"
+   ]
+  ],
+  "Networking": [
+   [
+    "3-5",
+    4,
+    "Elective (NLIB XXX)"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Humanities gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Humanities gen ed"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Humanities gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Humanities gen ed"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — World Language gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — World Language gen ed"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     0,
+     "No credit; waives the world-language gen ed"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — World Language gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — World Language gen ed"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     0,
+     "No credit; waives the world-language gen ed"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — World Language gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — World Language gen ed"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     0,
+     "No credit; waives the world-language gen ed"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4",
+     4,
+     "FREN 211"
+    ],
+    [
+     "5",
+     4,
+     "FREN 215"
+    ],
+    [
+     "6-7",
+     8,
+     "FREN 215 + FREN 241"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     0,
+     "No credit; waives the world-language gen ed"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4",
+     4,
+     "ITAL 211"
+    ],
+    [
+     "5",
+     4,
+     "ITAL 215"
+    ],
+    [
+     "6-7",
+     8,
+     "ITAL 211 + ITAL 215"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "SPAN 215"
+    ],
+    [
+     "6-7",
+     8,
+     "SPAN 215 + SPAN 241"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     0,
+     "No credit; waives the world-language gen ed"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "Elective credit"
+    ],
+    [
+     "6",
+     8,
+     "BIOL 113 or 114 + elective"
+    ],
+    [
+     "7",
+     8,
+     "BIOL 113 + BIOL 114"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4",
+     4,
+     "CHEM elective"
+    ],
+    [
+     "5",
+     4,
+     "CHEM 104, 107 or 111"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 107 + CHEM 108"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "ENVI 101 (listed as Environmental Studies HL)"
+    ],
+    [
+     "6-7",
+     8,
+     "ENVI 101 + elective"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6",
+     8,
+     "elective credit"
+    ],
+    [
+     "7",
+     8,
+     "elective credit (Lab Science gen ed)"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Math gen ed (listed as Mathematics HL)"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Math gen ed (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Math gen ed (listed as Mathematics HL)"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Math gen ed (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Aesthetics gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Aesthetics gen ed"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Aesthetics gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Aesthetics gen ed"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Aesthetics gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Aesthetics gen ed"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Aesthetics gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Aesthetics gen ed"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Aesthetics gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Aesthetics gen ed"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Social Science gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Social Science gen ed"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Social Science gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Social Science gen ed"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Social Science gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Social Science gen ed"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Social Science gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Social Science gen ed"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "PSYC 111"
+    ],
+    [
+     "6-7",
+     8,
+     "PSYC 111 + elective"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Social Science gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Social Science gen ed"
+    ]
+   ]
+  },
+  "World Religions": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "elective credit — Humanities gen ed"
+    ],
+    [
+     "6-7",
+     8,
+     "elective credit — Humanities gen ed"
+    ]
+   ]
+  }
+ }
+}

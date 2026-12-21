@@ -1,0 +1,659 @@
+{
+ "id": "rutgers",
+ "name": "Rutgers University–New Brunswick (School of Arts & Sciences)",
+ "short": "Rutgers NB",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-21",
+ "coverage": "Rutgers–New Brunswick School of Arts and Sciences (SAS) lists. Engineering, Business, SEBS and other Rutgers schools have their own lists that can differ.",
+ "sources": [
+  {
+   "label": "Rutgers SAS: AP credit list",
+   "url": "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/credits/pre-college-credits/pre-college-credit/ap"
+  },
+  {
+   "label": "Rutgers SAS: IB credit list",
+   "url": "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/credits/pre-college-credits/pre-college-credit/ib"
+  },
+  {
+   "label": "Rutgers School of Engineering AP list",
+   "url": "https://soe.rutgers.edu/AP"
+  }
+ ],
+ "policy": [
+  "Only AP scores of 4 or 5 earn credit — no credit for a 3.",
+  "No credit for AP exams taken after high school graduation.",
+  "If you take a Rutgers course you got AP credit for, it's 'E-prefixed' and the AP credit no longer counts toward your degree.",
+  "Language AP credit doesn't decide your placement — you still take the Rutgers placement test.",
+  "AP Cybersecurity, Networking, Research and Seminar earn no credit at SAS.",
+  "Send scores with code 2765."
+ ],
+ "ibDiploma": "SAS gives credit per HL exam; it doesn't list extra credit for the Diploma (contact Rutgers about Diploma credits).",
+ "ibNote": "Only HL exams with 5, 6 or 7 earn credit. No credit for SL exams or HL scores of 4 or below.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "01:014:103 Intro to Africana Studies"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    6,
+    "01:082:105 + 01:082:106"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    10,
+    "01:119:115, 116, 117"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "01:640:151 (Calculus I)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "01:640:151 + 01:640:152 (AB subscore 4-5 = 151 if BC < 4)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    5,
+    "01:160:161 + 01:160:171"
+   ],
+   [
+    "5",
+    9,
+    "01:160:161, 162, 171"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "01:165:102 (placement test still required)"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4",
+    3,
+    "01:198:110"
+   ],
+   [
+    "5",
+    4,
+    "01:198:111 (Intro to CS)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "01:198:110"
+   ]
+  ],
+  "Cybersecurity": [],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "01:220:103"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "01:220:102"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "01:355:101"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "01:355:101, or 01:358:201 if you also have Lang credit"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "11:375:101"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "01:510:102"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "01:420:210 (placement test still required)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    6,
+    "01:470:131 + 01:470:132"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "01:790:103"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "01:790:104"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "01:450:103"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    4,
+    "01:560:131"
+   ],
+   [
+    "5",
+    8,
+    "01:560:131 + 01:560:132"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "01:565:102"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "Elective credit (Rutgers lists 'Latin Literature' and 'Latin: Vergil' — confirm for current AP Latin)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "07:700:103 (overall score must be 4+)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "01:750:203, 205"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "01:750:204, 206"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "01:750:204 + 206"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "01:750:203 + 205"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "01:640:115"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "01:830:101"
+   ]
+  ],
+  "Research": [],
+  "Seminar": [],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "01:940:203"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "01:940:215"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "01:960:211"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "Elective credit"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "Elective credit"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "Elective credit"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "01:512:103"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "01:506:101"
+   ]
+  ],
+  "Networking": []
+ },
+ "ib": {
+  "Arabic (any)": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "01:013:340"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     10,
+     "01:119:115-116 + 01:119:117"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "33:011:100"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     9,
+     "01:160:161-162 + 01:160:171"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Department review (Mandarin)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit (Chinese Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Dance elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "01:220:102-103"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "01:355:100 + 01:355:101"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "01:355:100 + 01:355:101"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "01:351:308 + 01:354:201"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "01:420:210"
+    ]
+   ],
+   "SL": []
+  },
+  "French B": {
+   "HL": [],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "01:450:102 + 01:450:103"
+    ]
+   ],
+   "SL": []
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "01:470:131-132"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "01:790:102"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Americas: 01:512:103-104 / Europe: 01:510:101-102 / Asia-Oceania: 01:506:101 + 102 / Africa-Middle East: history elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit (listed as ITGS)"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Department review"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "01:640:151 (Calculus I)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "01:640:NM (math elective, not a specific course)"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "07:700:101"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "01:730:103"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "01:750:203-204, 205-206"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese (any)": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "01:810:203"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "01:830:101"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "01:940:203"
+    ]
+   ],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     1.5,
+     "01:377:140"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "07:965:211"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Elective credit"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

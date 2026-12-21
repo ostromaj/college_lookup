@@ -1,0 +1,170 @@
+{
+ "id": "yale",
+ "name": "Yale University",
+ "short": "Yale",
+ "state": "CT",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "unitLabel": "acceleration credits",
+ "checked": "2026-12-21",
+ "coverage": "Yale College Programs of Study, Table of Acceleration Credit (Class of 2030).",
+ "sources": [
+  {
+   "label": "Yale: Table of Acceleration Credit",
+   "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/"
+  },
+  {
+   "label": "Yale College: Acceleration",
+   "url": "https://college.yale.edu/academics/acceleration"
+  }
+ ],
+ "policy": [
+  "Yale doesn't give regular course credit for AP. High scores can earn 'acceleration credits,' which only matter if you choose to graduate in fewer than 8 terms.",
+  "Only the departments listed award acceleration credit. Every other AP exam earns nothing (biology, chemistry, CS, economics, history, psychology, etc.).",
+  "Max 2 acceleration credits per subject.",
+  "Taking a lower-level Yale course in the subject forfeits the credit.",
+  "AP scores may still help placement."
+ ],
+ "ibDiploma": "No Diploma credit.",
+ "ibNote": "Yale doesn't publish an IB table. IB HL scores count only where they're 'comparable' to an eligible AP: IB 7 where AP needs a 5, IB 6-7 where AP accepts a 4.",
+ "ap": {
+  "English Language & Composition": [
+   [
+    "5",
+    1,
+    "1 acceleration credit (contact English dept. for course equivalent)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "5",
+    1,
+    "1 acceleration credit (contact English dept. for course equivalent)"
+   ]
+  ],
+  "Art History": [
+   [
+    "5",
+    1,
+    "1 acceleration credit"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (L5 placement)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (L5 placement)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (L5 placement)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (L5 placement)"
+   ]
+  ],
+  "Latin": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (L5 placement)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (L5 placement)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "5",
+    2,
+    "2 acceleration credits (Spanish; no extra for multiple Spanish tests)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "5",
+    1,
+    "1 acceleration credit"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "5",
+    1,
+    "1 acceleration credit"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    1,
+    "1 acceleration credit"
+   ],
+   [
+    "5",
+    2,
+    "2 acceleration credits"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "5",
+    1,
+    "1 acceleration credit"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    1,
+    "1 acceleration credit — only with Calc AB 5 or Calc BC 4-5 (2 if 5 on both Physics C exams)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "5",
+    1,
+    "1 acceleration credit — only with Calc AB 5 or Calc BC 4-5 (2 if 5 on both Physics C exams)"
+   ]
+  ],
+  "Physics 1": [],
+  "Physics 2": [],
+  "Chemistry": [],
+  "Computer Science A": [],
+  "Macroeconomics": [],
+  "Microeconomics": []
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "7",
+     null,
+     "Possible acceleration credit if the subject is one Yale awards for AP (see AP list). Confirm with Yale."
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "unitShort": "accel. cr"
+}

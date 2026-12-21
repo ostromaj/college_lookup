@@ -1,0 +1,317 @@
+{
+ "id": "cornell",
+ "name": "Cornell University",
+ "short": "Cornell",
+ "state": "NY",
+ "groups": [
+  "national",
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-21",
+ "coverage": "Cornell Courses of Study, 'Credit by Exam' (university-wide AP and IB articulations). Each Cornell college can apply credit differently.",
+ "sources": [
+  {
+   "label": "Cornell Courses of Study: Credit by Exam (PDF)",
+   "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/advanced-placement-standing.pdf"
+  },
+  {
+   "label": "Cornell Courses of Study: Advanced Placement & Standing",
+   "url": "https://courses.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/"
+  }
+ ],
+ "policy": [
+  "Cornell's main purpose for AP credit is placement into advanced courses.",
+  "No credit for AP history, government, art history, human geography, music theory or CS Principles.",
+  "Each Cornell college (Arts & Sciences, Engineering, CALS, etc.) decides how credit applies to your degree.",
+  "You can decline credit; taking the Cornell course you placed out of cancels the credit.",
+  "Send scores with code 2098."
+ ],
+ "ibDiploma": "No Diploma credit listed.",
+ "ibNote": "HL exams only; most need a 6 or 7.",
+ "ap": {
+  "Biology": [
+   [
+    "4",
+    4,
+    "Bio majors: general elective; others: place out of 4 cr of intro bio"
+   ],
+   [
+    "5",
+    8,
+    "Bio majors: general elective; others: place out of 8 cr of intro bio"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "5",
+    4,
+    "Placement out of CHEM 2070/2071 or 2090/2091"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "5",
+    4,
+    "Placement out of CS 1110"
+   ]
+  ],
+  "Computer Science Principles": [],
+  "Microeconomics": [
+   [
+    "5",
+    3,
+    "Placement out of ECON 1110 (Econ majors must also pass a placement exam)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "5",
+    3,
+    "Placement out of ECON 1120 (Econ majors must also pass a placement exam)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "5",
+    null,
+    "Varies by Cornell college (Arts & Sciences: a 5 can fulfill one First-Year Writing Seminar)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "5",
+    null,
+    "Varies by Cornell college"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "3 credits; placement via CASE exam"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    null,
+    "0 or 3 credits based on department exam"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    3,
+    "3 credits; placement via CASE exam"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "3 credits; take placement test + CASE"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "3 credits; department sets placement"
+   ]
+  ],
+  "US Government & Politics": [],
+  "Comparative Government & Politics": [],
+  "US History": [],
+  "European History": [],
+  "World History: Modern": [],
+  "Art History": [],
+  "Human Geography": [],
+  "Music Theory": [],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "Non-engineers: placement out of MATH 1110 (engineers: no Calc I credit)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "Non-engineers: out of MATH 1110 + 1120. Engineers: 5 = 4 cr, out of MATH 1910"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "5",
+    4,
+    "Placement out of PHYS 2207"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "5",
+    4,
+    "Placement out of PHYS 2208"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    "3-4",
+    "PHYS 1112 (3) or PHYS 2207 (4)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "5",
+    4,
+    "Placement out of PHYS 2213"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "Placement out of PSYCH 1101"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "Placement out of intro stats (not for Engineering, Nolan, Brooks students)"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "6",
+     4,
+     "Bio majors: elective (BIOG 1101F); others: out of 4 cr intro bio"
+    ],
+    [
+     "7",
+     8,
+     "Bio majors: elective (BIOG 1102F); others: out of 8 cr intro bio"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CHEM 2070/2071 or 2090/2091"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CS 1110"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "7",
+     6,
+     "ECON 1110 + ECON 1120"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Varies by Cornell college"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Varies by Cornell college"
+    ]
+   ],
+   "SL": []
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "Credit based on department exam"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Placement out of MATH 1110"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Placement out of MATH 1110"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     "3-4",
+     "PHYS 2207 (4) or PHYS 1112 (3)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Subject to department review"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

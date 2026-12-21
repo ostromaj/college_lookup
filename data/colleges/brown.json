@@ -1,0 +1,298 @@
+{
+ "id": "brown",
+ "name": "Brown University",
+ "short": "Brown",
+ "state": "RI",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-21",
+ "coverage": "Brown College AP and international exam policies (current pages).",
+ "sources": [
+  {
+   "label": "Brown: Advanced Placement (AP) Exams",
+   "url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams"
+  },
+  {
+   "label": "Brown: International exams (IB)",
+   "url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams/international-exams"
+  }
+ ],
+ "policy": [
+  "Brown gives NO course credit for AP or IB. Qualifying scores earn 'placement notations' worth 0.0 credits: they let you skip into higher courses and may count toward some concentration requirements.",
+  "Three to six approved notations can let you apply to graduate a semester early (you still need 30 course credits).",
+  "You can decline notations in your first semester; once posted, you can't take that course."
+ ],
+ "ibDiploma": "No Diploma credit.",
+ "ibNote": "IB HL scores can earn placement notations only (no course credit).",
+ "ap": {
+  "African American Studies": [],
+  "Studio Art: 2-D Design": [],
+  "Studio Art: 3-D Design": [],
+  "Studio Art: Drawing": [],
+  "Art History": [
+   [
+    "5",
+    0,
+    "Retroactive HIST notation after a 1000-level HIAA course"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    0,
+    "BIOL 0200 placement notation"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    0,
+    "MATH 0090 notation"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    0,
+    "MATH 0090 notation"
+   ],
+   [
+    "4-5",
+    0,
+    "MATH 0090 + 0100 notations"
+   ]
+  ],
+  "Precalculus": [],
+  "Chemistry": [
+   [
+    "3",
+    0,
+    "CHEM 0100 notation only after completing CHEM 0330"
+   ],
+   [
+    "4-5",
+    0,
+    "Place into CHEM 0330; CHEM 0100 notation after completing it"
+   ]
+  ],
+  "Chinese Language & Culture": [],
+  "Computer Science A": [],
+  "Computer Science Principles": [],
+  "Macroeconomics": [
+   [
+    "4-5",
+    0,
+    "ECON 0110 notation — needs 4-5 on BOTH Macro and Micro"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    0,
+    "ECON 0110 notation — needs 4-5 on BOTH Macro and Micro"
+   ]
+  ],
+  "English Language & Composition": [],
+  "English Literature & Composition": [],
+  "Environmental Science": [
+   [
+    "5",
+    0,
+    "ENVS 0490 notation"
+   ]
+  ],
+  "European History": [
+   [
+    "5",
+    0,
+    "Retroactive HIST notation after a 1000-level HIST course"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    0,
+    "FREN 0400 notation"
+   ],
+   [
+    "5",
+    0,
+    "FREN 0500 notation"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    0,
+    "GRMN 0400 notation"
+   ]
+  ],
+  "US Government & Politics": [],
+  "Comparative Government & Politics": [],
+  "Human Geography": [],
+  "Italian Language & Culture": [
+   [
+    "4",
+    0,
+    "ITAL 0300 notation"
+   ],
+   [
+    "5",
+    0,
+    "ITAL 0400 notation"
+   ]
+  ],
+  "Japanese Language & Culture": [],
+  "Latin": [
+   [
+    "4-5",
+    0,
+    "Retroactive LATN notation after a 1000-level LATN course with B+"
+   ]
+  ],
+  "Music Theory": [],
+  "Physics 1": [
+   [
+    "5",
+    0,
+    "Retroactive PHYS 0030 notation (needs 5 on Physics 1 AND 2, plus a Brown physics course)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "5",
+    0,
+    "Retroactive PHYS 0030 notation (needs 5 on Physics 1 AND 2, plus a Brown physics course)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    0,
+    "Retroactive PHYS 0030 notation after a Brown physics course"
+   ]
+  ],
+  "Psychology": [],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    0,
+    "Retroactive HISP notation after an advanced HISP course"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    0,
+    "Retroactive HISP notation after an advanced HISP course"
+   ]
+  ],
+  "Statistics": []
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "BIOL 0200 notation"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     0,
+     "Placement into CHEM 0330"
+    ],
+    [
+     "6-7",
+     0,
+     "CHEM 0100 + CHEM 0330 notations"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     0,
+     "ECON 0110 notation"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "One unassigned HIST notation"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5",
+     0,
+     "MATH 0090 notation"
+    ],
+    [
+     "6-7",
+     0,
+     "MATH 0090 and/or 0100 notations"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     0,
+     "MATH 0090 notation"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     0,
+     "MATH 0090 notation"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Retroactive PHYS 0030 notation after a Brown physics course"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [],
+   "SL": []
+  }
+ }
+}
