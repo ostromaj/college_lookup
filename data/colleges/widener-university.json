@@ -1,0 +1,746 @@
+{
+ "id": "widener-university",
+ "name": "Widener University",
+ "short": "Widener",
+ "state": "PA",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Widener University"
+ ],
+ "coverage": "AP policy 'Fall 2026' (dated 02/11/2026). IB science chart updated August 2023; IB humanities and social science chart last updated December 2016. Both IB charts are still the ones linked from Widener's credit page.",
+ "sources": [
+  {
+   "label": "AP, IB & Dual Enrollment Credit",
+   "url": "https://www.widener.edu/ap-ib-dual-enrollment-credit"
+  },
+  {
+   "label": "Advanced Placement Policy, Fall 2026 (PDF)",
+   "url": "https://www.widener.edu/sites/default/files/2026-02/ADV%20PLACEMENT%20POLICY%202026%20Fall.pdf"
+  },
+  {
+   "label": "IB science equivalencies (PDF)",
+   "url": "https://www.widener.edu/sites/default/files/2023-08/Science-Division-IB-Fall-2023.pdf"
+  },
+  {
+   "label": "IB humanities and social science equivalencies (PDF)",
+   "url": "https://www.widener.edu/sites/default/files/2019-06/college-credit-ib-equiv-hum-and-soc-sci-2016.pdf"
+  }
+ ],
+ "policy": [
+  "Send official scores to the Office of Undergraduate Admission (One University Place, Chester, PA 19013) as soon as available and before your first semester.",
+  "The IB humanities and social science chart was last updated December 2016; confirm IB awards with Widener.",
+  "The IB humanities chart also lists Modern Greek and Turkish, and has a second Psychology line with no level (PSY 10A, 3 credits, score 4)."
+ ],
+ "ibDiploma": "The official pages checked do not mention extra credit for earning the IB Diploma.",
+ "ibNote": "The science chart lists HL only (Biology and Math 5 or higher, Physics 4 or higher). The 2016 humanities and social science chart lists some SL exams too, with a minimum of 5 (4 for Psychology and Anthropology).",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AFAS 101"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "AH 102"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "BIOL 101"
+   ],
+   [
+    "4-5",
+    6,
+    "To be reviewed by faculty"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "MATH 131"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 141"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    8,
+    "MATH 131 + 132"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 141 + 142"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 120"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CHEM 100-level elective"
+   ],
+   [
+    "4-5",
+    6,
+    "CHEM 175 + 176"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "FREE 300-level elective"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "FREN 300-level elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GRMN 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GRMN 300-level elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "ITAL 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ITAL 300-level elective"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "FREE 300-level elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "FREE 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "FREE 300-level elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "SPAN 300-level elective"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 200-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "SPAN 300-level elective"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    4,
+    "CSCI 152"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSCI 200-level elective"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 101"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 102"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "ENVR 100"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    6,
+    "HIST 102 + HIST 100-level"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLS 101"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLS 102"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "SSCI 100-level elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "EC 101"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "EC 202"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUS 120"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    5,
+    "PHYS 141 + 143"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    5,
+    "PHYS 142 + 144"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 161 + 163"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 100-level elective"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 105"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "FREE 100-level elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "FREE 100-level elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 119"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "FREE 100-level elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "FREE 100-level elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "FREE 100-level elective"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 121"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 121 + 122"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 100-level elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ML 20A & ML 20B"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "ML 10A & ML 10B"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "AS 131 (listed as Design) (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "AS 131 (listed as Design) (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "AS 131 & HUM 10A"
+    ]
+   ]
+  },
+  "Chinese (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CHNS 201 & 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "CHNS 101 & 102"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 101 (listed as English HL)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 101 (listed as English HL)"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "FREN 201 & 202"
+    ]
+   ]
+  },
+  "German (any)": {
+   "SL": [
+    [
+     "5-7",
+     6,
+     "GERM 101 & 102"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ML 20A & 20B"
+    ]
+   ]
+  },
+  "Hebrew (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "HUM 10A & 10B"
+    ]
+   ]
+  },
+  "Hindi (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ML 20A & 20B"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "American History: HIST 121 & 122"
+    ],
+    [
+     "5-7",
+     6,
+     "European History: HIST 101 & 102 (chart does not say HL or SL)"
+    ],
+    [
+     "5-7",
+     3,
+     "East Asia, Islamic or African History: HIST 30A (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "European History: HIST 101 & 102 (chart does not say HL or SL)"
+    ],
+    [
+     "5-7",
+     3,
+     "East Asia, Islamic or African History: HIST 30A (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Italian (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ITAL 20A & 20B"
+    ]
+   ]
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ML 20A & 20B"
+    ]
+   ]
+  },
+  "Portuguese (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ML 20A & 20B"
+    ]
+   ]
+  },
+  "Russian (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ML 20A & 20B"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUS 102 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUS 102 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHIL 115 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PHIL 115 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "SL": [
+    [
+     "5-7",
+     6,
+     "SPAN 101 & 102"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     6,
+     "SPAN 201 & 202"
+    ]
+   ]
+  },
+  "Theatre": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "HUM 10A"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     6,
+     "HUM 10A"
+    ]
+   ]
+  },
+  "World Religions": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HUM 320 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "HUM 320 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ANTH 10A (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ANTH 10A (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Psychology": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PSY 105"
+    ]
+   ],
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PSY 105 & PSY 10A"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BIOL 101 Principles of Biological Systems"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     "4-6",
+     "CHEM 175 + 176, or CHEM 101 + 103 lab"
+    ],
+    [
+     "6-7",
+     "4-8",
+     "CHEM 175 + 177 + 176 + 178, or CHEM 101 + 103"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-6",
+     4,
+     "MATH 141 Calculus I (listed as Mathematics HL)"
+    ],
+    [
+     "7",
+     "4-8",
+     "MATH 131 + 132 Calculus I and II with Review, 8 cr. (listed as Mathematics HL; the chart's '5 or above' line, MATH 141 for 4 cr., also covers a 7, so confirm which applies)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-6",
+     4,
+     "MATH 141 Calculus I (listed as Mathematics HL)"
+    ],
+    [
+     "7",
+     "4-8",
+     "MATH 131 + 132 Calculus I and II with Review, 8 cr. (listed as Mathematics HL; the chart's '5 or above' line, MATH 141 for 4 cr., also covers a 7, so confirm which applies)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "PHYS 161 + 162"
+    ]
+   ]
+  }
+ }
+}

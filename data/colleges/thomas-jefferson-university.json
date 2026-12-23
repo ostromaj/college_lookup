@@ -1,0 +1,327 @@
+{
+ "id": "thomas-jefferson-university",
+ "name": "Thomas Jefferson University",
+ "short": "Jefferson",
+ "state": "PA",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Thomas Jefferson University"
+ ],
+ "coverage": "Advanced Placement (AP) undergraduate policy table, effective for the 2026-2027 academic year.",
+ "sources": [
+  {
+   "label": "Advanced Placement (AP) policy",
+   "url": "https://www.jefferson.edu/life-at-jefferson/handbooks/policies/undergraduate-policies/advanced-placement.html"
+  },
+  {
+   "label": "Credit for Prior Learning (IB rule)",
+   "url": "https://www.jefferson.edu/life-at-jefferson/handbooks/policies/undergraduate-policies/credit-prior-learning.html"
+  }
+ ],
+ "policy": [
+  "AP credit must apply to your program, and some programs may not have room for every exam. Confirm with enroll@jefferson.edu.",
+  "If you have both dual-enrollment credit and an AP score for the same course, the dual-enrollment course is used; credit is not given twice.",
+  "The table lists AP Research and AP Seminar as 3 elective credits but leaves the required score blank; confirm with college.",
+  "IB: Jefferson says credit may be awarded for honors-level courses with a minimum score of 5. No subject-by-subject IB chart was found."
+ ],
+ "ibDiploma": "No IB Diploma information found.",
+ "ibNote": "Jefferson says credit may be awarded for honors-level IB courses with a minimum score of 5; no exam-by-exam chart was found.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "ADIV 198 American Diversity"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ARTH 101 or ARTH 102"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL 101 (non-science majors only)"
+   ],
+   [
+    "4-5",
+    3,
+    "BIOL 101 (counts as an elective for science majors)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH 102 (Pre-Calculus)"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 111 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 111 Calculus I"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 111 and 112: 4 credits for MATH 111, plus exemption from MATH 112 if your major requires it (advisor picks a substitute course)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CHEM 101 (non-science majors only)"
+   ],
+   [
+    "4-5",
+    3,
+    "CHEM 101 (counts as an elective for science majors)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "GDIV 198 or GCIT 398 (Global Diversity or Global Citizenship)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GCIT 398 Global Citizenship; LAW 203 for Law and Society majors"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "Elective; ENGR 104 Intro to Computing for engineering majors"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "DRAW 101 Drawing I"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "WRIT 101 Written Seminar I"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "SCI 101 Environmental Science or SCI 110 Landscape Ecology"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "GDIV 198 Global Diversity"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GDIV 198 Global Diversity"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    3,
+    "GDIV 198 Global Diversity"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "GDIV 198 Global Diversity"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    3,
+    "FREN 101 (can count as Global Diversity, Global Citizenship or Language Minor)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    3,
+    "GERM 101 (can count as Global Diversity, Global Citizenship or Language Minor)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    3,
+    "ITAL 101 (can count as Global Diversity, Global Citizenship or Language Minor)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "JAPN 101 (can count as Global Diversity, Global Citizenship or Language Minor)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    3,
+    "SPAN 101 (can count as Global Diversity, Global Citizenship or Language Minor)"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 205 (Global Citizenship for non-business majors)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 206"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYC 203/L Physics II with lab"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYC 201/L Physics I with lab"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    3,
+    "PHYC 101 General Physics"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    "3-4",
+    "MATH 102 Pre-Calculus (3 credits) or MATH 110 Pre-Calculus for Science & Engineers (4 credits)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 101"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "ABA 201 (business) or STAT 220 (health sciences/psychology)"
+   ],
+   [
+    "4-5",
+    3,
+    "ABA 201 (business) or STAT 220 (health sciences/psychology); STAT 220 for pre-med students requires this 4 or 5"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    3,
+    "AVIS 198 American Visions"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "LAW 105 for Law and Society majors; ADIV 198 for others"
+   ]
+  ]
+ },
+ "ib": {}
+}

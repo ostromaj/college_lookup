@@ -1,0 +1,666 @@
+{
+ "id": "saint-joseph-s-university",
+ "name": "Saint Joseph's University",
+ "short": "SJU",
+ "state": "PA",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Saint Joseph's University"
+ ],
+ "coverage": "AP and IB required score and equivalency charts currently linked from SJU's Advising Center page (charts are undated).",
+ "sources": [
+  {
+   "label": "Advising: AP and IB transfer credit",
+   "url": "https://www.sju.edu/offices/advising/resources/ap-credits"
+  },
+  {
+   "label": "AP required scores and equivalency chart",
+   "url": "https://docs.google.com/document/d/1VntXTK-bWPWW-Q6CkaRhWcKJLzV7e0Db/preview"
+  },
+  {
+   "label": "IB required scores and equivalency chart",
+   "url": "https://docs.google.com/document/d/16Kd_nyPEssjZ5qj5C2TGpmAJ--40JuEKHzOghYcpO-M/preview"
+  },
+  {
+   "label": "Transfer information and policies",
+   "url": "https://www.sju.edu/admission/transfer/transfer-information-policies"
+  }
+ ],
+ "policy": [
+  "Send official College Board or IB score reports to Saint Joseph's (College Board code 2801). No credit is awarded until the official report arrives.",
+  "AP generally needs a 4 or 5. The AP chart lists courses but not credit amounts.",
+  "IB credit is for Higher Level only, generally 5 or higher (some subjects need a 6). The transfer policy page says credit is given for up to three HL classes.",
+  "No credit for both AP and IB for the same course.",
+  "Maximum of 75 earned college credits may be transferred in.",
+  "The AP chart also has a Latin: Vergil line (score 4: LAT 202; 5: LAT 202 and 301), a discontinued exam title.",
+  "CCC = Cornerstone Core Curriculum (general education)."
+ ],
+ "ibDiploma": "The official pages checked do not mention extra credit for earning the IB Diploma.",
+ "ibNote": "HL only: no credit is considered for Standard Level IB exams.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    null,
+    "ART 196"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    null,
+    "ART 196"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    null,
+    "ART 196"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    null,
+    "ART 196"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    null,
+    "BIO 161: Human Organism"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    null,
+    "CHM 100: Chemistry for the Consumer"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4",
+    null,
+    "CHN 202: Intermediate Chinese II; fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "CHN 202: Intermediate Chinese II and CHN 301: Chinese Conv and Comp; fulfills CCC Non-Native Language"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    null,
+    "CSC 120: Computer Science I"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    null,
+    "CSC 196: Computer Science Elective"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    null,
+    "CSC 196: Computer Science Elective"
+   ]
+  ],
+  "Networking": [
+   [
+    "4-5",
+    null,
+    "CSC 196: Computer Science Elective"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    null,
+    "ECN 101; fulfills CCC Social Science"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    null,
+    "ECN 102; fulfills CCC Social Science"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    null,
+    "ENG 101: Craft of Language; fulfills CCC Rhetoric & Comp"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    null,
+    "ENG 101: Craft of Language (ENG 113 if you have credit for both English exams); fulfills CCC Rhetoric & Comp"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    null,
+    "ENV 105: The Environment"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    null,
+    "FRE 202: Intermediate French II; fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "FRE 202: Intermediate French II and FRE 301: French Conversation; fulfills CCC Non-Native Language"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    null,
+    "GRM 202: Intermediate German II; fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "GRM 202: Intermediate German II and GRM 301: German Conversation; fulfills CCC Non-Native Language"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    null,
+    "POL 196; fulfills CCC Social Science"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    null,
+    "POL 113: Intro to Comparative Politics; fulfills CCC Social Science"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    null,
+    "HIS 196: History elective (listed as African American History)"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    null,
+    "HIS 296"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    null,
+    "HIS 201 and HIS 202: History of the United States"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    null,
+    "HIS 101; fulfills CCC World History"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    null,
+    "INT 196: Interdisciplinary Elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    null,
+    "ITA 202: Intermediate Italian II; fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "ITA 202: Intermediate Italian II and ITA 301: Italian Conversation; fulfills CCC Non-Native Language"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    null,
+    "JPN 202: Intermediate Japanese II; fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "JPN 202: Intermediate Japanese II and JPN 301: Japanese Conversation; fulfills CCC Non-Native Language"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    null,
+    "MAT 120 Precalculus; fulfills CCC Mathematics"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    null,
+    "MAT 161: Calculus I (also for the AB subscore on BC); fulfills CCC Mathematics"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    null,
+    "MAT 161 and MAT 162: Calculus I and II; fulfills CCC Mathematics"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    null,
+    "MTF 151: Music Fundamentals; fulfills CCC FPADC"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    null,
+    "PHY 101 and 101L: General Physics I with lab; fulfills CCC Natural Science"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    null,
+    "PHY 102 and 102L: General Physics II with lab; fulfills CCC Natural Science"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    null,
+    "PHY 105 and 105L: University Physics I with lab; fulfills CCC Natural Science"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    null,
+    "PHY 106 and 106L: University Physics II with lab; fulfills CCC Natural Science"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    null,
+    "PSY 100: Introductory Psychology; fulfills CCC Social Science"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    null,
+    "SPA 202: Intermediate Spanish II; fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "SPA 202: Intermediate Spanish II and SPA 301: Spanish Conversation; fulfills CCC Non-Native Language"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    null,
+    "SPA 202: Intermediate Spanish II (chart's 'Spanish Language or Literature' line); fulfills CCC Non-Native Language"
+   ],
+   [
+    "5",
+    null,
+    "SPA 301: Spanish Conversation (the chart's 'Spanish Language or Literature' line also lists SPA 202 at a 5; confirm with college); fulfills CCC Non-Native Language"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    null,
+    "MAT 118: Introduction to Statistics; fulfills CCC Mathematics"
+   ]
+  ]
+ },
+ "ib": {
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ART 196 (level not stated; SJU gives HL credit only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     4,
+     "BIO 165/165L Exploring the Living World with lab"
+    ],
+    [
+     "6-7",
+     8,
+     "BIO 101/101L Cells and BIO 102/102L Genetics with labs"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BUS 196 elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "CHM 120 and CHM 125 General Chemistry I and II (sample lab work required for approval of CHM 120L and 125L)"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "LAT 201 (listed as Classical Languages) (level not stated; SJU gives HL credit only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "INT 296 (listed as Classical Languages) (level not stated; SJU gives HL credit only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CSC 120 Computer Science I"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "INT 196 elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "INT 196 elective (level not stated; SJU gives HL credit only)"
+    ],
+    [
+     "5-7",
+     3,
+     "CSC 196 elective (listed as Information Technology in a Global World)"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ECN 196 elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENV 105"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "MTF 191 Introduction to Film"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "INT 196 elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "POL 115 Global Politics"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "History of the Americas: HIS 296 elective"
+    ],
+    [
+     "6-7",
+     null,
+     "All other History exams: see the History Department Chair"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "ENG 196 English elective (listed as Language A)"
+    ],
+    [
+     "6-7",
+     3,
+     "ENG 101 Craft of Language (listed as Language A)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "ENG 196 English elective (listed as Language A)"
+    ],
+    [
+     "6-7",
+     3,
+     "ENG 101 Craft of Language (listed as Language A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5",
+     3,
+     "MAT 120 (level not stated; SJU gives HL credit only)"
+    ],
+    [
+     "6-7",
+     7,
+     "MAT 120 and MAT 161 (level not stated; SJU gives HL credit only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5",
+     3,
+     "MAT 120 (level not stated; SJU gives HL credit only)"
+    ],
+    [
+     "6-7",
+     7,
+     "MAT 120 and MAT 161 (level not stated; SJU gives HL credit only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "MTF 151 Music Fundamentals"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5",
+     3,
+     "Intermediate Language II (202 course in that language)"
+    ],
+    [
+     "6-7",
+     6,
+     "Intermediate Language II (202) and Conversation (301)"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "PHL 260 Philosophy of Human Nature"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PHY 105 and PHY 106 University Physics I and II"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "PSY 100 Introductory Psychology"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SOC 103 Introduction to Anthropology"
+    ]
+   ],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "EPH 120 Foundations of Exercise Science (level not stated; SJU gives HL credit only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "MTF 161 Introduction to Theatre"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

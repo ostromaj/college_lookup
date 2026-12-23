@@ -1,0 +1,611 @@
+{
+ "id": "robert-morris-university",
+ "name": "Robert Morris University",
+ "short": "RMU",
+ "state": "PA",
+ "groups": [
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Robert Morris University"
+ ],
+ "coverage": "RMU AP/IB course equivalency chart currently linked from the AP & IB Credit page (PDF last modified September 2026).",
+ "sources": [
+  {
+   "label": "AP & IB Credit",
+   "url": "https://rmu.edu/admissions/undergraduate/ap-ib-credit"
+  },
+  {
+   "label": "AP/IB course equivalency chart (PDF)",
+   "url": "https://www.rmu.edu/system/files/user_files/AP-IB%20Credit.pdf"
+  }
+ ],
+ "policy": [
+  "The chart lists the RMU course awarded but not the number of credits.",
+  "AP exams need a 3. Most IB exams need a 4; IB math needs a 5.",
+  "The chart also has lines for Geography (GEOG1020), Business Calculus (MATH2040) and IB Mathematics Studies SL (score 5, MATH1020).",
+  "Questions: RMU Admissions, admissions@rmu.edu."
+ ],
+ "ibDiploma": "The official pages checked do not mention extra credit for earning the IB Diploma.",
+ "ibNote": "The chart allows SL or HL for Biology, Chemistry and Physics; most other IB lines do not name a level.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    null,
+    "ARTM1030"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    null,
+    "ARTM1010"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    null,
+    "ARTM1020"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    null,
+    "BIOL1310/1315"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    null,
+    "CHEM1210/1215"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    null,
+    "OPEL1999"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    null,
+    "INFS2151"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    null,
+    "CSCI1010"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    null,
+    "CYBS2000"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    null,
+    "ECON1030"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    null,
+    "ECON1020"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    null,
+    "ENGL1100"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    null,
+    "ELIT1999"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    null,
+    "ENVS 1160"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    null,
+    "FREN1010"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    null,
+    "GRMN1010"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    null,
+    "POLS1020"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    null,
+    "OPEL1999"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    null,
+    "HIST1200"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    null,
+    "HIST1100"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    null,
+    "HIST1700 (listed as History: World)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    null,
+    "OPEL1999"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    null,
+    "MATH 2040"
+   ],
+   [
+    "4-5",
+    null,
+    "MATH2070"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    null,
+    "MATH2070"
+   ],
+   [
+    "4-5",
+    null,
+    "MATH2070 & MATH2170"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    null,
+    "HUMA1010"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    null,
+    "PHYS2610/2615"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    null,
+    "PHYS2610/2615"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    null,
+    "PHYS 1210/1215"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    null,
+    "PHYS2210/2215"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    null,
+    "PSYC1010"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    null,
+    "SPAN1010"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    null,
+    "OPEL1999"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    null,
+    "STAT2110"
+   ]
+  ]
+ },
+ "ib": {
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "ARTM1010 (listed as Art and Visual Design) (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "ARTM1010 (listed as Art and Visual Design) (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "BIOL1310/1315"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "BIOL1310/1315"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "CHEM 1210/1215"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "CHEM 1210/1215"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "ELIT1999 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "ELIT1999 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "FREN1010 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "FREN1010 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "GRMN1010 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "GRMN1010 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "History of Americas: HIST1100 or HIST1200 (chart does not say HL or SL)"
+    ],
+    [
+     "4-7",
+     null,
+     "History of Europe: HIST1500 or HIST1600 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "History of Americas: HIST1100 or HIST1200 (chart does not say HL or SL)"
+    ],
+    [
+     "4-7",
+     null,
+     "History of Europe: HIST1500 or HIST1600 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "4-7",
+     null,
+     "OPEL1999 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "MATH2070 (listed as Mathematics SL, an older course name)"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     null,
+     "MATH2070 (listed as Mathematics HL, an older course name)"
+    ],
+    [
+     "6-7",
+     null,
+     "MATH2170 (listed as Mathematics HL; confirm whether MATH2070 is also awarded)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "MATH2070 (listed as Mathematics SL, an older course name)"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     null,
+     "MATH2070 (listed as Mathematics HL, an older course name)"
+    ],
+    [
+     "6-7",
+     null,
+     "MATH2170 (listed as Mathematics HL; confirm whether MATH2070 is also awarded)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "HUMA1010 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "HUMA1010 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "HUMA1010 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "HUMA1010 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "PSYS1210/PHYS1215 as printed (likely PHYS 1210/1215; confirm with college)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "PSYS1210/PHYS1215 as printed (likely PHYS 1210/1215; confirm with college)"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "PSYC1010 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "PSYC1010 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "SPAN1010 (the chart has a separate Spanish B line) (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "SPAN1010 (the chart has a separate Spanish B line) (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "SPAN1020 (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "SPAN1020 (chart does not say HL or SL)"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "THEA1050 (HUMA1010) (chart does not say HL or SL)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "THEA1050 (HUMA1010) (chart does not say HL or SL)"
+    ]
+   ]
+  }
+ }
+}
