@@ -1,0 +1,313 @@
+{
+ "id": "american-university",
+ "name": "American University",
+ "short": "American",
+ "aliases": [
+  "American University"
+ ],
+ "state": "DC",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "AP: 'AP Course Equivalencies at AU', transcribed from AU's transfer database 4/30/2026. IB: AU directs students to its online transfer database for course equivalencies, so no IB rows are listed here.",
+ "sources": [
+  {
+   "label": "AU AP course equivalencies (PDF)",
+   "url": "https://www.american.edu/provost/undergrad/firstyearadvising/upload/ap-course-equivalencies-at-au-260430.pdf"
+  },
+  {
+   "label": "AU Admissions: Exam Credit",
+   "url": "https://www-cdn.american.edu/admissions/exam-credit.cfm"
+  },
+  {
+   "label": "AU Transfer Articulation (IB lookup)",
+   "url": "https://www-cdn.american.edu/provost/registrar/transfer/index.cfm"
+  }
+ ],
+ "policy": [
+  "At most 30 credits from AP, IB, CLEP and other approved exams combined.",
+  "Exams must be completed before enrolling; AU must receive scores by the end of your second enrolled term; scores more than six years old are not accepted.",
+  "Exam credit can count toward a major, minor or electives, but not AU Core requirements (except the first writing course).",
+  "A 4 or 5 on AP English Language, AP Capstone, or a 5+ on a Higher Level IB exam may satisfy the first College Writing course.",
+  "For IB credit, look up each exam in AU's Transfer Evaluation System (linked in sources) or ask an advisor."
+ ],
+ "ibDiploma": "No Diploma benefit is stated in the pages checked.",
+ "ibNote": "AU accepts IB credit, but check each HL or SL exam in AU's transfer database.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "ARTS-1XX"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "ARTS-2XX"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "ARTH-105X"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIO-110X + BIO-210"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH-221X"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    4,
+    "MATH-2XX"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    8,
+    "CHEM-110/111 + CHEM-210/211"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "5",
+    5,
+    "ELEC-2XX elective"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "GOVT-130"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSC-148"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    4,
+    "CSC-1XX"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "ARTS-205"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "WRT-AP; with WRT-106 fulfills Written Information Literacy I"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    6,
+    "LIT-1XX"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "ENVS-250"
+   ],
+   [
+    "4-5",
+    4,
+    "ENVS-160"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    6,
+    "HIST-110X + HIST-140X"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "5",
+    4,
+    "ELEC-2XX elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "5",
+    4,
+    "ELEC-2XX elective"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "SISU-1XX"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "5",
+    4,
+    "ELEC-2XX elective"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "5",
+    5,
+    "ELEC-2XX elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "LIT-1XX"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON-100"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON-200"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "5",
+    6,
+    "MUSC-124 + MUSC-126"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS-105"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS-205"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS-210"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS-110X"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC-100"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    3,
+    "WRT-AP, listed as Research + Seminar (Capstone); with WRT-106 fulfills Written Information Literacy I"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    3,
+    "WRT-AP; with WRT-106 fulfills Written Information Literacy I"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "5",
+    4,
+    "ELEC-2XX elective"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "5",
+    3,
+    "ELEC-3XX elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "STAT-202X"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "GOVT-110"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "HIST-205 + HIST-206"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "HIST-1XX"
+   ]
+  ]
+ },
+ "ib": {}
+}

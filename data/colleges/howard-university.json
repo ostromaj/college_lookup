@@ -1,0 +1,645 @@
+{
+ "id": "howard-university",
+ "name": "Howard University",
+ "short": "Howard",
+ "aliases": [
+  "Howard University"
+ ],
+ "state": "DC",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "AP and IB charts from 2022 (both last updated 8/3/2022), still the ones linked by Howard's Registrar, plus the 2025-2026 Undergraduate Catalogue rules. No newer chart found.",
+ "sources": [
+  {
+   "label": "Howard Registrar: transfer credit and exam charts",
+   "url": "https://howard.edu/registrar/transfer-credit-articulation-agreements"
+  },
+  {
+   "label": "Howard AP credit chart",
+   "url": "https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:76f71988-82d2-4d6a-8870-6c813dc1b21d"
+  },
+  {
+   "label": "Howard IB credit chart",
+   "url": "https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:0bf45a32-79d1-48cc-bb01-99ae9c77a21d"
+  },
+  {
+   "label": "Howard Undergraduate Catalogue 2025-2026",
+   "url": "https://ous.howard.edu/sites/ous.howard.edu/files/2026-03/Howard__University_Undergraduate_Catalog_2025-2026.pdf"
+  }
+ ],
+ "policy": [
+  "A score of 4 is generally required for AP; some subjects accept 3. (The 2025-26 catalog states a minimum of 3, with some departments requiring 4 or 5.)",
+  "Send AP scores directly from College Board and IB results directly from IB; high school transcripts are not accepted.",
+  "AP Studio Art 2-D is listed as under department review (exemption from ARTF 087).",
+  "AP English Language is not listed on the current AP chart; confirm with Howard.",
+  "The charts date from 2022, so confirm current awards with Howard."
+ ],
+ "ibDiploma": "The 2025-26 catalog says students must complete the full IB Diploma to receive IB credit. The Registrar's web page and IB chart do not mention this, so confirm with Howard.",
+ "ibNote": "Only Higher Level exams count, with a minimum of 4. A 5 or higher often earns a second course.",
+ "ap": {
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    0,
+    "Exempt from ARTF 089"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    0,
+    "Exempt from ARTF 001"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4",
+    3,
+    "ENGL 014"
+   ],
+   [
+    "5",
+    6,
+    "ENGL 014 & 015"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS 003"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST 151"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "HIST 101"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 001"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 002"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 050"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS 010"
+   ]
+  ],
+  "US History": [
+   [
+    "4",
+    3,
+    "HIST 009"
+   ],
+   [
+    "5",
+    6,
+    "HIST 009 & 010"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4",
+    3,
+    "HIST 001"
+   ],
+   [
+    "5",
+    6,
+    "HIST 001 & 002"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 156"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 156 & 157"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CSCI 100"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CSCI 100"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "MATH 009"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    4,
+    "BIOL 101"
+   ],
+   [
+    "5",
+    8,
+    "BIOL 101 & 102"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    5,
+    "CHEM 003 & 005"
+   ],
+   [
+    "5",
+    10,
+    "CHEM 003, 004, 005 & 006"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "BIOL 801"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 014 & 024 (also requires proficiency in Calculus II)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 013 & 023"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    5,
+    "PHYS 001"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    5,
+    "PHYS 002"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "CHIN 050 (exempt from 001-004)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 040 or 050 (exempt from 001-004)"
+   ],
+   [
+    "4-5",
+    6,
+    "FREN 040 & 050 (exempt from 001-004)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GERM 040 or 050 (exempt from 001-004)"
+   ],
+   [
+    "4-5",
+    6,
+    "GERM 040 & 050 (exempt from 001-004)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "JAPN 040 or 050 (exempt from 001-004)"
+   ],
+   [
+    "4-5",
+    6,
+    "JAPN 040 & 050 (exempt from 001-004)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 040 or 050 (exempt from 001-004)"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 040 & 050 (exempt from 001-004)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 040"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 040 & 050"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "4",
+     4,
+     "BIOL 101 (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     8,
+     "BIOL 101 & 102 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4",
+     5,
+     "CHEM 003 & 005 (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     10,
+     "CHEM 003, 004, 005 & 006 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CSCI 100 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ECON 001 (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "ECON 001 & 002 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "HIST 101 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "POLS 128 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4",
+     3,
+     "History: HIST 050. History of the Americas: HIST 009. History of Europe: HIST 050 or 051 (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     "3-6",
+     "History: HIST 050 & 051. History of the Americas: HIST 009 & 010. History of Europe is listed only at minimum 4 (HIST 050 or 051, 3 credits); confirm with college (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ENGL 014 (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "ENGL 014 & 015 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ENGL 014 (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "ENGL 014 & 015 (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6",
+     4,
+     "MATH 156 (listed as Mathematics) (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "7",
+     4,
+     "MATH 157 (listed as Mathematics; confirm whether MATH 156 is also awarded) (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6",
+     4,
+     "MATH 156 (listed as Mathematics) (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "7",
+     4,
+     "MATH 157 (listed as Mathematics; confirm whether MATH 156 is also awarded) (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     10,
+     "PHYS 001 & 002 (non-engineering majors) (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "6-7",
+     8,
+     "PHYS 013/014 & 023/024 (engineering majors) (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  },
+  "Any subject (any)": {
+   "SL": []
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "4",
+     3,
+     "040 or 050 of the language (2025-26 catalog: full Diploma required)"
+    ],
+    [
+     "5-7",
+     6,
+     "040 and 050 of the language (2025-26 catalog: full Diploma required)"
+    ]
+   ]
+  }
+ }
+}

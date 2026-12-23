@@ -1,0 +1,837 @@
+{
+ "id": "william-and-mary",
+ "name": "William & Mary",
+ "short": "William & Mary",
+ "aliases": [
+  "William & Mary"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "W&M Pre-Matriculation Test Credits 2026-2027 (AP and IB grid).",
+ "sources": [
+  {
+   "label": "W&M Pre-Matriculation Test Table 2026-2027 (PDF)",
+   "url": "https://www.wm.edu/offices/registrar/_documents/catalog/prematriculationexamtable.pdf"
+  },
+  {
+   "label": "W&M Undergraduate Catalog: Requirements for Degrees",
+   "url": "https://catalog.wm.edu/undergraduate/requirements-degrees/"
+  },
+  {
+   "label": "W&M Registrar: AP, IB and other test credits",
+   "url": "https://www.wm.edu/offices/registrar/student-records/transfer-test-credit/ap-ib/"
+  }
+ ],
+ "policy": [
+  "Minimum scores vary a lot by subject.",
+  "Send official scores directly from College Board or IBO; scores from you or your high school are not accepted. W&M's CEEB code is 005115.",
+  "Exams must be taken before entering W&M (before or within six months after high school graduation).",
+  "Exam credit can't satisfy COLL 100, 150, 200, 300, 350 or 400 requirements.",
+  "AP Studio Art (Drawing, 2-D, 3-D), IB Music and IB Visual Arts go to departmental review.",
+  "History majors may apply up to 6 hours of AP or IB history credit to the major."
+ ],
+ "ibDiploma": "No extra credit for the Diploma.",
+ "ibNote": "Both HL and some SL exams earn credit; the minimum score depends on the subject and level.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AFST 1XX"
+   ]
+  ],
+  "Art History": [
+   [
+    "5",
+    6,
+    "ARTH 251 + 252"
+   ]
+  ],
+  "Biology": [
+   [
+    "5",
+    8,
+    "BIOL 203/203L + 204/204L"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 111"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 111"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 111 + 112"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    3,
+    "MATH 103"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "CHEM 103/103L"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 103/103L + CHEM elective (3) + CHEM 254 (1); also exempt from CHEM 208"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    4,
+    "CHIN 202"
+   ],
+   [
+    "4",
+    4,
+    "CHIN 205"
+   ],
+   [
+    "5",
+    8,
+    "CHIN 205 + 206"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "GOVT 203"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSCI 141"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CSCI 131"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 1XX"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "WRIT 1XX"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4",
+    0,
+    "Exemption from ENSP 101 (no credit)"
+   ],
+   [
+    "5",
+    4,
+    "ENSP 101"
+   ]
+  ],
+  "European History": [
+   [
+    "5",
+    6,
+    "HIST 111 + 112"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-4",
+    3,
+    "FREN 206"
+   ],
+   [
+    "5",
+    6,
+    "FREN 206 + 210"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GRMN 202"
+   ],
+   [
+    "4",
+    3,
+    "GRMN 210"
+   ],
+   [
+    "5",
+    null,
+    "Table lists GRMN 210 (3) twice; confirm with college"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "HIST 1XX"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    3,
+    "ITAL 201"
+   ],
+   [
+    "5",
+    3,
+    "ITAL 202"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    3,
+    "JAPN 1XX"
+   ],
+   [
+    "5",
+    4,
+    "JAPN 202"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    4,
+    "LATN 101"
+   ],
+   [
+    "4",
+    4,
+    "LATN 102"
+   ],
+   [
+    "5",
+    6,
+    "LATN 201 + 202"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 102"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 101"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-4",
+    0,
+    "Exemption from MUSC 101 (no credit)"
+   ],
+   [
+    "5",
+    4,
+    "MUSC 201 + 201L"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "5",
+    4,
+    "PHYS 107/107L (not with PHYS 101-102)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "5",
+    4,
+    "PHYS 108/108L (not with PHYS 101-102)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    4,
+    "PHYS 101/101L"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "5",
+    4,
+    "PHYS 102/102L"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4",
+    0,
+    "Exemption from PSYC 201 & 202 (no credit)"
+   ],
+   [
+    "5",
+    6,
+    "PSYC 201 + 202"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "HISP 202"
+   ],
+   [
+    "4",
+    3,
+    "HISP 206"
+   ],
+   [
+    "5",
+    6,
+    "HISP 206 + 207"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "HISP 202"
+   ],
+   [
+    "4",
+    3,
+    "HISP 207"
+   ],
+   [
+    "5",
+    6,
+    "HISP 207 + 208"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "MATH 106"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "GOVT 201"
+   ]
+  ],
+  "US History": [
+   [
+    "5",
+    6,
+    "HIST 121 + 122"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "5",
+    6,
+    "HIST 1XX + HIST 192"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ARAB 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ARAB 201"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BIOL elective; also exempt from BIOL 203/203L and 204/204L"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CHEM 103/103L"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 103/103L + CHEM elective (3) + CHEM 254 (1); also exempt from CHEM 208"
+    ]
+   ],
+   "SL": [
+    [
+     "7",
+     4,
+     "CHEM 103/103L"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "CHIN 202 (Mandarin)"
+    ],
+    [
+     "5",
+     4,
+     "CHIN 205 (Mandarin)"
+    ],
+    [
+     "6-7",
+     8,
+     "CHIN 205 + 206 (Mandarin)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "CHIN 202 (Mandarin)"
+    ],
+    [
+     "6-7",
+     4,
+     "CHIN 205 (Mandarin)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CSCI 141"
+    ],
+    [
+     "6-7",
+     7,
+     "CSCI 141 + 241"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     4,
+     "CSCI 141"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     1,
+     "DANC 155"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     1,
+     "DANC 155"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "ECON 101 + 102"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 1XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "WRIT 1XX"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 1XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "WRIT 1XX"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "6-7",
+     4,
+     "ENSP 101"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "FMST 1XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "FMST 1XX"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "FREN 206"
+    ],
+    [
+     "6-7",
+     6,
+     "FREN 206 + 210"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     3,
+     "FREN 1XX"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "GRMN 210"
+    ],
+    [
+     "6-7",
+     null,
+     "Table lists GRMN 210 (3) twice; confirm with college"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "GOVT 204"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "GREK 102"
+    ],
+    [
+     "6-7",
+     6,
+     "GREK 201 + 202"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "GREK 102"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "By region: Americas = HIST 122 + HIST elective; Europe = HIST 112 + elective; World = HIST 192 + elective; Africa & Middle East or SE Asia/Oceania = HIST elective (6)"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "LATN 102"
+    ],
+    [
+     "6-7",
+     6,
+     "LATN 201 + 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LATN 102"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 1XX"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "JAPN 1XX"
+    ],
+    [
+     "7",
+     4,
+     "JAPN 202"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5",
+     3,
+     "MATH 106"
+    ],
+    [
+     "6",
+     7,
+     "MATH 106 + 111"
+    ],
+    [
+     "7",
+     11,
+     "MATH 106 + 111 + 112"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6",
+     3,
+     "MATH 106"
+    ],
+    [
+     "7",
+     7,
+     "MATH 106 + 108"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHIL 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "PHIL 2XX (table lists a score of 5 only for SL; confirm 6-7 with college)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "PHYS 107/107L + 108/108L"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5",
+     0,
+     "Exemption from PSYC 201 & 202 (no credit)"
+    ],
+    [
+     "6-7",
+     6,
+     "PSYC 201 + 202"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "RUSN 202"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     3,
+     "RUSN 102"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ANTH 350"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ANTH 350"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "HISP 1XX"
+    ],
+    [
+     "5",
+     3,
+     "HISP 206"
+    ],
+    [
+     "6-7",
+     6,
+     "HISP 207 + 206"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "HISP 1XX"
+    ],
+    [
+     "6-7",
+     3,
+     "HISP 206"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "THEA 411"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     2,
+     "THEA 411"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "RELG 208"
+    ]
+   ]
+  }
+ }
+}
