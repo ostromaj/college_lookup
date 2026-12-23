@@ -1,0 +1,758 @@
+{
+ "id": "radford-university",
+ "name": "Radford University",
+ "short": "Radford",
+ "aliases": [
+  "Radford University"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "Radford University Academic Catalog 2026-2027, Undergraduate Admissions: IB and AP credit tables.",
+ "sources": [
+  {
+   "label": "Radford 2026-27 catalog: Undergraduate Admissions (IB and AP tables)",
+   "url": "https://catalog.radford.edu/content.php?catoid=62&navoid=3429"
+  },
+  {
+   "label": "Radford transfer credit resources",
+   "url": "https://www.radford.edu/admissions/transfer/credit-resources.html"
+  }
+ ],
+ "policy": [
+  "Most AP exams earn credit at 3+; Computer Science A needs a 4.",
+  "For a few AP exams (Calculus AB/BC, Precalculus, African American Studies, Spanish Literature) the catalog table lists only a score of 3; confirm what a 4 or 5 earns.",
+  "AP scores are evaluated the same way as college transfer credit.",
+  "The IB table also lists Theory of Knowledge (4-7): 3 credits, PHIL 111.",
+  "The IB Language B rows don't name HL or SL; they are shown under HL here, so confirm with Radford."
+ ],
+ "ibDiploma": "IB Diploma completers can earn up to 30 semester credits, and SL scores of 5+ count only for them.",
+ "ibNote": "HL counts at 4-7 without the Diploma. SL needs a 5+ and the completed Diploma.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 101"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 102"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ARTS 111"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    8,
+    "BIOL 105 + 111"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    "3-4",
+    "BIOL 103 (4 cr) or GEOG 140 (3 cr)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 103"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 111"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 112"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 222"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 221"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    6,
+    "MUSC 111 + 112"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CS 101"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSC 120"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSC 231"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 105"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 106"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 121"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "STAT 200"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3",
+    3,
+    "AAST 200 (table lists a score of 3; confirm 4-5 with college)"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    6,
+    "MATH 125 + 138 (table lists a score of 3; confirm 4-5 with college)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "MATH 171 (table lists a score of 3; confirm 4-5 with college)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    8,
+    "MATH 171 + 172 (table lists a score of 3; confirm 4-5 with college)"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CS 120"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "ART 100"
+   ],
+   [
+    "4-5",
+    3,
+    "ART 215"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST 101"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 101 + 102"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 111"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 111 + 112"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "HIST 101"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 101 + 102"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3",
+    3,
+    "ENGL 111"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 111 + 112"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "ENGL 111"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 111 + 200"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-4",
+    4,
+    "CHEM 111"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 111 + 112"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-4",
+    6,
+    "CHNS 100 + 200"
+   ],
+   [
+    "5",
+    10,
+    "CHNS 100, 200, 201"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-4",
+    8,
+    "FREN 100 + 200"
+   ],
+   [
+    "5",
+    12,
+    "FREN 100, 200, 210"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-4",
+    8,
+    "GRMN 100 + 200"
+   ],
+   [
+    "5",
+    12,
+    "GRMN 100, 200, 210"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-4",
+    8,
+    "FORL 100 + 200"
+   ],
+   [
+    "5",
+    12,
+    "FORL 100, 200, 210"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-4",
+    8,
+    "FORL 100 + 200"
+   ],
+   [
+    "5",
+    12,
+    "FORL 100, 200, 210"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-4",
+    8,
+    "LATN 101 + 102"
+   ],
+   [
+    "5",
+    12,
+    "LATN 101, 102, 201"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-4",
+    6,
+    "SPAN 111 + 112"
+   ],
+   [
+    "5",
+    9,
+    "SPAN 111, 112, 219"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 321 (table lists a score of 3 only; confirm 4-5 with college)"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 200 (listed as Language A Literature)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ENGL 111 + 112 (listed as Language A)"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "5",
+     4,
+     "FREN 100 (table doesn't name a level; confirm with college)"
+    ],
+    [
+     "6-7",
+     8,
+     "FREN 100 + 200 (table doesn't name a level; confirm with college)"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-5",
+     8,
+     "LATN 101 + 102 (table doesn't name a level; confirm with college)"
+    ],
+    [
+     "6-7",
+     12,
+     "LATN 101, 102, 201 (table doesn't name a level; confirm with college)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-5",
+     6,
+     "SPAN 111 + 112 (table doesn't name a level; confirm with college)"
+    ],
+    [
+     "6-7",
+     12,
+     "SPAN 111, 112, 219, 222 (table doesn't name a level; confirm with college)"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "4-5",
+     6,
+     "FORL 100-level elective for other languages; table doesn't name a level, confirm with college"
+    ],
+    [
+     "6-7",
+     12,
+     "FORL 100-level elective for other languages; table doesn't name a level, confirm with college"
+    ]
+   ]
+  },
+  "French ab initio": {
+   "SL": [
+    [
+     "5",
+     4,
+     "FREN 100 (SL counts only with the IB Diploma)"
+    ],
+    [
+     "6-7",
+     8,
+     "FREN 100 + 200 (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Chinese ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "CHNS 100 (listed as Mandarin) (SL counts only with the IB Diploma)"
+    ],
+    [
+     "6-7",
+     6,
+     "CHNS 100 + 200 (listed as Mandarin) (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Spanish ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "SPAN 111 (SL counts only with the IB Diploma)"
+    ],
+    [
+     "6-7",
+     6,
+     "SPAN 111 + 112 (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Language ab initio (any)": {
+   "SL": [
+    [
+     "5",
+     3,
+     "FORL 100-level elective for other languages (SL counts only with the IB Diploma)"
+    ],
+    [
+     "6-7",
+     6,
+     "FORL 100-level elective for other languages (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MGNT 322"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ECON 105 + 106"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "GEOG 103 + GEOG elective"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "POSC 100-level elective"
+    ],
+    [
+     "6-7",
+     6,
+     "POSC 100-level elective"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Americas: HIST 111 + 112"
+    ],
+    [
+     "4-7",
+     6,
+     "Europe: HIST 101 + 102"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "SL": [
+    [
+     "5-7",
+     6,
+     "INSY 112 + INSY elective (listed as Info Tech in Global Society) (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PHIL 111 + PHIL elective"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PSYC 121 + PSYC elective"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "SOCY 110 + ANSC 106"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     6,
+     "RELN 112 + RELN elective (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     7,
+     "BIOL 103 (or 104) + BIOL 106"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "CHEM 111 + 112"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "DSN 110 + DSN elective"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5-7",
+     6,
+     "GEOL 100-level elective (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "PHYS 111 + 112"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "SL": [
+    [
+     "5-7",
+     6,
+     "ESHE 100-level elective (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     10,
+     "MATH 138 + 171 + STAT 200"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "MATH 125 + 126 (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     9,
+     "MATH 125 + 126 + STAT 200"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "MATH 125 + STAT 130 (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "CS 120 + CS elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "CS 120 + CS elective (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "DNCE 100-level elective"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "THEA 180 + THEA elective"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ART 200-level elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "ART 100- and 200-level electives (SL counts only with the IB Diploma)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MUSC elective"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "THEA 100 + THEA elective"
+    ]
+   ]
+  }
+ }
+}

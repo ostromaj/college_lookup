@@ -1,0 +1,911 @@
+{
+ "id": "liberty-university",
+ "name": "Liberty University",
+ "short": "Liberty",
+ "aliases": [
+  "Liberty University"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Liberty Registrar's AP equivalency guide (updated October 2026) and IB equivalency guide (updated February 2026).",
+ "sources": [
+  {
+   "label": "Liberty AP equivalency guide (PDF)",
+   "url": "https://www.liberty.edu/registrar/wp-content/uploads/sites/119/AP-Transfer-Equivalency-Guide-10.20.26-Finalized.pdf"
+  },
+  {
+   "label": "Liberty IB equivalency guide (PDF)",
+   "url": "https://www.liberty.edu/registrar/wp-content/uploads/sites/119/international-baccalaureate-2.pdf"
+  },
+  {
+   "label": "Liberty Registrar: AP exams",
+   "url": "https://www.liberty.edu/registrar/credit-by-exam-or-test/ap-exams/"
+  },
+  {
+   "label": "Liberty Registrar: IB",
+   "url": "https://www.liberty.edu/registrar/credit-by-exam-or-test/international-baccalaureate/"
+  }
+ ],
+ "policy": [
+  "AP credit starts at a score of 3; IB credit needs a 5 or higher.",
+  "Have College Board send official AP scores to clepandap@liberty.edu (or by mail to Admissions Verification).",
+  "Have the IB send an official transcript to luoverify@liberty.edu.",
+  "For an exam that isn't listed, contact the Registrar to ask whether it will transfer.",
+  "The IB guide also lists Language and Culture at 5+: HL LING 2XX electives (6 credits), SL LING 2XX (3 credits)."
+ ],
+ "ibDiploma": "Liberty's IB guide and IB web page do not mention a separate Diploma award; equivalencies are listed by subject.",
+ "ibNote": "Both levels need a 5+. Most HL exams earn about 6 credits and most SL exams about 3.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 113"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 114"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "SOCI 1XX"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ARTS 201"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    4,
+    "BIOL 101 + 103 lab"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    6,
+    "BUSI 101 (online) or BUSI 105 (residential) + BUSI 223"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    4,
+    "MATH 131"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    8,
+    "MATH 131 + 132"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOVT 210"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    4,
+    "CSIS 212"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSIS 110 (online) or CSCN 110 (residential)"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    3,
+    "CSIS 1XX"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ARTS 211"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    6,
+    "ENGL 101 + ENGL 1XX"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    6,
+    "ENGL 101 + 102"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "ENVR 215"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    6,
+    "HIEU 201 + 202"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 200"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 214"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 213"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 201"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 202"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 232"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 231"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 128"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 101"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "ASCS 1XX"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 201"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    6,
+    "HIUS 221 + 222"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOVT 220"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    6,
+    "HIEU 201 + 202"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM 105"
+   ],
+   [
+    "4-5",
+    8,
+    "CHEM 105 + CHEM 1XX"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    8,
+    "CHIN 101 + 102"
+   ],
+   [
+    "4",
+    12,
+    "CHIN 101, 102, 201"
+   ],
+   [
+    "5",
+    16,
+    "CHIN 101, 102, 201, 202"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    6,
+    "FREN 101 + 102"
+   ],
+   [
+    "4",
+    9,
+    "FREN 101, 102, 201"
+   ],
+   [
+    "5",
+    12,
+    "FREN 101, 102, 201, 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    12,
+    "GRMN 101, 102, 201, 202"
+   ],
+   [
+    "4",
+    16,
+    "GRMN 101, 102, 201, 202 + GRMN 2XX"
+   ],
+   [
+    "5",
+    20,
+    "GRMN 101, 102, 201, 202 + two GRMN 3XX"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    6,
+    "MLAN 1XX electives"
+   ],
+   [
+    "4",
+    9,
+    "MLAN 1XX electives"
+   ],
+   [
+    "5",
+    12,
+    "MLAN 1XX electives"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    8,
+    "MLAN 1XX electives"
+   ],
+   [
+    "4",
+    12,
+    "MLAN 1XX electives"
+   ],
+   [
+    "5",
+    16,
+    "MLAN 1XX electives"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    6,
+    "MLAN 1XX electives"
+   ],
+   [
+    "4",
+    9,
+    "MLAN 1XX electives"
+   ],
+   [
+    "5",
+    12,
+    "MLAN 1XX electives"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    6,
+    "SPAN 101 + 102"
+   ],
+   [
+    "4",
+    9,
+    "SPAN 101, 102, 201"
+   ],
+   [
+    "5",
+    12,
+    "SPAN 101, 102, 201, 202"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    9,
+    "SPAN 1XX electives"
+   ],
+   [
+    "4",
+    12,
+    "SPAN 1XX electives"
+   ],
+   [
+    "5",
+    15,
+    "SPAN 1XX electives + SPAN 3XX"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    3,
+    "MUSC 1XX"
+   ],
+   [
+    "4-5",
+    6,
+    "MUSC 1XX"
+   ]
+  ],
+  "Research": [
+   [
+    "3",
+    3,
+    "RSCH 201"
+   ],
+   [
+    "4-5",
+    6,
+    "RSCH 201 + ASCS 3XX"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGL 101 + 102 (listed as Language A)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 2XX (listed as Language A)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGL 101 + 102 (listed as Language A)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 2XX (listed as Language A)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 2XX"
+    ]
+   ]
+  },
+  "Language ab initio (any)": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MLAN 2XX, or a 2XX elective in that language if Liberty teaches it"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     12,
+     "MLAN 1XX/2XX electives; languages Liberty teaches may earn 101, 102, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "MLAN 1XX electives; languages Liberty teaches may earn 101 and 102"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GREK 2XX or MLAN 2XX electives"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GREK 2XX or MLAN 2XX elective"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GREK 2XX or MLAN 2XX electives"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GREK 2XX or MLAN 2XX elective"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "BUSI 101 + BUSI 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "BUSI 101"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECON 213 + 214"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ECON 110"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GEOG 200 + GEOG 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GEOG 200"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GOVT 2XX electives"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GOVT 2XX elective"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "HIEU 201 + 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "HIWD 2XX elective"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CSIS 110 + CSIS 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CSIS 110"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PHIL 201 + PHIL 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PHIL 201"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PSYC 101 + PSYC 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PSYC 101"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GLST 290 + GLST 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GLST 290"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "RLGN 350"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "BIOL 224 + BIOL 102 & 104 (lab)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "BIOL 224"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CSIS 110 + CSIS 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CSIS 110"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "CHEM 121 + 122"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "CHEM 107"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGR 2XX electives"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGR 2XX elective"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENVR 215 + ENVR 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENVR 215"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     7,
+     "PHYS 101 & 103 (lab) + PHYS 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "PHYS 101 & 103 (lab)"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PHED 2XX electives"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PHED 2XX elective"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "MATH 126 + 201"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "MATH 128"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "MATH 131 + 132"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "MATH 128"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CSTU 2XX electives"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CSTU 2XX elective"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "MUSC 103 + MUSC 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUSC 103"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CINE 101 + 110"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CINE 101"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "THEA 101 + THEA 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "THEA 101"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ARTS 105 + ARTS 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ARTS 105"
+    ]
+   ]
+  }
+ }
+}

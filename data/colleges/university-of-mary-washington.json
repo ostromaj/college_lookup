@@ -1,0 +1,1594 @@
+{
+ "id": "university-of-mary-washington",
+ "name": "University of Mary Washington",
+ "short": "Mary Washington",
+ "aliases": [
+  "University of Mary Washington"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "UMW Registrar's freshman AP and IB credit tables (the AP table includes a change effective Fall 2026), with the 2026-27 catalog policy.",
+ "sources": [
+  {
+   "label": "UMW Registrar: AP credit",
+   "url": "https://academics.umw.edu/registrar/transfer-information/transferring-credit-ap-ib-or-previous-coursework/freshmen-advanced-placement-ap-credit/"
+  },
+  {
+   "label": "UMW Registrar: IB credit",
+   "url": "https://academics.umw.edu/registrar/transfer-information/transferring-credit-ap-ib-or-previous-coursework/freshmen-international-baccalaureate-ib-credit/"
+  },
+  {
+   "label": "UMW 2026-27 catalog: Credit through examination",
+   "url": "https://catalog.umw.edu/undergraduate/academic-policies/credit-through-examination-placement/"
+  }
+ ],
+ "policy": [
+  "AP credit starts at 3; IB needs 4+ at HL or 5+ at SL.",
+  "Have AP scores sent to UMW (code 5398); for IB, ask your IB coordinator or the IBO to send the official score report.",
+  "NOTMJ courses are general elective credit: they count toward the 120 credits but not toward a major or Gen Ed unless re-evaluated (language ones do meet the language requirement).",
+  "AP Calculus BC's AB subscore: 3 earns 3 elective credits; 4-5 earns MATH 121 (4).",
+  "IB also lists Danish, Dutch, Finnish, Indonesian, Norwegian, Swedish, Malay and Swahili for elective credit."
+ ],
+ "ibDiploma": "The completed IB Diploma earns at least 15 credits; if your exam credits total less, the difference is added as elective credit.",
+ "ibNote": "HL counts with a 4+, SL with a 5+.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 105"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 105"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ARTS 120"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ARTH 115A"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "HIST-NOTMJ (general elective)"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    3,
+    "BUAD-NOTMJ (general elective)"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL-NOTMJ (general elective)"
+   ],
+   [
+    "4",
+    4,
+    "BIOL 121"
+   ],
+   [
+    "5",
+    7,
+    "BIOL 121 & 128"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "MATH 111"
+   ],
+   [
+    "4-5",
+    6,
+    "MATH 111 + MATH-NOTMJ"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 121"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    8,
+    "MATH 121 & 122"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "IDIS-NOTMJ (general elective) (Capstone Research)"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "IDIS-NOTMJ (general elective) (Capstone Seminar)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM-NOTMJ (general elective)"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 111"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 111 & 112"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-4",
+    3,
+    "CPSC 110"
+   ],
+   [
+    "5",
+    7,
+    "CPSC 110 & 220"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CPSC 110"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 101"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "ENGL-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "ENGL 205"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "EESC-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    4,
+    "EESC 120"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "HIST 122"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3",
+    3,
+    "GEOG-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "GEOG 102"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3",
+    3,
+    "PSCI-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "PSCI 101A"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    3,
+    "PSCI-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "PSCI 201"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "LATN 102"
+   ],
+   [
+    "4-5",
+    3,
+    "LATN 202"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 201B"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 202B"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    4,
+    "MUTH-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    4,
+    "MUTH 191 & 101"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "PHYS 101"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 105"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "PHYS 102"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 106"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 101"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 102"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    3,
+    "PSYC-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "PSYC 100"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "MATH-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "STAT 180"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 131 & 132"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "HIST-NOTMJ (general elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "HIST 112"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "CHIN 201"
+   ],
+   [
+    "4",
+    3,
+    "CHIN 202"
+   ],
+   [
+    "5",
+    3,
+    "CHIN 300C (CHIN 202 waived)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 201A"
+   ],
+   [
+    "4",
+    3,
+    "FREN 202A"
+   ],
+   [
+    "5",
+    3,
+    "FREN 311 (FREN 202A waived)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GERM 201A"
+   ],
+   [
+    "4",
+    3,
+    "GERM 202A"
+   ],
+   [
+    "5",
+    4,
+    "GERM 393 (GERM 202 waived)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "ITAL 201"
+   ],
+   [
+    "4",
+    3,
+    "ITAL 202"
+   ],
+   [
+    "5",
+    3,
+    "ITAL 291 (ITAL 202 waived)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "JAPN 201"
+   ],
+   [
+    "4",
+    3,
+    "JAPN 202"
+   ],
+   [
+    "5",
+    3,
+    "JAPN-NOTMJ (general elective)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 201A"
+   ],
+   [
+    "4",
+    3,
+    "SPAN 202A"
+   ],
+   [
+    "5",
+    3,
+    "SPAN 312 (SPAN 202A waived)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 201A"
+   ],
+   [
+    "4",
+    3,
+    "SPAN 202A"
+   ],
+   [
+    "5",
+    3,
+    "SPAN 312 (SPAN 202A waived)"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "4",
+     4,
+     "BIOL 121"
+    ],
+    [
+     "5-7",
+     8,
+     "BIOL 121 & 132"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "BIOL 121"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "BUAD 105"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "BUAD 105"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4",
+     "4-8",
+     "CHEM 111 (4 credits), or CHEM 105A & 107A (8 credits)"
+    ],
+    [
+     "5-7",
+     8,
+     "CHEM 111 & 112"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     "4-8",
+     "CHEM 111 (4 credits), or CHEM 105A & 107A (8 credits)"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 111 & 112"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "GREK 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GREK 102"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "LATN 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "LATN 102"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4",
+     3,
+     "CPSC-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "CPSC 110"
+    ],
+    [
+     "7",
+     7,
+     "CPSC 110 & 220"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CPSC-NOTMJ"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4",
+     3,
+     "DANC-NOTMJ"
+    ],
+    [
+     "5",
+     4,
+     "DANC-NOTMJ"
+    ],
+    [
+     "6",
+     5,
+     "DANC-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "DANC-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     2,
+     "DANC-NOTMJ"
+    ],
+    [
+     "6",
+     3,
+     "DANC-NOTMJ"
+    ],
+    [
+     "7",
+     4,
+     "DANC-NOTMJ"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ECON 201B"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ECON 201B"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "EESC 110"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 245"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 245"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "GEOG-NOTMJ"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSCI 102A"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PSCI 102A"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Americas: HIST 131 & 132"
+    ],
+    [
+     "4-7",
+     6,
+     "Europe: HIST 121 & 122"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "Americas: HIST 131 & 132"
+    ],
+    [
+     "5-7",
+     6,
+     "Europe: HIST 121 & 122"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ELEC-NOTMJ (listed as Information Technology in a Global Society)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ELEC-NOTMJ (listed as Information Technology in a Global Society)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 205 (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 205 (listed as Language A: Literature)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 205 (listed as Language A: Language & Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 205 (listed as Language A: Language & Literature)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5",
+     6,
+     "ENGL 205 & THEA 112"
+    ],
+    [
+     "6-7",
+     9,
+     "ENGL 205, THEA 111 & 112"
+    ]
+   ]
+  },
+  "English B": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ENGL 101 (listed under Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 101 (listed under Language B)"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ARAB 201"
+    ],
+    [
+     "5",
+     3,
+     "ARAB 202"
+    ],
+    [
+     "6",
+     3,
+     "ARAB 301 (202 waived)"
+    ],
+    [
+     "7",
+     6,
+     "ARAB 301 & 302 (202 waived)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "ARAB 102"
+    ],
+    [
+     "6",
+     3,
+     "ARAB 201"
+    ],
+    [
+     "7",
+     3,
+     "ARAB 202"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "FREN 201A"
+    ],
+    [
+     "5",
+     3,
+     "FREN 202A"
+    ],
+    [
+     "6",
+     3,
+     "FREN 311 (202 waived)"
+    ],
+    [
+     "7",
+     6,
+     "FREN 311 & 312 (202 waived)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "FREN 102"
+    ],
+    [
+     "6",
+     3,
+     "FREN 201A"
+    ],
+    [
+     "7",
+     3,
+     "FREN 202A"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "GERM 201A"
+    ],
+    [
+     "5",
+     3,
+     "GERM 202A"
+    ],
+    [
+     "6",
+     4,
+     "GERM 393 (202 waived)"
+    ],
+    [
+     "7",
+     8,
+     "GERM 393 & 394 (202 waived)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "GERM 102"
+    ],
+    [
+     "6",
+     3,
+     "GERM 201A"
+    ],
+    [
+     "7",
+     3,
+     "GERM 202A"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ITAL 201"
+    ],
+    [
+     "5",
+     3,
+     "ITAL 202"
+    ],
+    [
+     "6",
+     3,
+     "ITAL 291 (202 waived)"
+    ],
+    [
+     "7",
+     6,
+     "ITAL 291 & 292 (202 waived)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "ITAL 102"
+    ],
+    [
+     "6",
+     3,
+     "ITAL 201"
+    ],
+    [
+     "7",
+     3,
+     "ITAL 202"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "SPAN 201A"
+    ],
+    [
+     "5",
+     3,
+     "SPAN 202A"
+    ],
+    [
+     "6",
+     3,
+     "SPAN 312 (202 waived)"
+    ],
+    [
+     "7",
+     6,
+     "SPAN 312 & 306 (202 waived)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "SPAN 102"
+    ],
+    [
+     "6",
+     3,
+     "SPAN 201A"
+    ],
+    [
+     "7",
+     3,
+     "SPAN 202A"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "Mandarin: CHIN 201"
+    ],
+    [
+     "5",
+     3,
+     "Mandarin: CHIN 202"
+    ],
+    [
+     "6",
+     3,
+     "Mandarin: CHIN 300A (202 waived)"
+    ],
+    [
+     "7",
+     6,
+     "Mandarin: CHIN 300A & 300B (202 waived)"
+    ],
+    [
+     "4",
+     3,
+     "Cantonese: CHIN-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "Cantonese: CHIN-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "Cantonese: CHIN-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "Mandarin: CHIN 102"
+    ],
+    [
+     "6",
+     3,
+     "Mandarin: CHIN 201"
+    ],
+    [
+     "7",
+     3,
+     "Mandarin: CHIN 202"
+    ],
+    [
+     "5-6",
+     3,
+     "Cantonese: CHIN-NOTMJ"
+    ],
+    [
+     "7",
+     3,
+     "Cantonese: CHIN-NOTMJ"
+    ]
+   ]
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "MDFL-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "MDFL-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "MDFL-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "MDFL-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     6,
+     "MDFL-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "MDFL-NOTMJ"
+    ],
+    [
+     "7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Hebrew B": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MDFL-NOTMJ (general elective)"
+    ]
+   ]
+  },
+  "Arabic ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "ARAB 102"
+    ],
+    [
+     "6",
+     3,
+     "ARAB 201"
+    ],
+    [
+     "7",
+     3,
+     "ARAB 202"
+    ]
+   ]
+  },
+  "French ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "FREN 102"
+    ],
+    [
+     "6",
+     3,
+     "FREN 201A"
+    ],
+    [
+     "7",
+     3,
+     "FREN 202A"
+    ]
+   ]
+  },
+  "German ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "GERM 102"
+    ],
+    [
+     "6",
+     3,
+     "GERM 201A"
+    ],
+    [
+     "7",
+     3,
+     "GERM 202A"
+    ]
+   ]
+  },
+  "Italian ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "ITAL 102"
+    ],
+    [
+     "6",
+     3,
+     "ITAL 201"
+    ],
+    [
+     "7",
+     3,
+     "ITAL 202"
+    ]
+   ]
+  },
+  "Spanish ab initio": {
+   "SL": [
+    [
+     "5",
+     3,
+     "SPAN 102"
+    ],
+    [
+     "6",
+     3,
+     "SPAN 201A"
+    ],
+    [
+     "7",
+     3,
+     "SPAN 202A"
+    ]
+   ]
+  },
+  "Japanese ab initio": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Russian ab initio": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MDFL-NOTMJ"
+    ]
+   ]
+  },
+  "Chinese ab initio": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MDFL-NOTMJ (listed as Mandarin)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MATH 120"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MATH 120"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "MATH 121 & 122"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     4,
+     "MATH 121"
+    ],
+    [
+     "7",
+     8,
+     "MATH 121 & 122"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MUSC-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUSC-NOTMJ"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHIL-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PHIL-NOTMJ"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4",
+     4,
+     "PHYS 101"
+    ],
+    [
+     "5-7",
+     8,
+     "PHYS 101 & 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     4,
+     "PHYS 101"
+    ],
+    [
+     "6-7",
+     8,
+     "PHYS 101 & 102"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSYC 100"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PSYC 100"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ANTH 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ANTH 101"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4",
+     3,
+     "THEA-NOTMJ"
+    ],
+    [
+     "5",
+     3,
+     "THEA 111"
+    ],
+    [
+     "6",
+     6,
+     "THEA 111 & 112"
+    ],
+    [
+     "7",
+     9,
+     "THEA 111, 112 & THEA-NOTMJ"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "THEA 112"
+    ],
+    [
+     "6",
+     6,
+     "THEA 111 & 112"
+    ],
+    [
+     "7",
+     9,
+     "THEA 111, 112 & THEA-NOTMJ"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ARTS 105"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ARTS 105"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "RELG-NOTMJ"
+    ]
+   ]
+  }
+ }
+}

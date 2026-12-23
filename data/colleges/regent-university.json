@@ -1,0 +1,658 @@
+{
+ "id": "regent-university",
+ "name": "Regent University",
+ "short": "Regent",
+ "aliases": [
+  "Regent University"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Regent College of Arts & Sciences AP and IB exam credit charts for Fall 2026, Spring 2027 and Summer 2027.",
+ "sources": [
+  {
+   "label": "Regent AP exam equivalents (PDF)",
+   "url": "https://cdn.regent.edu/wp-content/uploads/2021/04/AP-Exams-and-CAS-Equivalents.pdf"
+  },
+  {
+   "label": "Regent IB exam credit (PDF)",
+   "url": "https://cdn.regent.edu/wp-content/uploads/2021/05/IB-Exam-Credits.pdf"
+  },
+  {
+   "label": "Regent transfer credits",
+   "url": "https://www.regent.edu/admissions-aid/transfer-credits/"
+  }
+ ],
+ "policy": [
+  "AP credit starts at a score of 3.",
+  "Regent's AP code is 4452.",
+  "No more than 30 semester hours of exam credit (including IB) can apply to a bachelor's degree.",
+  "Regent's web page says IB scores of 5-7 may earn credit, but the 2026-27 IB chart accepts a 4 for some exams. Confirm with Regent.",
+  "These charts are labeled for the College of Arts & Sciences."
+ ],
+ "ibDiploma": "Regent's IB chart and transfer credit page do not mention a Diploma award; credit is listed by exam.",
+ "ibNote": "Minimum scores vary by exam (4, 5 or 6). Some subjects count only at HL, a few only at SL.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "DSGN 121"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "DSGN 312"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ARTA 120"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    6,
+    "DSGN 100 + 105"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 101"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "ENGL 102"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    6,
+    "ENGL 205 + elective"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOVT 220"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    6,
+    "HIST 368 + 369"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 101"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    3,
+    "BUSN 110"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 230"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 120"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 102"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOVT 240"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    6,
+    "HIST 201 + 202"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 212"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    4,
+    "MATH 211"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    8,
+    "MATH 211 + 212"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    3,
+    "ISYS 231"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    4,
+    "ISYS 214"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSCI 201"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 164"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 201"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    4,
+    "BIOL 121"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    8,
+    "CHEM 121 + 122"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    4,
+    "EASC 101"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "Natural science elective"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "Natural science elective"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 221"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 222"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    6,
+    "Elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    6,
+    "Elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    6,
+    "Elective"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    6,
+    "Elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    3,
+    "Elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    8,
+    "SPAN 101 & 102"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    6,
+    "SPAN 210 & 211"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-6",
+     4,
+     "BIOL 121"
+    ],
+    [
+     "7",
+     8,
+     "BIOL 121 & 122"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MGMT 280"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CHEM 100"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CSCI 201"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Elective (no level stated)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Elective (no level stated)"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ECON 120 & 230"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 205 (listed as Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 205 (listed as Literature)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGL 101 & 102 (listed as Language & Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "ENGL 101 + elective (listed as Language & Literature)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Elective"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "Elective"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "Elective"
+    ],
+    [
+     "6-7",
+     6,
+     "Elective"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "SPAN 101 + elective"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "Elective"
+    ],
+    [
+     "6-7",
+     6,
+     "Elective"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GEOG 101 + elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     6,
+     "GEOG 101 + elective"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "World History: HIST 211"
+    ],
+    [
+     "5-7",
+     3,
+     "Africa & Middle East: elective"
+    ],
+    [
+     "5-7",
+     6,
+     "Americas: HIST 201 & 202"
+    ],
+    [
+     "5-7",
+     3,
+     "Asia/Oceania: elective"
+    ],
+    [
+     "5-7",
+     3,
+     "Europe: HIST 369"
+    ],
+    [
+     "5-7",
+     3,
+     "West & South Asia: elective"
+    ],
+    [
+     "5-7",
+     3,
+     "East & South East Asia: elective"
+    ],
+    [
+     "5-7",
+     3,
+     "Islamic World: elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Elective"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MATH 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MATH 101"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ISYS 204 (listed as Information Technology in Global Society)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Elective"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Elective"
+    ]
+   ]
+  },
+  "Physics": {
+   "SL": [
+    [
+     "4-7",
+     4,
+     "PHYS 221"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PSYC 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PSYC 102"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Elective"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Elective"
+    ]
+   ]
+  }
+ }
+}
