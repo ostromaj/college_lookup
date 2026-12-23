@@ -7,7 +7,7 @@
   "njny"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Harpur College AP equivalencies for students entering 2026–2027; IB page last updated 3/31/2026. Binghamton uses the year you ENROLL, not the year you test.",
  "sources": [
   {
@@ -17,14 +17,17 @@
   {
    "label": "Binghamton IB policies and equivalencies",
    "url": "https://www.binghamton.edu/harpur/advising/transfer-credit/international-baccalaureate.html"
+  },
+  {
+   "label": "Binghamton AP equivalencies (policies)",
+   "url": "https://www.binghamton.edu/harpur/advising/transfer-credit/ap-equivalencies/"
   }
  ],
  "policy": [
   "AP scores of 3–5 earn credit (school code 2535).",
   "Max 32 exam credits from all sources (AP, IB, CLEP, A-Level).",
   "AP credit can't be turned down, and you lose it if you retake the course.",
-  "Binghamton courses are mostly 4 credits, so each AP usually = 4 credits.",
-  "AP Computer Science A isn't on Harpur College's chart — check with the Watson engineering/computing school.",
+  "AP Computer Science A isn't on Harpur College's chart.",
   "Some awards let you choose (e.g. Biology 4 = BIOL 113 or 114) via a preference form."
  ],
  "ibDiploma": "Diploma holders with 30+ points AND at least three HL exams scored 5+ get their exam credits topped up with electives to a total of 32 credits.",
@@ -91,6 +94,11 @@
    ]
   ],
   "Calculus BC": [
+   [
+    "1-3",
+    4,
+    "Only via AB subscore: 3 = MSCI XXX; 4 = MATH 224+225 or MATH XXX; 5 = MATH 224+225"
+   ],
    [
     "4",
     8,
@@ -562,6 +570,13 @@
      "6-7",
      8,
      "ITAL 211 + ITAL 215"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     0,
+     "No credit; waives the world-language gen ed"
     ]
    ]
   },

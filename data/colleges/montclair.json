@@ -7,7 +7,7 @@
   "njny"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Montclair State Registrar's current exam-credit tables (AP, IB, CLEP).",
  "sources": [
   {
@@ -17,13 +17,16 @@
   {
    "label": "Montclair: College Credit Earned in High School",
    "url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/how-apply-montclairs-undergraduate-programs/college-credit-earned-high-school"
+  },
+  {
+   "label": "Montclair: Credit for Prior Learning policy",
+   "url": "https://www.montclair.edu/policies/all-policies/credit-for-prior-learning-cpl/"
   }
  ],
  "policy": [
-  "Official score reports are required (no high school transcript credit).",
-  "Credits are posted to your degree audit after you submit your enrollment deposit.",
-  "'DPT' / 'TRNS' codes mean department or general transfer credit rather than a specific course.",
-  "Some majors require you to take a Montclair course even if AP credit would cover it."
+  "Official score reports are required for any exams.",
+  "Credit is evaluated after you're admitted and scores arrive; for deposited fall first-year students, evaluations begin in late May / early June.",
+  "Some majors or programs may require you to take a Montclair course even if exam credit would cover it."
  ],
  "ibDiploma": "Montclair lists credit per HL exam; no extra Diploma credit is listed.",
  "ibNote": "Only HL exams are listed. Most need a 4; Chemistry and Physics need a 5.",

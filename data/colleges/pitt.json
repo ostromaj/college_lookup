@@ -7,7 +7,7 @@
   "rhs"
  ],
  "type": "Public university (state-related)",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Pitt Admissions' current AP/IB/A-Level credit table. Some rows are marked 'effective Fall 2026' or 'Fall 2027'.",
  "sources": [
   {
@@ -20,13 +20,13 @@
   }
  ],
  "policy": [
-  "Most AP exams need a 4 or 5 at Pitt (3 counts only for Art History, Chemistry and Music Listening).",
+  "Most AP exams need a 4 or 5 at Pitt (3 counts only for Art History and Chemistry).",
   "Credit you receive may depend on your school/major. Check with your professional school (e.g. Engineering, Business, Nursing).",
   "Students may choose whether or not to accept AP/IB credit.",
   "Engineering: unlimited math/science AP-IB credit, but no more than two humanities/social-science electives from AP/IB/A-Level.",
-  "No AP Precalculus, Research, Seminar or 3-D Design credit listed."
+  "No AP Research, Seminar or 3-D Design credit listed."
  ],
- "ibDiploma": "Pitt gives credit per HL exam only. No extra credit for the full Diploma.",
+ "ibDiploma": "Pitt's pages don't mention any extra Diploma credit.",
  "ibNote": "Pitt only awards credit for Higher Level (HL) exams.",
  "ap": {
   "Art History": [
@@ -306,6 +306,20 @@
     3,
     "HIST 0700"
    ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "MATH 0200"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "AFRCNA 0787"
+   ]
   ]
  },
  "ib": {
@@ -360,7 +374,7 @@
     [
      "5-7",
      6,
-     "ENGCMP 0200 + ENGLIT 0000 (listed as English A1 HL — confirm for Lang & Lit)"
+     "Pitt lists only 'English A1 HL' (ENGCMP 0200 + ENGLIT 0000) — check whether Language & Literature counts"
     ]
    ]
   },
@@ -396,12 +410,12 @@
     [
      "5",
      3,
-     "Americas: HIST 0600 / Europe: HIST 0100"
+     "Americas: HIST 0600 / Europe: HIST 0100 / Asia & Oceania: HIST 0700"
     ],
     [
      "6-7",
      6,
-     "Americas: HIST 0600 + 0601 / Europe: HIST 0100 + 0101 (Asia & Oceania also listed)"
+     "Americas: HIST 0600 + 0601 / Europe: HIST 0100 + 0101 / Asia & Oceania: HIST 0187 + 0700"
     ]
    ]
   },

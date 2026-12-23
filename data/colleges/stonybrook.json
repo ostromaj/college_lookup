@@ -7,12 +7,16 @@
   "njny"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Stony Brook Undergraduate Admissions AP chart and IB policy (current page).",
  "sources": [
   {
    "label": "Stony Brook: Transfer and Test-Based Credit (AP chart + IB policy)",
    "url": "https://www.stonybrook.edu/undergraduate-admissions/apply/ap-college-credit.php"
+  },
+  {
+   "label": "Stony Brook Undergraduate Bulletin: credit by exam",
+   "url": "https://catalog.stonybrook.edu/content.php?catoid=11&navoid=1086"
   }
  ],
  "policy": [
@@ -22,7 +26,7 @@
   "Calculus and precalculus scores also set your math placement level."
  ],
  "ibDiploma": "Stony Brook doesn't list extra credit for the Diploma.",
- "ibNote": "Stony Brook awards 6 credits for each HL exam with 5+ (year-long courses). It doesn't publish a subject-by-subject IB table, so the specific course is decided after you enroll. No SL credit.",
+ "ibNote": "Stony Brook awards 6 credits for each HL exam with 5+ (year-long courses) and lists no specific course equivalents. Only HL awards are listed.",
  "ap": {
   "African American Studies": [
    [
@@ -430,10 +434,9 @@
     [
      "5-7",
      6,
-     "6 credits; course equivalency decided by the department"
+     "6 credits (no specific course listed)"
     ]
-   ],
-   "SL": []
+   ]
   }
  },
  "aliases": [

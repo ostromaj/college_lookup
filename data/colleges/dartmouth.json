@@ -8,20 +8,25 @@
  ],
  "type": "Private college",
  "unitLabel": "course credits",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Dartmouth Registrar 'Credit on Entrance / Exemption' charts, effective March 27, 2026.",
  "sources": [
   {
    "label": "Dartmouth Registrar: Credit on Entrance / Exemption charts",
    "url": "https://www.dartmouth.edu/~reg/enrollment/credit_on_entrance_exemption_charts.html"
+  },
+  {
+   "label": "Dartmouth Registrar: Credit on Entrance / Exemption charts (new address)",
+   "url": "https://registrar.dartmouth.edu/students/enrollment/prematriculation-credits-exemptions/credit-entranceexemption-charts"
   }
  ],
  "policy": [
-  "Only the AP exams listed earn anything. Everything else (biology, English, history, psychology, etc.) earns no credit.",
-  "'Credit on entrance' = one Dartmouth course credit, not semester hours.",
-  "Many language scores give an exemption (skip a course) but no credit."
+  "Only the AP exams listed earn credit or exemptions; other exams aren't on Dartmouth's charts.",
+  "'Credit on entrance' is counted in Dartmouth courses.",
+  "Many language scores give an exemption (skip a course) but no credit.",
+  "French and Italian rows: check the live chart for which score earns the placement — our copy of the table was ambiguous."
  ],
- "ibDiploma": "No Diploma credit.",
+ "ibDiploma": "No Diploma credit is listed.",
  "ibNote": "IB HL scores of 6 or 7 in the subjects listed can earn credit on entrance. No SL credit.",
  "ap": {
   "Calculus AB": [
@@ -218,7 +223,7 @@
     [
      "6-7",
      1,
-     "Math 3 credit; placement into Math 8 (listed as Mathematics HL)"
+     "Math 3 credit; placement into Math 8; invitation to a dept. test for possible Math 8 credit (listed as Mathematics HL)"
     ]
    ],
    "SL": []
@@ -228,7 +233,7 @@
     [
      "6-7",
      1,
-     "Math 3 credit; placement into Math 8 (listed as Mathematics HL)"
+     "Math 3 credit; placement into Math 8; invitation to a dept. test for possible Math 8 credit (listed as Mathematics HL)"
     ]
    ],
    "SL": []

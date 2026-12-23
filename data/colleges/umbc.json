@@ -1,98 +1,839 @@
 {
-  "id": "umbc",
-  "name": "University of Maryland, Baltimore County",
-  "short": "UMBC",
-  "state": "MD",
-  "groups": ["md", "rhs"],
-  "type": "Public university",
-  "checked": "2026-12-21",
-  "coverage": "From the 2026–2027 UMBC Undergraduate Catalog (published May 2026).",
-  "sources": [
-    {"label": "UMBC 2026–27 Catalog: Transfer Credit, AP, CLEP, IB", "url": "https://catalog.umbc.edu/content.php?catoid=42&navoid=3072"}
-  ],
-  "policy": [
-    "Send official AP scores to UMBC (College Board code 5835) and official IB results to Undergraduate Admissions.",
-    "Up to 60 credits from exams (AP, IB, CLEP, DSST, A-Level, UMBC dept. exams) count toward a bachelor's degree.",
-    "Max 90 total transfer credits, which includes exam credit.",
-    "Exam credit can satisfy General Education requirements when it equals a UMBC gen-ed course. It doesn't affect GPA.",
-    "Scores and course equivalencies are set by each academic department."
-  ],
-  "ibDiploma": "The catalog doesn't describe any extra credit for the full IB Diploma.",
-  "ibNote": "Several Standard Level (SL) exams earn credit at UMBC, including both IB Math courses.",
-  "ap": {
-    "African American Studies": [["3-5", 3, "AFST 100"]],
-    "Art History": [["3-5", 3, "ART 216"]],
-    "Studio Art: Drawing": [["3-5", 3, "ART 214"]],
-    "Studio Art: 2-D Design": [["3-5", 3, "ART lower-level elective"]],
-    "Studio Art: 3-D Design": [["3-5", 3, "ART lower-level elective"]],
-    "Biology": [["3", 3, "BIOL 101"], ["4", 8, "BIOL 141 + BIOL lower-level elective with lab"], ["5", 8, "BIOL 141 + BIOL 140 + lab"]],
-    "Chemistry": [["3", 3, "CHEM 100"], ["4-5", 4, "CHEM 101"]],
-    "Chinese Language & Culture": [["3", 4, "CHIN 201"], ["4", 4, "CHIN 202"], ["5", 7, "CHIN 202 + CHIN 301"]],
-    "Computer Science A": [["3-4", 3, "CMSC 104 (IS/BTA majors: IS 125; IS 147 for IS majors at 4)"], ["5", 3, "CMSC 201 (IS/BTA majors: IS 125 or IS 147)"]],
-    "Computer Science Principles": [["3-5", 3, "CMSC lower-level elective"]],
-    "Macroeconomics": [["3-5", 3, "ECON 102"]],
-    "Microeconomics": [["3-5", 3, "ECON 101"]],
-    "English Language & Composition": [["3", 3, "ENGL lower-level elective"], ["4-5", 3, "ENGL 100"]],
-    "English Literature & Composition": [["3", 3, "ENGL lower-level elective"], ["4-5", 6, "ENGL 100 + ENGL 210"]],
-    "Environmental Science": [["3-5", 3, "GES 120"]],
-    "French Language & Culture": [["3", 4, "FREN 201"], ["4-5", 7, "FREN 202 + FREN 399"]],
-    "German Language & Culture": [["3", 4, "GERM 201"], ["4", 4, "GERM 202"], ["5", 7, "GERM 202 + GERM 301"]],
-    "US Government & Politics": [["3-5", 3, "POLI 100"]],
-    "Comparative Government & Politics": [["3-5", 3, "POLI 260"]],
-    "European History": [["3-5", 3, "HIST 110"]],
-    "World History: Modern": [["3-5", 3, "HIST 200"]],
-    "US History": [["3-5", 3, "HIST 101"]],
-    "Human Geography": [["3-5", 3, "GES 102"]],
-    "Italian Language & Culture": [["3", 4, "Meets 201 language proficiency"], ["4-5", 6, "Meets 201 language proficiency"]],
-    "Japanese Language & Culture": [["3", 4, "JPNS 201"], ["4", 4, "JPNS 202"], ["5", 7, "JPNS 202 + JPNS 301"]],
-    "Latin": [["3-5", 3, "LATN lower-level elective"]],
-    "Calculus AB": [["3", 4, "MATH 150"], ["4-5", 4, "MATH 151"]],
-    "Calculus BC": [["3", 4, "MATH 151"], ["4-5", 8, "MATH 151 + MATH 152"]],
-    "Precalculus": [["3-5", 4, "MATH 150"]],
-    "Music Theory": [["3-5", 3, "MUSC 101"]],
-    "Physics C: Mechanics": [["3-5", 4, "PHYS 121"]],
-    "Physics C: Electricity & Magnetism": [["3-5", 4, "PHYS 122 (see catalog footnote)"]],
-    "Physics 1": [["3-5", 4, "PHYS 111"]],
-    "Physics 2": [["3-5", 4, "PHYS 112"]],
-    "Psychology": [["3-5", 3, "PSYC 100"]],
-    "Research": [["3-5", 3, "Lower-level elective"]],
-    "Seminar": [["3-5", 3, "Lower-level elective"]],
-    "Spanish Language & Culture": [["3", 4, "SPAN 201"], ["4", 4, "SPAN 202"], ["5", 7, "SPAN 202 + SPAN 301"]],
-    "Spanish Literature & Culture": [["3", 4, "SPAN 202"], ["4-5", 3, "SPAN 300-level elective"]],
-    "Statistics": [["3-5", 4, "STAT 121"]]
-  },
-  "ib": {
-    "Biology": {"HL": [["6-7", 4, "BIOL 141 + lab"]]},
-    "Business Management": {"HL": [["5-7", 3, "MGMT 210"]]},
-    "Chemistry": {"HL": [["6-7", 4, "CHEM 101"]]},
-    "Chinese B": {"SL": [["5-7", 4, "CHIN 201 (Mandarin B)"]]},
-    "Chinese A": {"HL": [["6-7", 3, "MLL 328 (Chinese Literature A)"]]},
-    "Computer Science": {"HL": [["6-7", 4, "CMSC 201"]]},
-    "Economics": {"HL": [["5-7", 6, "ECON 101 + ECON 102"]]},
-    "English A: Literature": {"HL": [["5-7", 6, "ENGL 206 + ENGL 210 (or ENGL 231 or 233)"]]},
-    "English A: Language & Literature": {"HL": [["5-7", 6, "ENGL 206 + ENGL 210 (or ENGL 231 or 233) — listed as English A"]]},
-    "Environmental Systems & Societies": {"SL": [["5-7", 3, "GES 120"]], "HL": [["5-7", 3, "GES 120"]]},
-    "Film": {"HL": [["5-7", 3, "ART lower-level elective"]]},
-    "French A": {"HL": [["6-7", 9, "Upper-level FREN elective"]]},
-    "French B": {"SL": [["6-7", 4, "FREN 202"]], "HL": [["5", 4, "FREN 202"], ["6-7", 7, "FREN 202 + FREN 399"]]},
-    "French ab initio": {"SL": [["5-7", 4, "FREN 202"]]},
-    "German A": {"SL": [["5", 3, "GERM 301"], ["6-7", 6, "GERM 301 + GERM 302"]], "HL": [["5", 6, "GERM 301 + GERM 302"], ["6-7", 9, "GERM 301 + GERM 302 + GERM 303"]]},
-    "German B": {"SL": [["6-7", 4, "GERM 202"]], "HL": [["5", 4, "GERM 202"], ["6-7", 7, "GERM 202 + GERM 301"]]},
-    "Geography": {"SL": [["5-7", 3, "GES 102"]], "HL": [["5-7", 3, "GES 102"]]},
-    "History": {"HL": [["5-7", 3, "HIST lower-level elective (any HL regional option)"]]},
-    "Latin": {"SL": [["6-7", 4, "LATN 201"]], "HL": [["6-7", 7, "LATN 201 + one 300-level Latin course"]]},
-    "Math: Analysis & Approaches": {"SL": [["5-7", 8, "MATH 150 + MATH 151"]], "HL": [["5-7", 12, "MATH 150 + MATH 151 + MATH 152"]]},
-    "Math: Applications & Interpretation": {"SL": [["5-7", 4, "MATH 150"]], "HL": [["5-7", 8, "MATH 150 + MATH 151"]]},
-    "Music": {"SL": [["5-7", 3, "MUSC 100 (listed as Music Performance SL)"]]},
-    "Philosophy": {"HL": [["6-7", 3, "PHIL 100"]]},
-    "Physics": {"HL": [["6-7", 8, "PHYS 121 + PHYS 122"]]},
-    "Psychology": {"SL": [["6-7", 4, "PSYC 100"]], "HL": [["6-7", 4, "PSYC 100"]]},
-    "Social & Cultural Anthropology": {"SL": [["6-7", 3, "ANTH lower-level elective"]]},
-    "Russian B": {"HL": [["5-7", 4, "RUSS 202"]]},
-    "Spanish A": {"SL": [["5", 3, "SPAN 301"], ["6-7", 6, "SPAN 301 + SPAN 302"]], "HL": [["5", 6, "SPAN 301 + SPAN 202"], ["6-7", 6, "SPAN 301 + SPAN 302"]]},
-    "Spanish B": {"SL": [["6-7", 4, "SPAN 202"]], "HL": [["5", 4, "SPAN 202"], ["6-7", 7, "SPAN 202 + SPAN 301"]]},
-    "Theatre": {"SL": [["6-7", 3, "THTR lower-level elective"]]},
-    "Visual Arts": {"SL": [["4-7", 3, "ART lower-level elective"]], "HL": [["4-7", 3, "ART lower-level elective"]]},
-    "World Religions": {"HL": [["5-7", 3, "RLST lower-level elective"]]}
+ "id": "umbc",
+ "name": "University of Maryland, Baltimore County",
+ "short": "UMBC",
+ "state": "MD",
+ "groups": [
+  "md",
+  "rhs"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "From the 2026–2027 UMBC Undergraduate Catalog.",
+ "sources": [
+  {
+   "label": "UMBC 2026–27 Catalog: Transfer Credit, AP, CLEP, IB",
+   "url": "https://catalog.umbc.edu/content.php?catoid=42&navoid=3072"
   }
+ ],
+ "policy": [
+  "Send official AP scores to UMBC (College Board code 5835) and official IB results to Undergraduate Admissions.",
+  "Up to 60 credits from exams (AP, IB, CLEP, DSST, A-Level, UMBC dept. exams) count toward a bachelor's degree.",
+  "Max 90 total transfer credits, which includes exam credit.",
+  "Exam credit can satisfy General Education requirements when it equals a UMBC gen-ed course. It doesn't affect GPA.",
+  "Scores and course equivalencies are set by each academic department."
+ ],
+ "ibDiploma": "The catalog doesn't describe any extra credit for the full IB Diploma.",
+ "ibNote": "Several Standard Level (SL) exams earn credit at UMBC, including both IB Math courses.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AFST 100"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ART 216"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ART 214"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART lower-level elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ART lower-level elective"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL 101"
+   ],
+   [
+    "4",
+    8,
+    "BIOL 141 + BIOL lower-level elective with lab"
+   ],
+   [
+    "5",
+    8,
+    "BIOL 141 + BIOL 140 + lab"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CHEM 100"
+   ],
+   [
+    "4-5",
+    4,
+    "CHEM 101"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    4,
+    "CHIN 201"
+   ],
+   [
+    "4",
+    4,
+    "CHIN 202"
+   ],
+   [
+    "5",
+    7,
+    "CHIN 202 + CHIN 301"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-4",
+    3,
+    "CMSC 104 (IS/BTA majors: IS 125; IS 147 for IS majors at 4)"
+   ],
+   [
+    "5",
+    3,
+    "CMSC 201 (IS/BTA majors: IS 125 or IS 147)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CMSC lower-level elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 102"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 101"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3",
+    3,
+    "ENGL lower-level elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ENGL 100"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "ENGL lower-level elective"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 100 + ENGL 210"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "GES 120"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    4,
+    "FREN 201"
+   ],
+   [
+    "4-5",
+    7,
+    "FREN 202 + FREN 399"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    4,
+    "GERM 201"
+   ],
+   [
+    "4",
+    4,
+    "GERM 202"
+   ],
+   [
+    "5",
+    7,
+    "GERM 202 + GERM 301"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLI 100"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLI 260"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIST 110"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 200"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    3,
+    "HIST 101"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GES 102"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    4,
+    "Meets 201 language proficiency"
+   ],
+   [
+    "4-5",
+    6,
+    "Meets 201 language proficiency"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    4,
+    "JPNS 201"
+   ],
+   [
+    "4",
+    4,
+    "JPNS 202"
+   ],
+   [
+    "5",
+    7,
+    "JPNS 202 + JPNS 301"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    3,
+    "LATN lower-level elective"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "MATH 150"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 151"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 151"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 151 + MATH 152"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 150"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUSC 101"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 121"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 122"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 111"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 112"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 100"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Lower-level elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Lower-level elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    4,
+    "SPAN 201"
+   ],
+   [
+    "4",
+    4,
+    "SPAN 202"
+   ],
+   [
+    "5",
+    7,
+    "SPAN 202 + SPAN 301"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    4,
+    "SPAN 202"
+   ],
+   [
+    "4-5",
+    3,
+    "SPAN 300-level elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    4,
+    "STAT 121"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "BIOL 141 + lab"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MGMT 210"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CHEM 101"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "CHIN 201 (Mandarin B)"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "MLL 328 (Chinese Literature A)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CMSC 201"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECON 101 + ECON 102"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGL 206 + ENGL 210 (or ENGL 231 or 233)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGL 206 + ENGL 210 (or ENGL 231 or 233) — listed as English A"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GES 120"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GES 120"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ART lower-level elective"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "6-7",
+     9,
+     "Upper-level FREN elective"
+    ]
+   ]
+  },
+  "French B": {
+   "SL": [
+    [
+     "6-7",
+     4,
+     "FREN 202"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "FREN 202"
+    ],
+    [
+     "6-7",
+     7,
+     "FREN 202 + FREN 399"
+    ]
+   ]
+  },
+  "French ab initio": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "FREN 202"
+    ]
+   ]
+  },
+  "German A": {
+   "SL": [
+    [
+     "5",
+     3,
+     "GERM 301"
+    ],
+    [
+     "6-7",
+     6,
+     "GERM 301 + GERM 302"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     6,
+     "GERM 301 + GERM 302"
+    ],
+    [
+     "6-7",
+     9,
+     "GERM 301 + GERM 302 + GERM 303"
+    ]
+   ]
+  },
+  "German B": {
+   "SL": [
+    [
+     "6-7",
+     4,
+     "GERM 202"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "GERM 202"
+    ],
+    [
+     "6-7",
+     7,
+     "GERM 202 + GERM 301"
+    ]
+   ]
+  },
+  "Geography": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GES 102"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GES 102"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HIST lower-level elective (any HL regional option)"
+    ]
+   ]
+  },
+  "Latin": {
+   "SL": [
+    [
+     "6-7",
+     4,
+     "LATN 201"
+    ]
+   ],
+   "HL": [
+    [
+     "6-7",
+     7,
+     "LATN 201 + one 300-level Latin course"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "SL": [
+    [
+     "5-7",
+     8,
+     "MATH 150 + MATH 151"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     12,
+     "MATH 150 + MATH 151 + MATH 152"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "MATH 150"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "MATH 150 + MATH 151"
+    ]
+   ]
+  },
+  "Music": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUSC 100 (listed as Music Performance SL)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "PHIL 100"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "PHYS 121 + PHYS 122"
+    ]
+   ]
+  },
+  "Psychology": {
+   "SL": [
+    [
+     "6-7",
+     4,
+     "PSYC 100"
+    ]
+   ],
+   "HL": [
+    [
+     "6-7",
+     4,
+     "PSYC 100"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "SL": [
+    [
+     "6-7",
+     3,
+     "ANTH lower-level elective"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "RUSS 202"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "SL": [
+    [
+     "5",
+     3,
+     "SPAN 301"
+    ],
+    [
+     "6-7",
+     6,
+     "SPAN 301 + SPAN 302"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     6,
+     "SPAN 301 + SPAN 202"
+    ],
+    [
+     "6-7",
+     6,
+     "SPAN 301 + SPAN 302"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "SL": [
+    [
+     "6-7",
+     4,
+     "SPAN 202"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "SPAN 202"
+    ],
+    [
+     "6-7",
+     7,
+     "SPAN 202 + SPAN 301"
+    ]
+   ]
+  },
+  "Theatre": {
+   "SL": [
+    [
+     "6-7",
+     3,
+     "THTR lower-level elective"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ART lower-level elective"
+    ]
+   ],
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ART lower-level elective"
+    ]
+   ]
+  },
+  "World Religions": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "RLST lower-level elective"
+    ]
+   ]
+  },
+  "English B": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ENGL 206 + ENGL 210 (or 231 or 233)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "6-7",
+     7,
+     "GREK 201 + a 300-level Greek course"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     4,
+     "GREK 201"
+    ]
+   ]
+  }
+ }
 }

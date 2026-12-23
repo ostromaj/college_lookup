@@ -3,7 +3,8 @@
 "name": "Princeton University",
 "state": "NJ",
 "ap_url": "https://advising.princeton.edu/placement/advanced-standing",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Massachusetts Institute of Technology",
@@ -15,7 +16,8 @@
 "name": "Harvard University",
 "state": "MA",
 "ap_url": "https://registrar.fas.harvard.edu/placement-exam-scores",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Stanford University",
@@ -75,8 +77,9 @@
 {
 "name": "Brown University",
 "state": "RI",
-"ap_url": "https://www.brown.edu/academics/college/degree/policies/advanced-placement",
-"ib_url": "https://www.brown.edu/academics/college/degree/policies/advanced-placement/international-exam"
+"ap_url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams",
+"ib_url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams/international-exams",
+"unchecked": true
 },
 {
 "name": "Columbia University",
@@ -88,7 +91,8 @@
 "name": "Dartmouth College",
 "state": "NH",
 "ap_url": "https://registrar.dartmouth.edu/students/enrollment/prematriculation-credits-exemptions/credit-entranceexemption-charts",
-"ib_url": "https://www.dartmouth.edu/reg/docs/prematric_ib_chart.pdf"
+"ib_url": "https://www.dartmouth.edu/reg/docs/prematric_ib_chart.pdf",
+"unchecked": true
 },
 {
 "name": "University of California, Los Angeles",
@@ -106,7 +110,8 @@
 "name": "Rice University",
 "state": "TX",
 "ap_url": "https://registrar.rice.edu/students/exam-credit",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of Notre Dame",
@@ -130,13 +135,15 @@
 "name": "University of Michigan-Ann Arbor",
 "state": "MI",
 "ap_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ap-guidelines",
-"ib_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ib-guidelines"
+"ib_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ib-guidelines",
+"unchecked": true
 },
 {
 "name": "Washington University in St. Louis",
 "state": "MO",
 "ap_url": "https://college.artsci.wustl.edu/policies/placement_credit/ap",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Emory University",
@@ -148,13 +155,15 @@
 "name": "Georgetown University",
 "state": "DC",
 "ap_url": "https://bulletin.georgetown.edu/admissions/advanced-credit/",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of Virginia",
 "state": "VA",
 "ap_url": "https://admission.virginia.edu/node/361",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of North Carolina at Chapel Hill",
@@ -178,7 +187,8 @@
 "name": "New York University",
 "state": "NY",
 "ap_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/advanced-credits.html",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of Florida",
@@ -238,7 +248,8 @@
 "name": "University of Wisconsin-Madison",
 "state": "WI",
 "ap_url": "https://guide.wisc.edu/undergraduate/undergraduate_placementandcreditbyexamtext.pdf",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Boston University",
@@ -414,7 +425,8 @@
 "name": "University of Miami",
 "state": "FL",
 "ap_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ap-credit-equivalencies/index.html",
-"ib_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ib-credit-equivalencies/index.html"
+"ib_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ib-credit-equivalencies/index.html",
+"unchecked": true
 },
 {
 "name": "University of Pittsburgh",
@@ -445,7 +457,8 @@
 "name": "Tulane University",
 "state": "LA",
 "ap_url": "https://admission.tulane.edu/node/526",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Colorado School of Mines",
@@ -471,13 +484,15 @@
 "state": "CA",
 "ap_url": "https://student.engr.ucr.edu/apib-credit",
 "ib_url": null,
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "University at Buffalo",
 "state": "NY",
 "ap_url": "https://registrar.buffalo.edu/registration/policies/advancedplacement.php",
-"ib_url": "https://www.registrar.buffalo.edu/tc/pdfs/IBchart.pdf"
+"ib_url": "https://www.registrar.buffalo.edu/tc/pdfs/IBchart.pdf",
+"unchecked": true
 },
 {
 "name": "University of Delaware",
@@ -527,7 +542,8 @@
 "name": "Fordham University",
 "state": "NY",
 "ap_url": "https://www.fordham.edu/fordham-college-at-rose-hill/student-resources/academic-resources/apib-and-college-transfer-credits/",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of Illinois Chicago",
@@ -551,7 +567,8 @@
 "name": "Baylor University",
 "state": "TX",
 "ap_url": "https://studenttesting.web.baylor.edu/standardized-tests/credit-exam-ap-clep-ib-etc",
-"ib_url": "https://studenttesting.web.baylor.edu/ib-exams"
+"ib_url": "https://studenttesting.web.baylor.edu/ib-exams",
+"unchecked": true
 },
 {
 "name": "Marquette University",
@@ -628,13 +645,15 @@
 "name": "Gonzaga University",
 "state": "WA",
 "ap_url": "https://www.gonzaga.edu/undergraduate-admission/apply/how-to-apply/first-year-students/advanced-placement",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Iowa State University",
 "state": "IA",
 "ap_url": "https://www.iastate.edu/admission-and-aid/admissions/first-year-students/credit-by-exam",
-"ib_url": "https://azure.www.iastate.edu/files/documents/IB_equivalency_guide.pdf"
+"ib_url": "https://azure.www.iastate.edu/files/documents/IB_equivalency_guide.pdf",
+"caution": true
 },
 {
 "name": "Rochester Institute of Technology",
@@ -664,13 +683,14 @@
 "name": "University of South Carolina",
 "state": "SC",
 "ap_url": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/apply/for_freshmen/ap_ib_credits",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Drexel University",
 "state": "PA",
 "ap_url": "https://drexel.edu/drexelcentral/registration/placement/credit-policies",
-"ib_url": "https://drexel.edu/~/media/Files/provost/policies/pdf/International_Baccalaureate"
+"ib_url": null
 },
 {
 "name": "Saint Louis University",
@@ -712,7 +732,8 @@
 "name": "Yeshiva University",
 "state": "NY",
 "ap_url": "https://Blogs.yu.edu/sites/default/files/inline-files/AP%20Examination%20Equivalency%20Chart%20Revised%202023_2.pdf",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Arizona State University",
@@ -766,7 +787,8 @@
 "name": "University of New Hampshire",
 "state": "NH",
 "ap_url": "https://www.unh.edu/uac/faculty/transfer-credit-ap-clep-ib",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Washington State University",
@@ -796,7 +818,8 @@
 "name": "University of California, Merced",
 "state": "CA",
 "ap_url": "https://bobcat-advising-center.ucmerced.edu/node/701",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University at Albany",
@@ -839,7 +862,8 @@
 "name": "University of South Florida",
 "state": "FL",
 "ap_url": "https://usf.edu/undergrad-catalog-credit-by-exam-equivalents",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Kansas State University",
@@ -869,7 +893,8 @@
 "name": "Oklahoma State University",
 "state": "OK",
 "ap_url": "https://go.okstate.edu/admissions/credit-by-exam",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Seton Hall University",
@@ -905,7 +930,8 @@
 "name": "Illinois Institute of Technology",
 "state": "IL",
 "ap_url": "https://www.iit.edu/resources-admitted-students/undergraduate/academics-and-advising/course-credit",
-"ib_url": "https://www.iit.edu/ugaa/services/international-baccalaureate-policy"
+"ib_url": "https://www.iit.edu/ugaa/services/international-baccalaureate-policy",
+"unchecked": true
 },
 {
 "name": "James Madison University",
@@ -937,7 +963,8 @@
 "state": "MS",
 "ap_url": null,
 "ib_url": "https://olemiss.edu/registrar/transfer-equivalencies/schools/ib",
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "University of San Francisco",
@@ -956,7 +983,8 @@
 "name": "Chapman University",
 "state": "CA",
 "ap_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ap-equivalencies.aspx",
-"ib_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ib-equivalencies.aspx"
+"ib_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ib-equivalencies.aspx",
+"caution": true
 },
 {
 "name": "DePaul University",
@@ -992,7 +1020,7 @@
 {
 "name": "Rutgers University-Camden",
 "state": "NJ",
-"ap_url": "https://catalogs.rutgers.edu/generated/cam-ug_1113/pg11.html",
+"ap_url": null,
 "ib_url": null,
 "caution": true
 },
@@ -1027,7 +1055,8 @@
 "name": "University of St. Thomas (Minnesota)",
 "state": "MN",
 "ap_url": "https://www.stthomas.edu/tr/credit/tool/",
-"ib_url": "https://stthomas.edu/catalog/undergradinfoandpolicies/bacinfoandpolicies/admissions/credits/internationalbaccalaureate/"
+"ib_url": "https://stthomas.edu/catalog/undergradinfoandpolicies/bacinfoandpolicies/admissions/credits/internationalbaccalaureate/",
+"caution": true
 },
 {
 "name": "West Virginia University",
@@ -1069,25 +1098,29 @@
 "name": "University of Idaho",
 "state": "ID",
 "ap_url": "https://uidaho.edu/registrar/transfer/ap",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Montana State University",
 "state": "MT",
 "ap_url": "https://www.montana.edu/admissions/early-credit",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of Wyoming",
 "state": "WY",
 "ap_url": "https://www.uwyo.edu/mathstats/math-placement/ap-ib-clep-score-tables.html",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Wayne State University",
 "state": "MI",
 "ap_url": "https://wayne.edu/transfercredit/",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Western Michigan University",
@@ -1143,7 +1176,8 @@
 "state": "GA",
 "ap_url": "https://policies.wip.mercer.edu/advance-placement-and-credit-by-examination",
 "ib_url": null,
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "Samford University",
@@ -1155,19 +1189,22 @@
 "name": "Belmont University",
 "state": "TN",
 "ap_url": "https://belmont.edu/honors/academics/alternative_credit.html",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Bowling Green State University",
 "state": "OH",
 "ap_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/advanced-placement.html",
-"ib_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/international-baccalaureate.html"
+"ib_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/international-baccalaureate.html",
+"caution": true
 },
 {
 "name": "University of Toledo",
 "state": "OH",
 "ap_url": "https://www.utoledo.edu/offices/registrar/student_records/advan_credits.html",
-"ib_url": "https://www.utoledo.edu/offices/registrar/student_records/internationalbaccalaureate.html"
+"ib_url": "https://www.utoledo.edu/offices/registrar/student_records/internationalbaccalaureate.html",
+"caution": true
 },
 {
 "name": "University of Akron",
@@ -1204,7 +1241,8 @@
 "name": "University of North Carolina at Greensboro",
 "state": "NC",
 "ap_url": "https://reg.uncg.edu/transfer-articulation/transfer-credit-policies/?panel=0",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "East Carolina University",
@@ -1322,7 +1360,8 @@
 "name": "Northern Illinois University",
 "state": "IL",
 "ap_url": "https://admissions.niu.edu/admissions/apply/credit/index.shtml",
-"ib_url": "https://www.niu.edu/testing/credit-by-exam/international-baccalaureate.shtml"
+"ib_url": "https://www.niu.edu/testing/credit-by-exam/international-baccalaureate.shtml",
+"caution": true
 },
 {
 "name": "Southern Illinois University Carbondale",
@@ -1403,7 +1442,8 @@
 "state": "NY",
 "ap_url": "https://www.newschool.edu/registrar/transfer-credit/",
 "ib_url": null,
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "Clarkson University",
@@ -1427,7 +1467,8 @@
 "name": "CUNY City College of New York",
 "state": "NY",
 "ap_url": "https://www.ccny.cuny.edu/admissions/advanced-placement-ap-equivalencies-guidelines",
-"ib_url": "https://www.ccny.cuny.edu/admissions/international-baccalaureate-ib-equivalencies-guidelines"
+"ib_url": "https://www.ccny.cuny.edu/admissions/international-baccalaureate-ib-equivalencies-guidelines",
+"unchecked": true
 },
 {
 "name": "Quinnipiac University",
@@ -1465,7 +1506,8 @@
 "name": "Seton Hill University",
 "state": "PA",
 "ap_url": "https://www.setonhill.edu/_media/documents/AP_Exam_Requirements_and_Credits.pdf",
-"ib_url": null
+"ib_url": null,
+"caution": true
 },
 {
 "name": "Widener University",
@@ -1554,7 +1596,8 @@
 "name": "Christopher Newport University",
 "state": "VA",
 "ap_url": "https://cnu.edu/registrar/placement",
-"ib_url": "https://www.cnu.edu/registrar/_pdf/cnu-ib_score_chart.pdf"
+"ib_url": "https://www.cnu.edu/registrar/_pdf/cnu-ib_score_chart.pdf",
+"caution": true
 },
 {
 "name": "University of Richmond",
@@ -1592,7 +1635,8 @@
 "name": "Coppin State University",
 "state": "MD",
 "ap_url": "https://www.coppin.edu/admissions/advanced-placement-ap-and-prior-learning-credit",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "University of Maryland Eastern Shore",
@@ -1635,7 +1679,8 @@
 "name": "Stevenson University",
 "state": "MD",
 "ap_url": "https://www.stevenson.edu/admissions-aid/how-apply/advanced-placement/",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "Mount St. Mary's University",
@@ -1669,7 +1714,8 @@
 "state": "DC",
 "ap_url": "https://gallaudet.edu/registrar/transfer-credits/advanced-placement-tests",
 "ib_url": "https://gallaudet.edu/registrar/transfer-credits/international-credits/",
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "Trinity Washington University",
@@ -1707,7 +1753,8 @@
 "name": "The College of New Jersey",
 "state": "NJ",
 "ap_url": "https://advisingresources.tcnj.edu/?p=70",
-"ib_url": null
+"ib_url": null,
+"unchecked": true
 },
 {
 "name": "William Paterson University",
@@ -1751,7 +1798,8 @@
 "state": "DE",
 "ap_url": "https://www.desu.edu/admissions/other-admissions-types/academic-regulations",
 "ib_url": null,
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "Morehouse College",
@@ -1784,7 +1832,8 @@
 "name": "Xavier University of Louisiana",
 "state": "LA",
 "ap_url": "https://www.xula.edu/admissions/credit-information.html",
-"ib_url": "https://www.xula.edu/admissions/ib-credit.html"
+"ib_url": "https://www.xula.edu/admissions/ib-credit.html",
+"caution": true
 },
 {
 "name": "Lafayette College",
@@ -1817,7 +1866,8 @@
 "state": "MA",
 "ap_url": "https://registrar.williams.edu/course-registration/first-year-students/first-year-placement-information/",
 "ib_url": null,
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "Amherst College",
@@ -1829,13 +1879,15 @@
 "name": "Middlebury College",
 "state": "VT",
 "ap_url": "https://www.middlebury.edu/registrar/registration/ap-credit-information",
-"ib_url": "https://www.middlebury.edu/registrar/registration/ib-credit-information"
+"ib_url": "https://www.middlebury.edu/registrar/registration/ib-credit-information",
+"unchecked": true
 },
 {
 "name": "Wellesley College",
 "state": "MA",
 "ap_url": "https://www.wellesley.edu/registrar/credit/ap",
-"ib_url": "https://www1.wellesley.edu/registrar/credit/ap-ib-credit"
+"ib_url": "https://www1.wellesley.edu/registrar/credit/ap-ib-credit",
+"unchecked": true
 },
 {
 "name": "Bowdoin College",
@@ -1886,7 +1938,8 @@
 "state": "NY",
 "ap_url": "https://barnard.edu/external-credit",
 "ib_url": null,
-"caution": true
+"caution": true,
+"unchecked": true
 },
 {
 "name": "Smith College",

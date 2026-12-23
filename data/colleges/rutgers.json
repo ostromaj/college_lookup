@@ -7,7 +7,7 @@
   "njny"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Rutgers–New Brunswick School of Arts and Sciences (SAS) lists. Engineering, Business, SEBS and other Rutgers schools have their own lists that can differ.",
  "sources": [
   {
@@ -21,12 +21,16 @@
   {
    "label": "Rutgers School of Engineering AP list",
    "url": "https://soe.rutgers.edu/AP"
+  },
+  {
+   "label": "Rutgers–NB Pre-College Credit Waiver Policy",
+   "url": "https://www.sasundergrad.rutgers.edu/resources/policies/rutgers-university-guideline/pre-college-credit-waiver-policy-ru-nb"
   }
  ],
  "policy": [
   "Only AP scores of 4 or 5 earn credit — no credit for a 3.",
   "No credit for AP exams taken after high school graduation.",
-  "If you take a Rutgers course you got AP credit for, it's 'E-prefixed' and the AP credit no longer counts toward your degree.",
+  "If you take a Rutgers course you already have AP/IB credit for, the Rutgers course grade gets E-prefixed and your pre-college credit stays (policy for students entering Fall 2026 or later).",
   "Language AP credit doesn't decide your placement — you still take the Rutgers placement test.",
   "AP Cybersecurity, Networking, Research and Seminar earn no credit at SAS.",
   "Send scores with code 2765."
@@ -500,7 +504,7 @@
     [
      "5-7",
      6,
-     "Americas: 01:512:103-104 / Europe: 01:510:101-102 / Asia-Oceania: 01:506:101 + 102 / Africa-Middle East: history elective"
+     "Americas: 01:512:103-104 / Europe: 01:510:101-102 / Asia-Oceania: 01:506:101 + 102 / Africa-Middle East: history elective / World History: 01:506:114 (3 cr)"
     ]
    ],
    "SL": []
@@ -651,6 +655,20 @@
      "5-7",
      6,
      "Elective credit"
+    ]
+   ],
+   "SL": []
+  },
+  "English B": {
+   "HL": [],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Elective credit (Korean A: Literature)"
     ]
    ],
    "SL": []

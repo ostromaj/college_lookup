@@ -9,7 +9,7 @@
   "rhs"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "From UVA's Undergraduate Record 2026–2027.",
  "sources": [
   {
@@ -23,14 +23,14 @@
  ],
  "policy": [
   "Most AP exams need a 4 or 5 at UVA. A 3 earns credit only in CS Principles and Psychology.",
-  "No credit for AP Human Geography, AP Precalculus, AP Research or AP Seminar (not on UVA's list).",
+  "No credit for AP Human Geography. AP Precalculus, Research and Seminar aren't on UVA's list.",
   "Credits ending in 'T' (e.g. HIST 1000T) are elective credits: they count toward 120 credits but don't satisfy specific requirements like the writing or language requirement.",
   "If you take a UVA course you already have exam credit for, the exam credit is deleted.",
   "Engineering students get different math and physics awards (noted in the rows).",
   "Send scores with UVA code 5820. At least half of your degree credits must be earned at UVA."
  ],
  "ibDiploma": "UVA gives credit per HL exam only. No extra credit for the full Diploma.",
- "ibNote": "Credit is for Higher Level exams with 5, 6 or 7 (CS SL is the one SL exception listed). Lower HL scores may still help placement, but no credit.",
+ "ibNote": "Credit is mostly for Higher Level exams with 5, 6 or 7. Exceptions listed: CS SL (5-7), Psychology HL (4+), Theatre HL (4). Lower HL scores may still help placement.",
  "ap": {
   "African American Studies": [
    [
@@ -520,27 +520,9 @@
   "Italian B": {
    "HL": [
     [
-     "5-7",
+     "1-7",
      null,
-     "Confer with Italian placement coordinator"
-    ]
-   ]
-  },
-  "Japanese (any)": {
-   "HL": [
-    [
-     "5-7",
-     null,
-     "Confer with Asian language placement coordinator"
-    ]
-   ]
-  },
-  "Chinese (any)": {
-   "HL": [
-    [
-     "5-7",
-     null,
-     "Confer with foreign language coordinator"
+     "Confer with the Italian placement coordinator (no score stated)"
     ]
    ]
   },
@@ -558,7 +540,7 @@
     [
      "5-7",
      3,
-     "MATH 1310, 2000T as listed (UVA's 'Mathematics' HL row has a footnote — confirm which IB math course it covers). Engineering: APMA 1090"
+     "MATH 1310, 2000T (as listed; UVA's row just says 'Mathematics' HL — we apply it to both IB math courses). Engineering: APMA 1090, placement test at Fall Orientation"
     ]
    ]
   },
@@ -567,7 +549,7 @@
     [
      "5-7",
      3,
-     "Same 'Mathematics' HL row as AA — footnoted in UVA's Record; confirm it applies to AI HL"
+     "MATH 1310, 2000T (as listed; UVA's row just says 'Mathematics' HL — we apply it to both IB math courses). Engineering: APMA 1090, placement test at Fall Orientation"
     ]
    ]
   },
@@ -668,6 +650,54 @@
      "4",
      3,
      "DRAM 1010 (as listed: score 4)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GREE 2020"
+    ]
+   ]
+  },
+  "English B": {
+   "HL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "1-7",
+     null,
+     "Confer with the foreign language coordinator (no score stated)"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "1-7",
+     null,
+     "Confer with the foreign language coordinator (no score stated)"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "1-7",
+     null,
+     "Confer with the Asian language placement coordinator (no score stated)"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "1-7",
+     null,
+     "Confer with the Asian language placement coordinator (no score stated)"
     ]
    ]
   }

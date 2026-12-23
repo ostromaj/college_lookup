@@ -24,7 +24,7 @@
     "Psychology","Social & Cultural Anthropology","Sports, Exercise & Health Science","Theatre",
     "Visual Arts","World Religions","Latin"
   ];
-  const LANGS = ["Arabic","Chinese","French","German","Hindi","Italian","Japanese","Korean","Portuguese","Russian","Spanish"];
+  const LANGS = ["Arabic","Chinese","French","German","Hebrew","Hindi","Italian","Japanese","Korean","Portuguese","Russian","Spanish"];
   const IB_LANGS = [];
   LANGS.forEach(l => { IB_LANGS.push(l + " A", l + " B", l + " ab initio"); });
   const GROUPS = [["all","All"],["md","Maryland"],["dmv","DC / VA"],["rhs","Where RHS students go"],["njny","NJ / NY"],["national","National"]];
@@ -239,7 +239,8 @@
         d.ap_url ? `<a href="${esc(d.ap_url)}" target="_blank" rel="noopener">${d.ib_url ? "AP page" : "Official credit page"}</a>` : ""}${
         d.ib_url ? ` · <a href="${esc(d.ib_url)}" target="_blank" rel="noopener">IB page</a>` : ""}${
         !d.full && !d.ap_url ? '<span class="meta">No official page found yet — ask the registrar</span>' : ""}${
-        !d.full && d.caution ? '<div class="meta">⚠ This page may be older or cover only part of the school — confirm with the registrar.</div>' : ""}</td></tr>`).join("") +
+        !d.full && d.caution ? '<div class="meta">⚠ This page may be older, or cover only part of the school — confirm with the registrar.</div>' : ""}${
+        !d.full && d.unchecked ? '<div class="meta">This site blocks automated checks, so we couldn\'t confirm the page\'s contents.</div>' : ""}</td></tr>`).join("") +
       `</tbody></table></div>`;
   }
 

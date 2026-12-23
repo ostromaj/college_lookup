@@ -8,7 +8,7 @@
   "rhs"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "AP chart covers exams taken May 2023 – May 2026. IB chart covers exams Nov 2023 – May 2026. UMD uses the chart for the year you took the exam; check for a newer chart if you test in 2027 or later.",
  "sources": [
   {
@@ -28,7 +28,7 @@
   "Scores must be sent directly from College Board (UMD code 5814) or IB.",
   "Max 60 credits of prior learning credit (AP, IB, A-Level, CLEP combined).",
   "No credit for exams repeated or taken after starting at UMD.",
-  "If you take the matching UMD course, the exam credit is removed (no double credit).",
+  "If you also complete the equivalent UMD course, you can't get credit for both.",
   "\"Lower Level Elective\" credit counts toward the 120 credits to graduate but doesn't satisfy a specific major or gen-ed requirement.",
   "Calculus: credit for AB or BC, not both."
  ],
@@ -696,7 +696,7 @@
     [
      "5-7",
      3,
-     "Lower Level Elective (listed as Information Technology in a Global Society)"
+     "Lower Level Elective — UMD's chart lists the old ITGS exam; Digital Society not confirmed"
     ]
    ]
   },
@@ -865,9 +865,14 @@
    "SL": [],
    "HL": [
     [
-     "5-7",
+     "5",
      3,
-     "Social Science gen ed — or by region: Americas 5 = HIST 200 or 201, 6-7 = HIST 200 + 201 (6 cr); Europe 5 = HIST 112 or 113, 6-7 = both (6 cr); Africa 5 = HIST 122 or 123, 6-7 = both (6 cr)"
+     "Americas: HIST 200 or 201 / Europe: HIST 112 or 113 / Africa: HIST 122 or 123 / other regions: Social Science gen ed"
+    ],
+    [
+     "6-7",
+     6,
+     "Americas: HIST 200 + 201 / Europe: HIST 112 + 113 / Africa: HIST 122 + 123 (other regions incl. Asia & Oceania: 3 cr Social Science gen ed)"
     ]
    ]
   },
@@ -1165,6 +1170,68 @@
      "Humanities gen ed (no direct course)"
     ]
    ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Hebrew (any)": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower Level Elective"
+    ]
+   ]
+  },
+  "Portuguese (any)": {
+   "SL": [
+    [
+     "5",
+     4,
+     "PORT 103"
+    ],
+    [
+     "6-7",
+     4,
+     "PORT 203"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     3,
+     "PORT 205"
+    ],
+    [
+     "6-7",
+     3,
+     "PORT 207"
+    ]
+   ]
+  },
+  "English B": {
+   "HL": [],
+   "SL": []
   }
  }
 }

@@ -8,7 +8,7 @@
  ],
  "type": "Private university",
  "unitLabel": "units",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Northwestern Registrar AP and IB tables for students entering 2026–27.",
  "sources": [
   {
@@ -17,13 +17,13 @@
   }
  ],
  "policy": [
-  "Northwestern counts 'units' on a quarter system — 1 unit is one course, NOT one semester credit. Don't compare these numbers directly with other schools' credits.",
-  "Most AP exams need a 5; languages, CS and Statistics accept a 4.",
+  "Northwestern counts 'units' (its courses run on quarters), so these numbers aren't the same as semester credits at other schools.",
+  "Most AP exams need a 5; languages, Calculus, CS and Statistics accept a 4.",
   "If you take the matching Northwestern course, you lose the AP/IB credit.",
   "No credit for AP Precalculus, Research, Seminar or Cybersecurity (not listed)."
  ],
- "ibDiploma": "No extra credit for the Diploma. HL exams only.",
- "ibNote": "No credit for any SL exam. Most HL exams need a 6 or 7. IB Math HL 6-7 may earn more if the exam included the calculus or statistics option.",
+ "ibDiploma": "No Diploma credit is listed; credit is per HL exam.",
+ "ibNote": "No credit for any SL exam. Most HL exams need a 6 or 7.",
  "ap": {
   "African American Studies": [
    [
@@ -253,7 +253,7 @@
    [
     "4",
     2,
-    "MATH 220-1, 220-2"
+    "MATH 220-1, 220-2 (if BC is below 4, a 4-5 AB subscore counts like AB)"
    ],
    [
     "5",
@@ -471,12 +471,12 @@
     [
      "6",
      1,
-     "1 unit of 1XX in the language"
+     "1 unit of 1XX in the language (no credit for English B)"
     ],
     [
      "7",
      2,
-     "2 units of 1XX in the language"
+     "2 units of 1XX in the language (no credit for English B)"
     ]
    ],
    "SL": []
@@ -749,6 +749,10 @@
      "2 units of 1XX in the language"
     ]
    ],
+   "SL": []
+  },
+  "English B": {
+   "HL": [],
    "SL": []
   }
  },

@@ -8,7 +8,7 @@
   "njny"
  ],
  "type": "Private university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Cornell Courses of Study, 'Credit by Exam' (university-wide AP and IB articulations). Each Cornell college can apply credit differently.",
  "sources": [
   {
@@ -73,23 +73,28 @@
   ],
   "English Language & Composition": [
    [
-    "5",
+    "3-5",
     null,
-    "Varies by Cornell college (Arts & Sciences: a 5 can fulfill one First-Year Writing Seminar)"
+    "Varies by Cornell college (e.g. Nolan Hotel School: 5 = First-Year Writing Seminar, 4 = distribution credit)"
    ]
   ],
   "English Literature & Composition": [
    [
-    "5",
+    "3-5",
     null,
-    "Varies by Cornell college"
+    "Varies by Cornell college (e.g. Nolan Hotel School: 5 = First-Year Writing Seminar, 4 = distribution credit)"
    ]
   ],
   "French Language & Culture": [
    [
-    "4-5",
+    "4",
     3,
-    "3 credits; placement via CASE exam"
+    "Placement into FREN 2090"
+   ],
+   [
+    "5",
+    3,
+    "Department decides placement; take the CASE exam"
    ]
   ],
   "German Language & Culture": [
@@ -183,6 +188,27 @@
     4,
     "Placement out of intro stats (not for Engineering, Nolan, Brooks students)"
    ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General language rule: 3 credits + CASE eligibility (no Chinese-specific row — confirm)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Asian Studies decides by CASE exam (table says N/A; general language rule says 3 — confirm)"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    null,
+    "Classics decides placement by CASE exam (credit listed as N/A)"
+   ]
   ]
  },
  "ib": {
@@ -234,22 +260,20 @@
   "English A: Literature": {
    "HL": [
     [
-     "5-7",
+     "1-7",
      null,
      "Varies by Cornell college"
     ]
-   ],
-   "SL": []
+   ]
   },
   "English A: Language & Literature": {
    "HL": [
     [
-     "5-7",
+     "1-7",
      null,
      "Varies by Cornell college"
     ]
-   ],
-   "SL": []
+   ]
   },
   "German (any)": {
    "HL": [
@@ -306,12 +330,11 @@
   "Social & Cultural Anthropology": {
    "HL": [
     [
-     "5-7",
+     "1-7",
      null,
      "Subject to department review"
     ]
-   ],
-   "SL": []
+   ]
   }
  }
 }

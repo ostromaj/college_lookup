@@ -7,7 +7,7 @@
   "md"
  ],
  "type": "Public university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "AP table last updated Oct 2022 with columns for courses granted after Fall 2024 (used here). IB table: 'Fall 2024 and beyond' column.",
  "sources": [
   {
@@ -23,11 +23,11 @@
   "AP scores of 3, 4 or 5 earn credit (SU College Board code 5403).",
   "Max 60 credits by examination toward a bachelor's degree.",
   "Credit by exam can count toward gen ed, major and minor requirements with approval.",
-  "Codes like HOS, HE, SC, QA are SU general-education categories — credit counts toward gen ed rather than a specific course.",
+  "Codes like HOS, HE, SC, QA appear to be SU general-education categories (credit toward gen ed rather than a specific course).",
   "No AP credit listed for a Calculus BC score of 3."
  ],
- "ibDiploma": "Diploma holders get 3–8 credits per exam for scores of 3+ on BOTH Higher and Standard Level exams, up to 30 credits. Without the Diploma (certificate students), only HL exams with 3+ count.",
- "ibNote": "Salisbury accepts IB scores as low as 3 — unusually generous. Its table doesn't split SL/HL; SL rows below only apply to Diploma students. Math SL isn't listed.",
+ "ibDiploma": "Per the Registrar: Diploma holders get 3–8 credits per exam on BOTH HL and SL exams, up to 30 credits; certificate students get credit for HL exams only. The Registrar says scores of 3+; the Admissions page says 4+ — confirm with Salisbury.",
+ "ibNote": "Salisbury's two official pages disagree on the IB minimum (Registrar: 3; Admissions: 4). Play it safe and expect 4+. SL rows only apply to Diploma students. Math SL isn't listed.",
  "ap": {
   "Studio Art: Drawing": [
    [
@@ -345,6 +345,13 @@
     3,
     "Lower-level elective"
    ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    4,
+    "LATN elective (listed as Latin: Vergil)"
+   ]
   ]
  },
  "ib": {
@@ -353,7 +360,7 @@
     [
      "3",
      4,
-     "Arts & Humanities gen ed (listed as Art/Design)"
+     "Arts & Humanities gen ed (listed as Art/Design) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -365,7 +372,7 @@
     [
      "3",
      4,
-     "Arts & Humanities gen ed (listed as Art/Design) — SL counts only with the IB Diploma"
+     "Arts & Humanities gen ed (listed as Art/Design) — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -379,7 +386,7 @@
     [
      "3",
      4,
-     "Science gen ed (BIOL HOS)"
+     "Science gen ed (BIOL HOS) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4",
@@ -389,14 +396,14 @@
     [
      "5-7",
      4,
-     "Science gen ed (as listed; Biology majors also get 4 cr BIOL elective)"
+     "Science gen ed (Biology majors can count it as a lower-level elective; Admissions page shows 8 cr — confirm)"
     ]
    ],
    "SL": [
     [
      "3",
      4,
-     "Science gen ed (BIOL HOS) — SL counts only with the IB Diploma"
+     "Science gen ed (BIOL HOS) — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4",
@@ -406,7 +413,7 @@
     [
      "5-7",
      4,
-     "Science gen ed (as listed; Biology majors also get 4 cr BIOL elective) — SL counts only with the IB Diploma"
+     "Science gen ed (Biology majors can count it as a lower-level elective; Admissions page shows 8 cr — confirm) — SL counts only with the IB Diploma"
     ]
    ]
   },
@@ -415,7 +422,7 @@
     [
      "3",
      4,
-     "BUAD elective"
+     "BUAD elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -427,7 +434,7 @@
     [
      "3",
      4,
-     "BUAD elective — SL counts only with the IB Diploma"
+     "BUAD elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -441,7 +448,7 @@
     [
      "3",
      4,
-     "Science gen ed (CHEM HOS)"
+     "Science gen ed (CHEM HOS) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -453,7 +460,7 @@
     [
      "3",
      4,
-     "Science gen ed (CHEM HOS) — SL counts only with the IB Diploma"
+     "Science gen ed (CHEM HOS) — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -467,7 +474,7 @@
     [
      "3",
      4,
-     "COSC gen ed credit"
+     "COSC gen ed credit — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -479,7 +486,7 @@
     [
      "3",
      4,
-     "COSC gen ed credit — SL counts only with the IB Diploma"
+     "COSC gen ed credit — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -497,7 +504,7 @@
     [
      "3",
      3,
-     "ECON elective"
+     "ECON elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -509,7 +516,7 @@
     [
      "3",
      3,
-     "ECON elective — SL counts only with the IB Diploma"
+     "ECON elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -523,7 +530,7 @@
     [
      "3",
      4,
-     "ENGL elective"
+     "ENGL elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -535,7 +542,7 @@
     [
      "3",
      4,
-     "ENGL elective — SL counts only with the IB Diploma"
+     "ENGL elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -549,7 +556,7 @@
     [
      "3",
      4,
-     "ENGL elective (listed as English)"
+     "ENGL elective (listed as English) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -561,7 +568,7 @@
     [
      "3",
      4,
-     "ENGL elective (listed as English) — SL counts only with the IB Diploma"
+     "ENGL elective (listed as English) — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -575,7 +582,7 @@
     [
      "3",
      4,
-     "ENVH elective"
+     "ENVH elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -587,7 +594,7 @@
     [
      "3",
      4,
-     "ENVH elective — SL counts only with the IB Diploma"
+     "ENVH elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -601,7 +608,7 @@
     [
      "3",
      4,
-     "FREN 101"
+     "FREN 101 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -613,7 +620,7 @@
     [
      "3",
      4,
-     "FREN 101 — SL counts only with the IB Diploma"
+     "FREN 101 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -627,7 +634,7 @@
     [
      "3",
      4,
-     "FREN 201"
+     "FREN 201 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -639,7 +646,7 @@
     [
      "3",
      4,
-     "FREN 201 — SL counts only with the IB Diploma"
+     "FREN 201 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -653,7 +660,7 @@
     [
      "3",
      4,
-     "GERM 101"
+     "GERM 101 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -665,7 +672,7 @@
     [
      "3",
      4,
-     "GERM 101 — SL counts only with the IB Diploma"
+     "GERM 101 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -679,7 +686,7 @@
     [
      "3",
      4,
-     "GERM 201"
+     "GERM 201 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -691,7 +698,7 @@
     [
      "3",
      4,
-     "GERM 201 — SL counts only with the IB Diploma"
+     "GERM 201 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -705,7 +712,7 @@
     [
      "3",
      4,
-     "Social science gen ed"
+     "Social science gen ed — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -717,7 +724,7 @@
     [
      "3",
      4,
-     "Social science gen ed — SL counts only with the IB Diploma"
+     "Social science gen ed — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -731,7 +738,7 @@
     [
      "3",
      4,
-     "HIST elective"
+     "HIST elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -743,7 +750,7 @@
     [
      "3",
      4,
-     "HIST elective — SL counts only with the IB Diploma"
+     "HIST elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -757,7 +764,7 @@
     [
      "3",
      4,
-     "COSC elective (listed as ITGS)"
+     "COSC elective (listed as ITGS) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -769,7 +776,7 @@
     [
      "3",
      4,
-     "COSC elective (listed as ITGS) — SL counts only with the IB Diploma"
+     "COSC elective (listed as ITGS) — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -783,7 +790,7 @@
     [
      "3",
      4,
-     "LATN 101"
+     "LATN 101 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -795,7 +802,7 @@
     [
      "3",
      4,
-     "LATN 101 — SL counts only with the IB Diploma"
+     "LATN 101 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -809,7 +816,7 @@
     [
      "3",
      4,
-     "Math gen ed (QA)"
+     "Math gen ed (QA) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -823,7 +830,7 @@
     [
      "3",
      4,
-     "Math gen ed (QA) — listed as 'Math Higher Level'"
+     "Math gen ed (QA) — listed as 'Math Higher Level' — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -837,7 +844,7 @@
     [
      "3",
      4,
-     "MUSC elective"
+     "MUSC elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -849,7 +856,7 @@
     [
      "3",
      4,
-     "MUSC elective — SL counts only with the IB Diploma"
+     "MUSC elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -863,7 +870,7 @@
     [
      "3",
      4,
-     "PHIL elective"
+     "PHIL elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -875,7 +882,7 @@
     [
      "3",
      4,
-     "PHIL elective — SL counts only with the IB Diploma"
+     "PHIL elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -889,7 +896,7 @@
     [
      "3",
      4,
-     "Science gen ed (PHYS HOS)"
+     "Science gen ed (PHYS HOS) — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -901,7 +908,7 @@
     [
      "3",
      4,
-     "Science gen ed (PHYS HOS) — SL counts only with the IB Diploma"
+     "Science gen ed (PHYS HOS) — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -915,7 +922,7 @@
     [
      "3",
      4,
-     "PSYC elective"
+     "PSYC elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -927,7 +934,7 @@
     [
      "3",
      4,
-     "PSYC elective — SL counts only with the IB Diploma"
+     "PSYC elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -941,7 +948,7 @@
     [
      "3",
      4,
-     "ANTH elective"
+     "ANTH elective — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -953,7 +960,7 @@
     [
      "3",
      4,
-     "ANTH elective — SL counts only with the IB Diploma"
+     "ANTH elective — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -967,7 +974,7 @@
     [
      "3",
      4,
-     "SPAN 101"
+     "SPAN 101 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -979,7 +986,7 @@
     [
      "3",
      4,
-     "SPAN 101 — SL counts only with the IB Diploma"
+     "SPAN 101 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -993,7 +1000,7 @@
     [
      "3",
      4,
-     "SPAN 201"
+     "SPAN 201 — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -1005,7 +1012,7 @@
     [
      "3",
      4,
-     "SPAN 201 — SL counts only with the IB Diploma"
+     "SPAN 201 — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -1019,7 +1026,7 @@
     [
      "3",
      4,
-     "Humanities gen ed"
+     "Humanities gen ed — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
@@ -1031,12 +1038,26 @@
     [
      "3",
      4,
-     "Humanities gen ed — SL counts only with the IB Diploma"
+     "Humanities gen ed — SL counts only with the IB Diploma — Registrar's table; Admissions page says 4+ is required, so confirm"
     ],
     [
      "4-7",
      8,
      "THEA 100 + THEA elective — SL counts only with the IB Diploma"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "3",
+     4,
+     "Modern/classical language gen ed — Admissions page says 4+, confirm"
+    ],
+    [
+     "4-7",
+     8,
+     "Language gen ed + language elective"
     ]
    ]
   }

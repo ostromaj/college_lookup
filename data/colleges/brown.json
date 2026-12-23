@@ -7,7 +7,7 @@
   "national"
  ],
  "type": "Private university",
- "checked": "2026-12-21",
+ "checked": "2026-12-23",
  "coverage": "Brown College AP and international exam policies (current pages).",
  "sources": [
   {
@@ -20,12 +20,12 @@
   }
  ],
  "policy": [
-  "Brown gives NO course credit for AP or IB. Qualifying scores earn 'placement notations' worth 0.0 credits: they let you skip into higher courses and may count toward some concentration requirements.",
-  "Three to six approved notations can let you apply to graduate a semester early (you still need 30 course credits).",
+  "Brown gives NO course credit for AP. Qualifying AP scores earn 'placement notations' worth 0 credits: they let you skip into higher courses and may count toward some concentration requirements.",
+  "IB is slightly different: HL scores can also earn notations, and in limited cases (credit recovery or exceptional circumstances, from sophomore year) one or two Brown course credits.",
   "You can decline notations in your first semester; once posted, you can't take that course."
  ],
- "ibDiploma": "No Diploma credit.",
- "ibNote": "IB HL scores can earn placement notations only (no course credit).",
+ "ibDiploma": "No Diploma credit is listed.",
+ "ibNote": "IB HL scores earn placement notations; in limited cases HL 5/6+ can earn one or two course credits. SL 5 or 6+ may get one course credit case-by-case with a dean when needed to finish the degree.",
  "ap": {
   "African American Studies": [],
   "Studio Art: 2-D Design": [],
@@ -149,7 +149,7 @@
    [
     "4-5",
     0,
-    "Retroactive LATN notation after a 1000-level LATN course with B+"
+    "Retroactive LATN notation after a 1000-level LATN course with B or better"
    ]
   ],
   "Music Theory": [],
@@ -168,6 +168,11 @@
    ]
   ],
   "Physics C: Mechanics": [
+   [
+    "4",
+    0,
+    "PHYS 0030 notation route only with E&M 5 (after a Brown physics course)"
+   ],
    [
     "5",
     0,
@@ -189,7 +194,28 @@
     "Retroactive HISP notation after an advanced HISP course"
    ]
   ],
-  "Statistics": []
+  "Statistics": [],
+  "US History": [
+   [
+    "5",
+    0,
+    "Retroactive HIST notation after a 1000-level US history course"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "5",
+    0,
+    "Retroactive HIST notation after a 1000-level African, East Asian, Latin American, Middle Eastern or South Asian history course"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "5",
+    0,
+    "Retroactive PHYS 0030 notation (with Mechanics 4-5) after a Brown physics course"
+   ]
+  ]
  },
  "ib": {
   "Biology": {
@@ -293,6 +319,109 @@
   "Psychology": {
    "HL": [],
    "SL": []
+  },
+  "English B": {
+   "HL": [],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "Case-by-case"
+    ]
+   ]
   }
  }
 }
