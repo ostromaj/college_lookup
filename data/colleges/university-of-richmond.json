@@ -1,0 +1,743 @@
+{
+ "id": "university-of-richmond",
+ "name": "University of Richmond",
+ "short": "Richmond",
+ "aliases": [
+  "University of Richmond"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "University of Richmond Registrar's 2026 Credit by Exam Policy (effective March 2026).",
+ "sources": [
+  {
+   "label": "Richmond Registrar: 2026 Credit by Exam Policy",
+   "url": "https://registrar.richmond.edu/services/policies/creditbyexamyear/exam-credit_2026policy.html"
+  }
+ ],
+ "policy": [
+  "Richmond counts degree credit in units.",
+  "No more than 7 units toward a degree from credit by exam and transfer work combined.",
+  "Send official AP scores from College Board (code 5569); IB results must come directly from the IB Organization.",
+  "AP exams must be taken before first college enrollment.",
+  "IB credit is given for Higher Level exams only.",
+  "The policy covers Arts & Sciences, Business and Leadership Studies undergraduates; the School of Professional and Continuing Studies may differ."
+ ],
+ "ibDiploma": "The policy page lists credit by individual HL exam and says nothing about extra credit for the IB Diploma.",
+ "ibNote": "HL only; SL exams get no credit. Several subjects need a 6 or 7.",
+ "ap": {
+  "African American Studies": [
+   [
+    "5",
+    1,
+    "AFST 901"
+   ]
+  ],
+  "Art History": [
+   [
+    "5",
+    1,
+    "ARTH 100-level elective (see department chair about ARTH 121 or 122)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    1,
+    "BIOL 901"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    1,
+    "MATH 211"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    1,
+    "MATH 211"
+   ],
+   [
+    "4-5",
+    2,
+    "MATH 211 & 212"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    1,
+    "CHEM 901"
+   ],
+   [
+    "5",
+    1,
+    "CHEM 141"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    1,
+    "PLSC 240"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    0,
+    "Exempt from CMSC 150 as a prerequisite for CMSC 221"
+   ],
+   [
+    "4-5",
+    1,
+    "CMSC 150"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4",
+    1,
+    "CMSC 901"
+   ],
+   [
+    "5",
+    1,
+    "CMSC 105"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    1,
+    "ENGL 100-level elective"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    1,
+    "ENGL 200-level elective"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    1,
+    "ENVR 901"
+   ]
+  ],
+  "European History": [
+   [
+    "4",
+    1,
+    "HIST general elective"
+   ],
+   [
+    "5",
+    1,
+    "HIST 100-level elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    1,
+    "LATN 202"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "5",
+    1,
+    "ECON 102"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "5",
+    1,
+    "ECON 101"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    1,
+    "MUS 100-level elective"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    1,
+    "PHYS 901"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    1,
+    "PHYS 901"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    1,
+    "PHYS 131"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    1,
+    "PHYS 132"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    1,
+    "PSYC 100"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    1,
+    "DSST 189 (does not satisfy the Quantitative Data Literacy focus area requirement)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    1,
+    "PLSC 220"
+   ]
+  ],
+  "US History": [
+   [
+    "4",
+    1,
+    "HIST general elective"
+   ],
+   [
+    "5",
+    1,
+    "HIST 100-level elective"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "5",
+    1,
+    "100-level course only; see department chair and submit portfolio"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "5",
+    1,
+    "100-level course only; see department chair and submit portfolio"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "5",
+    1,
+    "100-level course only; see department chair and submit portfolio"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    1,
+    "202 or 221 course; meets Second Language Proficiency"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    1,
+    "202 or 221 course; meets Second Language Proficiency"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    1,
+    "202 or 221 course; meets Second Language Proficiency"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    1,
+    "202 or 221 course; meets Second Language Proficiency"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    1,
+    "202 or 221 course; meets Second Language Proficiency"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    0,
+    "Exemption only; meets Second Language Proficiency"
+   ],
+   [
+    "4-5",
+    1,
+    "LAIS 221"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    0,
+    "Exemption only; meets Second Language Proficiency"
+   ],
+   [
+    "4-5",
+    1,
+    "LAIS 221"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "ENGL 200-level elective (listed as English A)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "ENGL 200-level elective (listed as English A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "BIOL 901"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "BUAD general elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "CHEM 141"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "ECON 101-102"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "See the Film Studies coordinator about specific course credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "GREK 202"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "HIST 100-level elective (all IB histories)"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LATN 202"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "MATH 211"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "MATH 211 & 212"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "See Computer Science chair about specific course credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "See Philosophy chair about specific course credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     2,
+     "PHYS 901"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "PSYC 100"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "See Theatre chair and submit portfolio/project for specific course credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "100-level course only; see department chair and submit portfolio"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "202 or 221 course"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "202 or 221 course"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "French B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "202 or 221 course"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "German B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "202 or 221 course"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hebrew B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "202 or 221 course"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "202 or 221 course"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LAIS 221"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "LLC elective (listed as Languages A)"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "unitLabel": "units",
+ "unitShort": "units"
+}

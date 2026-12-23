@@ -1,0 +1,331 @@
+{
+ "id": "trinity-washington-university",
+ "name": "Trinity Washington University",
+ "short": "Trinity Washington",
+ "aliases": [
+  "Trinity Washington University"
+ ],
+ "state": "DC",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Trinity Academic Catalog 2026-27: AP table and IB statement in the College of Arts and Sciences policies (also in the School of Professional Studies policies).",
+ "sources": [
+  {
+   "label": "Trinity 2026-27 Catalog: CAS Policies",
+   "url": "https://discover.trinitydc.edu/catalog-26-27/policies-cas/"
+  },
+  {
+   "label": "Trinity 2026-27 Catalog: SPS Undergraduate Policies",
+   "url": "https://discover.trinitydc.edu/catalog-26-27/policies-sps-undergraduate/"
+  },
+  {
+   "label": "Trinity 2026-27 Catalog: Nursing and Health Professions Policies",
+   "url": "https://discover.trinitydc.edu/catalog-26-27/policies-nhp/"
+  }
+ ],
+ "policy": [
+  "AP credit generally needs a 4 or 5; French, German, Italian, Japanese and Spanish Language also count a 3.",
+  "Max 30 credits from any combination of approved exams and college-level experiential learning.",
+  "The catalog says these are ordinarily the scores and credits accepted, set in consultation with program chairs.",
+  "Course numbers shown are from the College of Arts and Sciences; differences for the School of Professional Studies are noted.",
+  "The Nursing and Health Professions policy page says AP awards are 3 to 8 credits, which conflicts with the up to 12 in the Arts and Sciences and Professional Studies tables; nursing students should confirm.",
+  "Students planning the pre-licensure BSN must take MATH 110, MATH 125 and PSYC 101 at Trinity and get elective credit instead."
+ ],
+ "ibDiploma": "The catalog's IB statement is by HL and SL exam and says nothing about extra credit for the IB Diploma.",
+ "ibNote": "Generally 6 credits for HL scores of 5-7 and 3 credits for SL scores of 5-7.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    6,
+    "FNAR 101 & 102"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    6,
+    "FNAR 131 or FNAR 195 (SPS table: FNAR 195); listed as Art/Studio (Drawing or General Portfolio)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "BIOL 111 (SPS table: BIOL 113)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 125 (elective credit for pre-nursing students)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    "4-8",
+    "MATH 225, at discretion of program chair"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    4,
+    "CHEM 111"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    6,
+    "HUM 195"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CMSC 195"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 101"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 102"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 107"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 295, meets literature requirement (SPS table: Core Literature requirement)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "ENVS 101"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIS 195, meets history requirement (SPS table: Core Humanities requirement)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS 231"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS 101 (SPS table: POLS 103)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "GLBL 250"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    "9-12",
+    "HUM 195 (SPS table: HUM 395)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "FNAR 195"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 111"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 112"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 101 (elective credit for pre-nursing students)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "SPAN 295, meets literature requirement (SPS table: Core Humanities requirement)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4",
+    3,
+    "MATH 110 (elective credit for pre-nursing students)"
+   ],
+   [
+    "5",
+    "3-6",
+    "MATH 110 & MATH 210, at discretion of program chair"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "HIS 195, meets history requirement (SPS table: Core Humanities requirement)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "HIS 195, meets history requirement (SPS table: Core Humanities requirement); listed as World History"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 101"
+   ],
+   [
+    "4",
+    9,
+    "FREN 101, 102, 201"
+   ],
+   [
+    "5",
+    12,
+    "FREN 101, 102, 201, 202"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 101"
+   ],
+   [
+    "4",
+    9,
+    "SPAN 101, 102, 201"
+   ],
+   [
+    "5",
+    12,
+    "SPAN 101, 102, 201, 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "HUM 195"
+   ],
+   [
+    "4",
+    9,
+    "HUM 295"
+   ],
+   [
+    "5",
+    12,
+    "HUM 395"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "HUM 195"
+   ],
+   [
+    "4",
+    9,
+    "HUM 265 (SPS table: HUM 295)"
+   ],
+   [
+    "5",
+    12,
+    "HUM 395"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "HUM 195"
+   ],
+   [
+    "4",
+    9,
+    "HUM 295"
+   ],
+   [
+    "5",
+    12,
+    "HUM 395"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Generally 6 credits"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Generally 3 credits"
+    ]
+   ]
+  }
+ }
+}

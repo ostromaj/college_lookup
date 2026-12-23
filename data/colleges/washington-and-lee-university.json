@@ -1,0 +1,617 @@
+{
+ "id": "washington-and-lee-university",
+ "name": "Washington and Lee University",
+ "short": "W&L",
+ "aliases": [
+  "Washington and Lee University"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "W&L Registrar's current Credit from Away page (departmental policies in place for the coming fall term; the page doesn't state a year).",
+ "sources": [
+  {
+   "label": "W&L Registrar: Credit from Away Policies (AP and IB)",
+   "url": "https://www.wlu.edu/university-registrar/policies-and-procedures/credit-from-away-policies"
+  }
+ ],
+ "policy": [
+  "Max 30 credits for entering first-years from all non-W&L courses (AP, IB, college courses, etc.); no more than 9 toward a major.",
+  "Send official AP scores from College Board (code 5887) and IB transcripts from IB (ID N001515).",
+  "Send by August 15 to satisfy registration prerequisites; documentation must arrive before the end of your first term.",
+  "No credit for AP subscores, or for IB Standard Level results.",
+  "No IB credit determination yet for Classical Languages, Dance, or Sports, Exercise and Health Science (no HL results have been presented).",
+  "Credit is at the discretion of the department heads."
+ ],
+ "ibDiploma": "The policy page lists credit by individual HL exam and says nothing about extra credit for the IB Diploma.",
+ "ibNote": "Only HL results of 5, 6 or 7 are considered, and several subjects need a 6 or 7. SL gets no credit.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "5",
+    3,
+    "ARTS 1-HA-N (non-major HA elective)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "5",
+    3,
+    "ARTS 1-HA-N (non-major HA elective)"
+   ]
+  ],
+  "Art History": [
+   [
+    "4",
+    3,
+    "ARTH 1-HA-M (1000-level HA elective)"
+   ],
+   [
+    "5",
+    3,
+    "ARTH 1001"
+   ]
+  ],
+  "Biology": [
+   [
+    "5",
+    4,
+    "BIOL 1-SL-N (non-major elective)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "5",
+    4,
+    "CHEM 1104"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "5",
+    0,
+    "No credit listed: take the department placement test"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "5",
+    4,
+    "CSCI 1FMM (computer science elective)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "5",
+    4,
+    "CSCI 1000"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "5",
+    3,
+    "ECON 1002"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "5",
+    3,
+    "ECON 1001"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "5",
+    3,
+    "WRIT 1000"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "5",
+    3,
+    "WRIT 1000"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "5",
+    3,
+    "ENV 10N (non-major elective)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    0,
+    "Placement test with department (not below FREN 1604)"
+   ],
+   [
+    "5",
+    3,
+    "FREN 1602"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    0,
+    "Placement test with department"
+   ],
+   [
+    "5",
+    4,
+    "GERM 2102"
+   ]
+  ],
+  "European History": [
+   [
+    "5",
+    3,
+    "HIST 10N (non-major elective)"
+   ]
+  ],
+  "US History": [
+   [
+    "5",
+    3,
+    "HIST 10N (non-major elective)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "5",
+    3,
+    "HIST 10N (non-major elective; listed as World History)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    0,
+    "No credit listed: contact Professor Stephen McCormick"
+   ],
+   [
+    "5",
+    4,
+    "ITAL 1263"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "5",
+    0,
+    "No credit listed: take the department placement test"
+   ]
+  ],
+  "Latin": [
+   [
+    "5",
+    3,
+    "LATN 2002"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-4",
+    0,
+    "No credit up front; MATH 1210 credit possible by earning C or better in MATH 1220 in first year"
+   ],
+   [
+    "5",
+    3,
+    "MATH 1210"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-4",
+    0,
+    "No credit up front; MATH 1210 credit possible by earning C or better in MATH 1220 in first year"
+   ],
+   [
+    "5",
+    6,
+    "MATH 1210 & 1220"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4",
+    0,
+    "Contact the Music Department head before fall term"
+   ],
+   [
+    "5",
+    4,
+    "MUS 1601 (3) & MUS 1603 (1)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "5",
+    3,
+    "PHYS 1-SC-N (non-major elective), only if no Physics C credit"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "5",
+    3,
+    "PHYS 1-SC-N (non-major elective), only if no Physics C credit"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "5",
+    3,
+    "PHYS 1-SC-N (non-major elective)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    3,
+    "PHYS 1-SC-N (non-major elective)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "5",
+    3,
+    "POL 1005"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "5",
+    3,
+    "POL 1000"
+   ]
+  ],
+  "Psychology": [
+   [
+    "5",
+    3,
+    "CBSC 10M (non-FDR, major elective)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    0,
+    "Placement test with department (not below SPAN 1604)"
+   ],
+   [
+    "5",
+    3,
+    "SPAN 1602"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    0,
+    "Placement test with department (not below SPAN 1604)"
+   ],
+   [
+    "5",
+    3,
+    "SPAN 1602"
+   ]
+  ],
+  "Statistics": [
+   [
+    "5",
+    3,
+    "GEN 10N (non-major elective)"
+   ]
+  ],
+  "Studio Art: Drawing": [],
+  "Business Principles & Personal Finance": [],
+  "Human Geography": [],
+  "Research": [],
+  "Seminar": []
+ },
+ "ib": {
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ARTS 1-HA-M (HA elective)"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BIOL 1-SL-N (elective, not for the major)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CHEM 1104"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "No credit listed: take the department placement test (listed as Chinese Language A)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CSCI 1000"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "ECON 1001 and 1002"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "WRIT 1000"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "WRIT 1000"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "GEN 10N (non-major elective)"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "POL 1005"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HIST 10N (non-major elective); listed for Americas, Asia/Oceania and Europe"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "ITAL 1263 (listed as Italian A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5-7",
+     0,
+     "No credit listed: take the department placement test (listed as Japanese Language A)"
+    ]
+   ],
+   "SL": []
+  },
+  "German B": {
+   "HL": [
+    [
+     "6-7",
+     "0-4",
+     "GERM 2102 (4 credits) only if confirmed by W&L placement test; otherwise no credit, placement in GERM 2101"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MATH 1210"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MATH 1210"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6",
+     6,
+     "PHYS 1-SC-N, non-major intro sequence without labs"
+    ],
+    [
+     "7",
+     6,
+     "PHYS 1-SC-M, major intro sequence without labs"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CBSC 10N (non-FDR, major elective)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "SOAN 1100"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THTR 1-HA-N (HA elective)"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "6",
+     0,
+     "Placement test with department (not below FREN 1604)"
+    ],
+    [
+     "7",
+     3,
+     "FREN 1602"
+    ]
+   ],
+   "SL": []
+  },
+  "French B": {
+   "HL": [
+    [
+     "6",
+     0,
+     "Placement test with department (not below FREN 1604)"
+    ],
+    [
+     "7",
+     3,
+     "FREN 1602"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "6",
+     0,
+     "Placement test with department (not below SPAN 1604)"
+    ],
+    [
+     "7",
+     3,
+     "SPAN 1602"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "6",
+     0,
+     "Placement test with department (not below SPAN 1604)"
+    ],
+    [
+     "7",
+     3,
+     "SPAN 1602"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [],
+   "SL": []
+  },
+  "English B": {
+   "HL": [],
+   "SL": []
+  },
+  "Film": {
+   "HL": [],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [],
+   "SL": []
+  },
+  "Music": {
+   "HL": [],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [],
+   "SL": []
+  }
+ }
+}

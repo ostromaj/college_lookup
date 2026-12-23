@@ -1,0 +1,1089 @@
+{
+ "id": "christopher-newport-university",
+ "name": "Christopher Newport University",
+ "short": "CNU",
+ "aliases": [
+  "Christopher Newport University"
+ ],
+ "state": "VA",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "CNU Undergraduate Catalog 2026-27 AP and IB tables, which say the scores are \"effective for Fall 2027 applicants\". The registrar's linked AP and IB PDFs are an earlier chart (from 2024-2025, \"effective for Fall 2025 applicants\") and differ, for example on AP Calculus, AP Physics, AP US Government and IB Math and Music. CNU also says scores are evaluated under the catalog in place when a student first enrolls, so confirm which year applies to you.",
+ "sources": [
+  {
+   "label": "CNU Undergraduate Catalog 2026-27 (AP p.15, IB p.17)",
+   "url": "https://cnu.edu/public/_documents/undergrad-catalog/2026-27-undergraduate_catalog.pdf"
+  },
+  {
+   "label": "CNU: Assessment of Prior Learning",
+   "url": "https://cnu.edu/admission/transfer/credit/"
+  },
+  {
+   "label": "Earlier AP chart (Fall 2025 applicants), for comparison",
+   "url": "https://cnu.edu/registrar/_pdf/cnu-advanced_placement_score_chart.pdf"
+  },
+  {
+   "label": "Earlier IB chart (Fall 2025 applicants), for comparison",
+   "url": "https://cnu.edu/registrar/_pdf/cnu-ib_score_chart.pdf"
+  }
+ ],
+ "policy": [
+  "Minimum scores and credit are reviewed yearly; students entering before Fall 2027 should confirm which year's table applies to them.",
+  "Send official AP scores and IB results directly to CNU.",
+  "Max 60 credit hours from AP, and max 60 from IB.",
+  "IB exams must be completed no later than six months after high school graduation and before enrolling at CNU.",
+  "A score of 4+ on an AP language exam adds 6 credits that satisfy the second language literacy requirement.",
+  "The catalog's admission section also says students asking for IB credit must supply official proof of IB Diploma completion, while CNU's transfer credit page says credit is based solely on exam results. If you won't earn the full Diploma, ask CNU before counting on IB credit."
+ ],
+ "ibDiploma": "No credit is awarded for the IB Diploma itself; credit is based on exam results.",
+ "ibNote": "Many HL exams count from a 4 (English A needs a 6); SL credit is offered only for some subjects, usually at 5+.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "ENGL 2XX"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "FNAR 201"
+   ],
+   [
+    "4-5",
+    6,
+    "FNAR 201, 202"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL 107"
+   ],
+   [
+    "4-5",
+    7,
+    "BIOL 107, 108, 109L"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH 135"
+   ],
+   [
+    "4-5",
+    3,
+    "MATH 140"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    6,
+    "MATH 140, 240"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM 103/103L"
+   ],
+   [
+    "4-5",
+    "7-8",
+    "CHEM 121/121L, 242; the department makes individual recommendations for CHEM 242L"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLS 215"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    3,
+    "CPSC 110"
+   ],
+   [
+    "4-5",
+    4,
+    "CPSC 150/150L"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CPSC 110"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "FNAR 1XX"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4",
+    3,
+    "ENGL 123"
+   ],
+   [
+    "5",
+    6,
+    "ENGL 123, 1XX"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4",
+    3,
+    "ENGL 1XX"
+   ],
+   [
+    "5",
+    6,
+    "ENGL 1XX"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    4,
+    "BIOL 115, 109L"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIST 1XX"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 210"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 201"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 202"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-4",
+    3,
+    "MUSC 136"
+   ],
+   [
+    "5",
+    3,
+    "MUSC 211"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 151/151L"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 152/152L"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 202/202L"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 201/201L"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "MATH 1XX"
+   ],
+   [
+    "4-5",
+    3,
+    "MATH 132"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 201"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 125"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "FNAR 117"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "FNAR 118"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS 101"
+   ]
+  ],
+  "US History": [
+   [
+    "3-4",
+    3,
+    "HIST 121"
+   ],
+   [
+    "5",
+    6,
+    "HIST 121, 122"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 112"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    6,
+    "CHIN 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "CHIN 101, 102 plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    6,
+    "FREN 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "FREN 101, 102 plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    6,
+    "GERM 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "GERM 101, 102 plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    6,
+    "ITAL 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "ITAL 101, 102 plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    6,
+    "SPAN 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "SPAN 101, 102 plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    6,
+    "SPAN 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "SPAN 101, 102 plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    6,
+    "ELEC 1XX"
+   ],
+   [
+    "4-5",
+    12,
+    "ELEC 1XX plus 6 more credits (201-202 or 2XX); meets the second language literacy requirement"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    6,
+    "LATN 101, 102"
+   ],
+   [
+    "4-5",
+    12,
+    "LATN 101, 102 plus 6 more credits (200, 202); meets the second language literacy requirement"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "4",
+     4,
+     "BIOL 107, 109L"
+    ],
+    [
+     "5-7",
+     8,
+     "BIOL 211/211L, 212/212L"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "BIOL 107, 109L"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "BUSN 1XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "BUSN 1XX"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4",
+     3,
+     "CHEM 103"
+    ],
+    [
+     "5-7",
+     "7-8",
+     "CHEM 121/121L, 242; CHEM 242L for non-Chemistry/Biochemistry majors"
+    ]
+   ],
+   "SL": [
+    [
+     "7",
+     4,
+     "CHEM 121/121L"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4",
+     3,
+     "CPSC 125"
+    ],
+    [
+     "5-6",
+     7,
+     "CPSC 125, 150/150L"
+    ],
+    [
+     "7",
+     11,
+     "CPSC 125, 150/150L, 250/250L"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "DANC 2XX"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "DANC 2XX"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ECON 202"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "BIOL 1XX"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4",
+     3,
+     "GEOG 210"
+    ],
+    [
+     "5-7",
+     6,
+     "GEOG 210, 211"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GEOG 210"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "POLS 215"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "HIST 1XX (same for History of Africa and the Middle East, the Americas, Asia and Oceania, and Europe)"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CPSC 125 (listed as Information Technology in a Global Society)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6",
+     3,
+     "ENGL 123"
+    ],
+    [
+     "7",
+     6,
+     "ENGL 123, 1XX"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6",
+     3,
+     "ENGL 123"
+    ],
+    [
+     "7",
+     6,
+     "ENGL 123, 1XX"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MATH 140, 240"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MATH 195"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MATH 125, 140"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MATH 1XX"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUSC 136"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHIL 202"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4",
+     4,
+     "PHYS 151/151L"
+    ],
+    [
+     "5-7",
+     8,
+     "PHYS 151/151L, 152/152L"
+    ]
+   ],
+   "SL": [
+    [
+     "4",
+     4,
+     "PHYS 151/151L"
+    ],
+    [
+     "5-7",
+     8,
+     "PHYS 151/151L, 152/152L"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSYC 201"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ANTH 203"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ANTH 203"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "BIOL 250"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "THEA 210"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4",
+     3,
+     "FNAR 118"
+    ],
+    [
+     "5-7",
+     6,
+     "FNAR 118, 1XX"
+    ]
+   ],
+   "SL": [
+    [
+     "4",
+     3,
+     "FNAR 118"
+    ],
+    [
+     "5-7",
+     6,
+     "FNAR 118, 1XX"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4",
+     6,
+     "LATN 101, 102 (listed as Classical Languages)"
+    ],
+    [
+     "5-7",
+     12,
+     "LATN 101, 102, 200, 202 (listed as Classical Languages)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Listed as Classical Languages: LATN or GREK 101, 102, 201/2XX"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "4",
+     6,
+     "GREK 101, 102 (listed as Classical Languages)"
+    ],
+    [
+     "5-7",
+     12,
+     "GREK 101, 102, 201, 2XX (listed as Classical Languages)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Listed as Classical Languages: LATN or GREK 101, 102, 201/2XX"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Hebrew B": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "Language 101, 102 (listed as Language B)"
+    ],
+    [
+     "5-7",
+     12,
+     "Language 101, 102, 201, 202 (listed as Language B)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language B)"
+    ]
+   ]
+  },
+  "Arabic ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  },
+  "French ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  },
+  "German ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  },
+  "Italian ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  },
+  "Japanese ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  },
+  "Chinese ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio) (Mandarin)"
+    ]
+   ]
+  },
+  "Russian ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  },
+  "Spanish ab initio": {
+   "SL": [
+    [
+     "5-7",
+     9,
+     "Language 101, 102, 201 (listed as Language ab initio)"
+    ]
+   ]
+  }
+ }
+}

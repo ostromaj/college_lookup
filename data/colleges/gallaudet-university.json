@@ -1,0 +1,255 @@
+{
+ "id": "gallaudet-university",
+ "name": "Gallaudet University",
+ "short": "Gallaudet",
+ "aliases": [
+  "Gallaudet University"
+ ],
+ "state": "DC",
+ "groups": [
+  "dmv",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Gallaudet Registrar's AP equivalency page, which the 2026-27 Undergraduate Catalog refers to for equivalencies. The page itself is undated and still lists retired AP exams (French Literature, Latin Literature, Latin: Vergil, Physics B), which are left out here.",
+ "sources": [
+  {
+   "label": "Gallaudet Registrar: Advanced Placement Tests",
+   "url": "https://gallaudet.edu/registrar/transfer-credits/advanced-placement-tests/"
+  },
+  {
+   "label": "Gallaudet 2026-27 Catalog: Transfer Credits",
+   "url": "https://gallaudet.smartcatalogiq.com/en/current/2026-2027-undergraduate-catalog/registration-and-policies/undergraduate-policies/transfer-credits"
+  }
+ ],
+ "policy": [
+  "AP scores of 3+ earn university credit; scores of 4 or 5 earn Honors credit.",
+  "AP credit counts as transfer credit and isn't included in GPA.",
+  "Gallaudet's AP code is 5240.",
+  "The AP table is undated and still lists retired exams; confirm equivalencies with the Transfer Credit Specialist in the Registrar's Office.",
+  "No IB equivalency chart was found on the registrar's pages or the catalog's transfer credit page checked; ask the Registrar about IB."
+ ],
+ "ibDiploma": "Not stated on the pages checked; ask the Registrar.",
+ "ibNote": "No IB chart was found; ask the Registrar.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ART 140"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    8,
+    "BIO 105 (4) + general electives (4)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    4,
+    "MAT 150"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    6,
+    "MAT 205 + 206"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    8,
+    "CHE 103/105 + 104/106"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    "1-3",
+    "FLC 499 Independent Study"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "ITS 211"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "ITS 110"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECO 201"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECO 202"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    6,
+    "ENG 103 + 203"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    6,
+    "ENG 204 (3) + 3 general elective credits"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "BIO 241"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIS 495 Special Topics"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    3,
+    "FRE 311"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    "13-15",
+    "GER 150, 211, 212, 311, 495"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOV 495 (table notes: score of 4-5 has Honors option)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOV 110 (table notes: score of 4-5 has Honors option)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "HIS 322"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    6,
+    "ITA 211 + 212"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    "1-3",
+    "FLC 495 Special Topics"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "General elective credit"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 201"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    9,
+    "SPA 150, 211, 212"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    12,
+    "SPA 311, 312, 403, 406"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    6,
+    "MAT 313 + 314"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    6,
+    "ART 150 + 170"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    6,
+    "HIS 111 + 112 (table notes: score of 4-5 has Honors option)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    6,
+    "HIS 101 + 102 (listed as World History; score of 4-5 has Honors option)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    null,
+    "Table has one 'Physics C' row totaling 8 credits (PHY 151/153 + 152/154); confirm with college how it applies to each exam"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    null,
+    "Table has one 'Physics C' row totaling 8 credits (PHY 151/153 + 152/154); confirm with college how it applies to each exam"
+   ]
+  ]
+ },
+ "ib": {}
+}
