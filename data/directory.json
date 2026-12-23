@@ -1,1962 +1,1961 @@
 [
-{
-"name": "Princeton University",
-"state": "NJ",
-"ap_url": "https://advising.princeton.edu/placement/advanced-standing",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Massachusetts Institute of Technology",
-"state": "MA",
-"ap_url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/advanced-placement",
-"ib_url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations"
-},
-{
-"name": "Harvard University",
-"state": "MA",
-"ap_url": "https://registrar.fas.harvard.edu/placement-exam-scores",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Stanford University",
-"state": "CA",
-"ap_url": "https://advising.stanford.edu/current-students/advising-student-handbook/ap-ib-transfer",
-"ib_url": "https://bulletin.stanford.edu/policies/undergraduate-academic-requirements/2-8-undergraduate-test-credit"
-},
-{
-"name": "Yale University",
-"state": "CT",
-"ap_url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit",
-"ib_url": null
-},
-{
-"name": "California Institute of Technology",
-"state": "CA",
-"ap_url": "https://catalog-prod.resources.caltech.edu/documents/catalog_25_26_part3.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Duke University",
-"state": "NC",
-"ap_url": "https://registrar.duke.edu/student-resources/advanced-placement-credit/",
-"ib_url": null
-},
-{
-"name": "Johns Hopkins University",
-"state": "MD",
-"ap_url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/external-credit-policies.pdf",
-"ib_url": null
-},
-{
-"name": "Northwestern University",
-"state": "IL",
-"ap_url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
-"ib_url": null
-},
-{
-"name": "University of Pennsylvania",
-"state": "PA",
-"ap_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
-"ib_url": null
-},
-{
-"name": "Cornell University",
-"state": "NY",
-"ap_url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
-"ib_url": null
-},
-{
-"name": "University of Chicago",
-"state": "IL",
-"ap_url": "http://collegecatalog.uchicago.edu/thecollege/apibalevelexams/",
-"ib_url": null
-},
-{
-"name": "Brown University",
-"state": "RI",
-"ap_url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams",
-"ib_url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams/international-exams",
-"unchecked": true
-},
-{
-"name": "Columbia University",
-"state": "NY",
-"ap_url": "https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2026-2027_1.pdf",
-"ib_url": null
-},
-{
-"name": "Dartmouth College",
-"state": "NH",
-"ap_url": "https://registrar.dartmouth.edu/students/enrollment/prematriculation-credits-exemptions/credit-entranceexemption-charts",
-"ib_url": "https://www.dartmouth.edu/reg/docs/prematric_ib_chart.pdf",
-"unchecked": true
-},
-{
-"name": "University of California, Los Angeles",
-"state": "CA",
-"ap_url": "https://admission.ucla.edu/admitted-students/ap-credit-the-college",
-"ib_url": "https://admission.ucla.edu/admitted-students/ib-credit-the-college"
-},
-{
-"name": "University of California, Berkeley",
-"state": "CA",
-"ap_url": "https://ceu.berkeley.edu/transfer-credit/examinations/",
-"ib_url": null
-},
-{
-"name": "Rice University",
-"state": "TX",
-"ap_url": "https://registrar.rice.edu/students/exam-credit",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of Notre Dame",
-"state": "IN",
-"ap_url": "https://advising.nd.edu/first-year-and-incoming-students/requirements-and-credits/advanced-credit-and-placements/",
-"ib_url": null
-},
-{
-"name": "Vanderbilt University",
-"state": "TN",
-"ap_url": "https://as.vanderbilt.edu/internal/policies/apibcredit.php",
-"ib_url": null
-},
-{
-"name": "Carnegie Mellon University",
-"state": "PA",
-"ap_url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
-"ib_url": null
-},
-{
-"name": "University of Michigan-Ann Arbor",
-"state": "MI",
-"ap_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ap-guidelines",
-"ib_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ib-guidelines",
-"unchecked": true
-},
-{
-"name": "Washington University in St. Louis",
-"state": "MO",
-"ap_url": "https://college.artsci.wustl.edu/policies/placement_credit/ap",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Emory University",
-"state": "GA",
-"ap_url": "https://apply.emory.edu/apply/requirements/credits",
-"ib_url": null
-},
-{
-"name": "Georgetown University",
-"state": "DC",
-"ap_url": "https://bulletin.georgetown.edu/admissions/advanced-credit/",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of Virginia",
-"state": "VA",
-"ap_url": "https://admission.virginia.edu/node/361",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of North Carolina at Chapel Hill",
-"state": "NC",
-"ap_url": "https://catalog.unc.edu/policies-procedures/credit-evaluation/",
-"ib_url": null
-},
-{
-"name": "University of Southern California",
-"state": "CA",
-"ap_url": "https://arr.usc.edu/ap-exam-credit-at-usc/",
-"ib_url": "https://arr.usc.edu/students/transfer-credit-services/ib-exam-credit-at-usc/"
-},
-{
-"name": "University of California, San Diego",
-"state": "CA",
-"ap_url": "https://catalog.ucsd.edu/_files/advanced-placement-credit-chart-2026.pdf",
-"ib_url": "https://catalog.ucsd.edu/_files/international-baccalaureate-credits-chart-2025.pdf"
-},
-{
-"name": "New York University",
-"state": "NY",
-"ap_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/advanced-credits.html",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of Florida",
-"state": "FL",
-"ap_url": "https://catalog.ufl.edu/UGRD/academic-advising/exam-credit/",
-"ib_url": null
-},
-{
-"name": "University of Texas at Austin",
-"state": "TX",
-"ap_url": "https://catalog.utexas.edu/general-information/academic-policies-and-procedures/testing-and-evaluation-services/",
-"ib_url": null
-},
-{
-"name": "Georgia Institute of Technology",
-"state": "GA",
-"ap_url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-placement-exams/",
-"ib_url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/international-baccalaureate-exams/"
-},
-{
-"name": "University of California, Davis",
-"state": "CA",
-"ap_url": "https://www.ucdavis.edu/admissions/undergraduate/first-year/requirements/advanced-placement-exam",
-"ib_url": "https://catalog.ucdavis.edu/academic-information-policies-regulations/academic-credit/international-baccalaureate-ib-examinations/international-baccalaureate-ib-examinations.pdf"
-},
-{
-"name": "University of California, Irvine",
-"state": "CA",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "University of Illinois Urbana-Champaign",
-"state": "IL",
-"ap_url": "https://www.admissions.illinois.edu/apply/freshman/college-credit",
-"ib_url": "https://citl.illinois.edu/test-placement-proficiency/current-cutoffs/international-baccalaureate-ib-program"
-},
-{
-"name": "Boston College",
-"state": "MA",
-"ap_url": "https://www.bc.edu/bc-web/admission/sites/advanced-placement.html",
-"ib_url": null
-},
-{
-"name": "Tufts University",
-"state": "MA",
-"ap_url": "https://students.tufts.edu/registrar/make-request/transfer-credit/undergraduate-exam-equivalencies",
-"ib_url": null
-},
-{
-"name": "University of California, Santa Barbara",
-"state": "CA",
-"ap_url": "https://catalog.ucsb.edu/pages/z4bq6o92J2KP8EOUPArd",
-"ib_url": "https://catalog.ucsb.edu/pages/m1JyxnDW27iJl5r5K2VK"
-},
-{
-"name": "University of Wisconsin-Madison",
-"state": "WI",
-"ap_url": "https://guide.wisc.edu/undergraduate/undergraduate_placementandcreditbyexamtext.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Boston University",
-"state": "MA",
-"ap_url": "https://www.bu.edu/admissions/files/2025/03/FINAL_AP-Guide-2025-2026.pdf",
-"ib_url": "https://www.bu.edu/admissions/files/2018/05/ib_course_equivalence.pdf",
-"caution": true
-},
-{
-"name": "Ohio State University",
-"state": "OH",
-"ap_url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/advanced-placement-ap/",
-"ib_url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/international-baccalaureate-ib/"
-},
-{
-"name": "Rutgers University-New Brunswick",
-"state": "NJ",
-"ap_url": "https://sebs.rutgers.edu/academics/incoming/ap-tests",
-"ib_url": "https://catalogs.rutgers.edu/generated/nb-ug_2425/pg778.html"
-},
-{
-"name": "University of Maryland, College Park",
-"state": "MD",
-"ap_url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
-"ib_url": null
-},
-{
-"name": "University of Rochester",
-"state": "NY",
-"ap_url": "https://www.rochester.edu/college/ccas/handbook/transfer-credit.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Lehigh University",
-"state": "PA",
-"ap_url": "https://catalog.lehigh.edu/informationofgeneralinterest/advancedplacement/",
-"ib_url": null
-},
-{
-"name": "Purdue University",
-"state": "IN",
-"ap_url": "https://admissions.purdue.edu/become-student/transfer/credit/ap/",
-"ib_url": "https://admissions.purdue.edu/become-student/transfer/credit/ib/"
-},
-{
-"name": "University of Georgia",
-"state": "GA",
-"ap_url": "https://reg.uga.edu/student-records/credit-from-testing/",
-"ib_url": "https://reg.uga.edu/student-records/credit-from-testing/ib-equivalences/"
-},
-{
-"name": "University of Washington",
-"state": "WA",
-"ap_url": "https://admit.washington.edu/apply/transfer/exams-for-credit/ap/",
-"ib_url": "https://admit.washington.edu/apply/first-year/exams-for-credit/ib-archive/",
-"caution": true
-},
-{
-"name": "Wake Forest University",
-"state": "NC",
-"ap_url": "https://registrar.wfu.edu/registration/ap-ib/ap-ib-archives/ap-policy-2026-27/",
-"ib_url": "https://registrar.wfu.edu/registration/ap-ib/ap-ib-archives/ib-policy-2026-27/"
-},
-{
-"name": "Case Western Reserve University",
-"state": "OH",
-"ap_url": "https://bulletin.case.edu/undergraduate-academics/ap-ib-credit-equivalencies/",
-"ib_url": null
-},
-{
-"name": "Texas A&M University",
-"state": "TX",
-"ap_url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Virginia Tech",
-"state": "VA",
-"ap_url": "https://transferguide.registrar.vt.edu/Advanced-Placement/Advanced-Placement-2026.html",
-"ib_url": "https://transferguide.registrar.vt.edu/International-Baccalaureate.html"
-},
-{
-"name": "Florida State University",
-"state": "FL",
-"ap_url": "https://admissions.fsu.edu/credit/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Northeastern University",
-"state": "MA",
-"ap_url": "https://admissions.northeastern.edu/wp-content/uploads/2026/06/AP-Transfer-Credit-Policy.pdf",
-"ib_url": "https://admissions.northeastern.edu/wp-content/uploads/2026/06/IB-Transfer-Credit-Policy.pdf"
-},
-{
-"name": "University of Minnesota Twin Cities",
-"state": "MN",
-"ap_url": "https://admissions.tc.umn.edu/advanced-placement-course-awards",
-"ib_url": "https://admissions.tc.umn.edu/international-baccalaureate-course-awards"
-},
-{
-"name": "William & Mary",
-"state": "VA",
-"ap_url": "https://wm.edu/admission/undergraduateadmission/how-to-apply/freshmanapplicants/standardizedtesting/apibcredit",
-"ib_url": null
-},
-{
-"name": "Stony Brook University",
-"state": "NY",
-"ap_url": "https://www.stonybrook.edu/undergraduate-admissions/apply/freshman/ap-college-credit/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Connecticut",
-"state": "CT",
-"ap_url": "https://admissions.uconn.edu/apply/first-year/special-programs/ap-ib-and-a-level-credit",
-"ib_url": null
-},
-{
-"name": "Brandeis University",
-"state": "MA",
-"ap_url": "https://www.brandeis.edu/registrar/transfer/placement.html",
-"ib_url": null
-},
-{
-"name": "Michigan State University",
-"state": "MI",
-"ap_url": "https://admissions.msu.edu/apply/freshman/advanced-credits",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "North Carolina State University",
-"state": "NC",
-"ap_url": "https://admissions.ncsu.edu/apply/credit-opportunities/",
-"ib_url": null
-},
-{
-"name": "Pennsylvania State University",
-"state": "PA",
-"ap_url": "https://www.psu.edu/admission/undergraduate/credit/ap-credit",
-"ib_url": "https://www.psu.edu/admission/undergraduate/credit/ib-credit"
-},
-{
-"name": "Rensselaer Polytechnic Institute",
-"state": "NY",
-"ap_url": "https://registrar.rpi.edu/services/transfer-credits/advanced-placement-ap-and-international-baccalaureate-ib-transfer-credit",
-"ib_url": null
-},
-{
-"name": "Santa Clara University",
-"state": "CA",
-"ap_url": "https://www.scu.edu/bulletin/undergraduate/chapter-8-academic-and-administrative-policies-and-regulations/academic-credit-evaluation.html",
-"ib_url": null
-},
-{
-"name": "George Washington University",
-"state": "DC",
-"ap_url": "https://registrar.gwu.edu/node/215",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Massachusetts Amherst",
-"state": "MA",
-"ap_url": "https://www.umass.edu/registrar/advanced-placement-test-university-recommended-scorescredits",
-"ib_url": "https://www.umass.edu/registrar/internationalbaccalaureate-ib-exam-university-recommended-scorescredits"
-},
-{
-"name": "University of Miami",
-"state": "FL",
-"ap_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ap-credit-equivalencies/index.html",
-"ib_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ib-credit-equivalencies/index.html",
-"unchecked": true
-},
-{
-"name": "University of Pittsburgh",
-"state": "PA",
-"ap_url": "https://www.asundergrad.pitt.edu/advising/new-student-advising/receiving-test-or-transfer-credits",
-"ib_url": null
-},
-{
-"name": "Villanova University",
-"state": "PA",
-"ap_url": "https://www.villanova.edu/content/dam/villanova/VSB/undergrad/Updated_VSB_A_Level_AP_and_IB_Credits_for_Class_of_2029.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Binghamton University",
-"state": "NY",
-"ap_url": "https://www.binghamton.edu/harpur/advising/transfer-credit/ap-equivalencies/index.html",
-"ib_url": "https://www.binghamton.edu/harpur/advising/transfer-credit/international-baccalaureate.html"
-},
-{
-"name": "Indiana University Bloomington",
-"state": "IN",
-"ap_url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/ap-exam-credit.html",
-"ib_url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/ib-exam-credits.html"
-},
-{
-"name": "Tulane University",
-"state": "LA",
-"ap_url": "https://admission.tulane.edu/node/526",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Colorado School of Mines",
-"state": "CO",
-"ap_url": "https://registrar.mines.edu/advanced-and-military-credits/",
-"ib_url": "https://registrar.mines.edu/ib-credit/"
-},
-{
-"name": "Pepperdine University",
-"state": "CA",
-"ap_url": "https://seaver.pepperdine.edu/academics/academic-support/advising/content/ap2026-2027.pdf",
-"ib_url": "https://seaver.pepperdine.edu/academics/academic-support/advising/content/ibplacementpolicy07092018.pdf",
-"caution": true
-},
-{
-"name": "Syracuse University",
-"state": "NY",
-"ap_url": "https://artsandsciences.syracuse.edu/student-success/advising-services/degree-completion/ap-credit/",
-"ib_url": "https://artsandsciences.syracuse.edu/student-success/advising-services/degree-completion/ib-credit/"
-},
-{
-"name": "University of California, Riverside",
-"state": "CA",
-"ap_url": "https://student.engr.ucr.edu/apib-credit",
-"ib_url": null,
-"caution": true,
-"unchecked": true
-},
-{
-"name": "University at Buffalo",
-"state": "NY",
-"ap_url": "https://registrar.buffalo.edu/registration/policies/advancedplacement.php",
-"ib_url": "https://www.registrar.buffalo.edu/tc/pdfs/IBchart.pdf",
-"unchecked": true
-},
-{
-"name": "University of Delaware",
-"state": "DE",
-"ap_url": "https://www.udel.edu/academics/registrar/students/transfer-credit/test-credit/",
-"ib_url": null
-},
-{
-"name": "Stevens Institute of Technology",
-"state": "NJ",
-"ap_url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/ap-ib-and-college-transfer-credit",
-"ib_url": null
-},
-{
-"name": "Worcester Polytechnic Institute",
-"state": "MA",
-"ap_url": "https://www.wpi.edu/offices/registrar/policies-procedures/ap-credit",
-"ib_url": "https://www.wpi.edu/offices/registrar/policies-procedures/ib-credit"
-},
-{
-"name": "Rutgers University-Newark",
-"state": "NJ",
-"ap_url": "https://catalogs.rutgers.edu/generated/nwk-ug_2022/pg21.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Iowa",
-"state": "IA",
-"ap_url": "https://admissions.uiowa.edu/node/406",
-"ib_url": "https://admissions.uiowa.edu/academics/ib",
-"caution": true
-},
-{
-"name": "University of California, Santa Cruz",
-"state": "CA",
-"ap_url": "https://catalog.ucsc.edu/en/2024-2025/general-catalog/undergraduate-information/undergraduate-academic-program/ap-ibh-and-a-level-examinations",
-"ib_url": null
-},
-{
-"name": "Clemson University",
-"state": "SC",
-"ap_url": "https://www.clemson.edu/admissions/applying-to-clemson/credit-transfer.html",
-"ib_url": null
-},
-{
-"name": "Fordham University",
-"state": "NY",
-"ap_url": "https://www.fordham.edu/fordham-college-at-rose-hill/student-resources/academic-resources/apib-and-college-transfer-credits/",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of Illinois Chicago",
-"state": "IL",
-"ap_url": "https://advising.uic.edu/news-stories/for-your-information-ap-credit-policy-update-2",
-"ib_url": null
-},
-{
-"name": "Southern Methodist University",
-"state": "TX",
-"ap_url": "https://www.smu.edu/admission/apply/undergraduate-admission/home-schooled-nontraditional-students/advanced-placement",
-"ib_url": "https://www.smu.edu/provost/saes/academic-support/university-advising-center/incoming-students/ap-ib-dual-credit"
-},
-{
-"name": "American University",
-"state": "DC",
-"ap_url": "https://www-cdn.american.edu/admissions/examcredit.cfm",
-"ib_url": null
-},
-{
-"name": "Baylor University",
-"state": "TX",
-"ap_url": "https://studenttesting.web.baylor.edu/standardized-tests/credit-exam-ap-clep-ib-etc",
-"ib_url": "https://studenttesting.web.baylor.edu/ib-exams",
-"unchecked": true
-},
-{
-"name": "Marquette University",
-"state": "WI",
-"ap_url": "https://www.marquette.edu/apply/credit-transfer.php",
-"ib_url": null
-},
-{
-"name": "University of Arizona",
-"state": "AZ",
-"ap_url": "https://uagcmedia.static.arizona.edu/Transfer_Guides/AP_Transfer_Guide.pdf",
-"ib_url": "https://uagcmedia.static.arizona.edu/Transfer_Guides/International_Baccalaureate_Transfer_Guide.pdf"
-},
-{
-"name": "University of Colorado Boulder",
-"state": "CO",
-"ap_url": "https://colorado.edu/even/prospective-students/undergraduate-studies/apib-transfer-credit",
-"ib_url": null
-},
-{
-"name": "University of Utah",
-"state": "UT",
-"ap_url": "https://admissions.utah.edu/?p=803",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Auburn University",
-"state": "AL",
-"ap_url": "https://www.auburn.edu/administration/registrar/creditTables",
-"ib_url": "https://eng.auburn.edu/counselors/ap-ib-tables.pdf",
-"caution": true
-},
-{
-"name": "Brigham Young University",
-"state": "UT",
-"ap_url": "https://enrollment.byu.edu/ap-guide-2026",
-"ib_url": "https://enrollment.byu.edu/ib-guide-2014-2026"
-},
-{
-"name": "Howard University",
-"state": "DC",
-"ap_url": "https://financialservices.howard.edu/sites/financialaid.howard.edu/files/2022-10/APCredit.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Loyola Marymount University",
-"state": "CA",
-"ap_url": "https://admission.lmu.edu/about/academics/advancedplacement/",
-"ib_url": "https://registrar.lmu.edu/transfercreditinformation/prospectivestudents/",
-"caution": true
-},
-{
-"name": "Texas Christian University",
-"state": "TX",
-"ap_url": "https://admissions.tcu.edu/apply/freshman/college-credits/credit-by-exam.php",
-"ib_url": null
-},
-{
-"name": "University of Tennessee",
-"state": "TN",
-"ap_url": "https://tickle.utk.edu/wp-content/uploads/2025/06/Academic-Credit-Worksheet-2025.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "New Jersey Institute of Technology",
-"state": "NJ",
-"ap_url": "https://www.njit.edu/apib-and-college-transfer-credit",
-"ib_url": null
-},
-{
-"name": "Gonzaga University",
-"state": "WA",
-"ap_url": "https://www.gonzaga.edu/undergraduate-admission/apply/how-to-apply/first-year-students/advanced-placement",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Iowa State University",
-"state": "IA",
-"ap_url": "https://www.iastate.edu/admission-and-aid/admissions/first-year-students/credit-by-exam",
-"ib_url": "https://azure.www.iastate.edu/files/documents/IB_equivalency_guide.pdf",
-"caution": true
-},
-{
-"name": "Rochester Institute of Technology",
-"state": "NY",
-"ap_url": "https://www.rit.edu/academicaffairs/registrar/transfer_test_credit",
-"ib_url": "https://www.rit.edu/registrar/sites/rit.edu.registrar/files/documents/IB%20Credit%20Awards%20-%20AY%202025-2026.pdf"
-},
-{
-"name": "Temple University",
-"state": "PA",
-"ap_url": "https://undergraduate.temple.edu/transfer-info/course-equivalency-tables/ap-equivalencies",
-"ib_url": "https://undergraduate.temple.edu/transfer-info/course-equivalency-tables/international-baccalaureate-ib-equivalencies"
-},
-{
-"name": "University of Alabama",
-"state": "AL",
-"ap_url": "https://catalog.ua.edu/undergraduate/about/academic-regulations/policies/credit-by-examination",
-"ib_url": null
-},
-{
-"name": "University of Oregon",
-"state": "OR",
-"ap_url": "https://honors.uoregon.edu/ap-ib-and-transfer-credits",
-"ib_url": "https://registrar.uoregon.edu/transfer/standardized-tests"
-},
-{
-"name": "University of South Carolina",
-"state": "SC",
-"ap_url": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/apply/for_freshmen/ap_ib_credits",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Drexel University",
-"state": "PA",
-"ap_url": "https://drexel.edu/drexelcentral/registration/placement/credit-policies",
-"ib_url": null
-},
-{
-"name": "Saint Louis University",
-"state": "MO",
-"ap_url": "https://catalog.slu.edu/academic-policies/academic-policies-procedures/credit-exam/",
-"ib_url": null
-},
-{
-"name": "University of Kansas",
-"state": "KS",
-"ap_url": "https://registrar.ku.edu/credit-prior-learning",
-"ib_url": null
-},
-{
-"name": "Clark University",
-"state": "MA",
-"ap_url": "https://www.clarku.edu/undergraduate-admissions/apply/transfer-students/transfer-credit/",
-"ib_url": null
-},
-{
-"name": "Elon University",
-"state": "NC",
-"ap_url": "https://www.elon.edu/u/registrar/student-resources/ap-ib-and-clep-policies/",
-"ib_url": null
-},
-{
-"name": "University of Denver",
-"state": "CO",
-"ap_url": "https://www.du.edu/registrar/new-student/apib-transfer-credits",
-"ib_url": "https://www.du.edu/sites/default/files/2026-07/ib20262027.pdf"
-},
-{
-"name": "University of San Diego",
-"state": "CA",
-"ap_url": "https://www.sandiego.edu/torero-hub/documents/ap-final-2025-approved-credits-1.pdf",
-"ib_url": "https://www.sandiego.edu/torero-hub/documents/ib-final-2025-approved-credits-1.pdf"
-},
-{
-"name": "Yeshiva University",
-"state": "NY",
-"ap_url": "https://Blogs.yu.edu/sites/default/files/inline-files/AP%20Examination%20Equivalency%20Chart%20Revised%202023_2.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Arizona State University",
-"state": "AZ",
-"ap_url": "https://catalog.asu.edu/credit_exam",
-"ib_url": null
-},
-{
-"name": "Creighton University",
-"state": "NE",
-"ap_url": "https://catalog.creighton.edu/undergraduate/admissions/incoming-credit/",
-"ib_url": "https://choose.creighton.edu/www/doc/ug/ib-guidelines.pdf"
-},
-{
-"name": "George Mason University",
-"state": "VA",
-"ap_url": "https://www.gmu.edu/freshman/requirements/exam-credit",
-"ib_url": null
-},
-{
-"name": "Miami University",
-"state": "OH",
-"ap_url": "https://www.miamioh.edu/admission/high-school/ap-ib-credit/index.html",
-"ib_url": null
-},
-{
-"name": "Oregon State University",
-"state": "OR",
-"ap_url": "https://admissions.oregonstate.edu/credit-opportunities-new-students-entering-fall-2023",
-"ib_url": null
-},
-{
-"name": "University of Kentucky",
-"state": "KY",
-"ap_url": "https://registrar.uky.edu/credit-examination",
-"ib_url": null
-},
-{
-"name": "University of Missouri",
-"state": "MO",
-"ap_url": "https://admissions.missouri.edu/apply/freshmen/college-credits",
-"ib_url": null
-},
-{
-"name": "University of Nebraska-Lincoln",
-"state": "NE",
-"ap_url": "https://creditevaluation.unl.edu/credit-types/ap",
-"ib_url": "https://creditevaluation.unl.edu/types-credit"
-},
-{
-"name": "University of New Hampshire",
-"state": "NH",
-"ap_url": "https://www.unh.edu/uac/faculty/transfer-credit-ap-clep-ib",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Washington State University",
-"state": "WA",
-"ap_url": "https://admission.wsu.edu/?p=773",
-"ib_url": "https://admission.wsu.edu/?p=795"
-},
-{
-"name": "University of Oklahoma",
-"state": "OK",
-"ap_url": "https://www.ou.edu/registrar/academic-records/transferring-credit/prior-learning-assessment-credits/advanced-placement",
-"ib_url": "https://ou.edu/registrar/academic-records/transferring-credit/prior-learning-assessment-credits/international-baccalaureate"
-},
-{
-"name": "University of Vermont",
-"state": "VT",
-"ap_url": "https://uvm.edu/registrar/transfer-credit-exam",
-"ib_url": null
-},
-{
-"name": "Virginia Commonwealth University",
-"state": "VA",
-"ap_url": "https://transfer.vcu.edu/transferring-credits/college-credit-earned-in-high-school/",
-"ib_url": null
-},
-{
-"name": "University of California, Merced",
-"state": "CA",
-"ap_url": "https://bobcat-advising-center.ucmerced.edu/node/701",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University at Albany",
-"state": "NY",
-"ap_url": "https://www.albany.edu/AP-credit",
-"ib_url": null
-},
-{
-"name": "University of Cincinnati",
-"state": "OH",
-"ap_url": "https://www.uc.edu/about/registrar/credit/test-credits.html",
-"ib_url": null
-},
-{
-"name": "Colorado State University",
-"state": "CO",
-"ap_url": "https://registrar.colostate.edu/advanced-placement-ap/",
-"ib_url": "https://registrar.colostate.edu/international-baccalaureate-ib/"
-},
-{
-"name": "Florida International University",
-"state": "FL",
-"ap_url": "https://transfer.fiu.edu/transfer-101/credit-options/credit-by-exam-tables/",
-"ib_url": null
-},
-{
-"name": "University of Central Florida",
-"state": "FL",
-"ap_url": "https://www.ucf.edu/question/what-scores-do-i-need-to-get-on-my-aice-ap-clep-ib-exams-to-get-ucf-credit",
-"ib_url": null
-},
-{
-"name": "University of Houston",
-"state": "TX",
-"ap_url": "https://www.uh.edu/undergraduate-admissions/apply/transfer/transferring-credit/index.php",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of South Florida",
-"state": "FL",
-"ap_url": "https://usf.edu/undergrad-catalog-credit-by-exam-equivalents",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Kansas State University",
-"state": "KS",
-"ap_url": "https://www.k-state.edu/admissions/undergrad/manhattan/apply/policies-requirements/advanced-standing-credit/index.html",
-"ib_url": "https://www.k-state.edu/admissions/undergrad/manhattan/apply/policies-requirements/advanced-standing-credit/international-baccalaureate.html"
-},
-{
-"name": "Louisiana State University",
-"state": "LA",
-"ap_url": "https://lsu.edu/admissions/academics/early-credit.php",
-"ib_url": null
-},
-{
-"name": "Mississippi State University",
-"state": "MS",
-"ap_url": "https://catalog.msstate.edu/undergraduate/academicpolicies/creditsgradesandstanding/creditbyexamination/",
-"ib_url": null
-},
-{
-"name": "Ohio University",
-"state": "OH",
-"ap_url": "https://www.ohio.edu/admissions/transfer-credits/credit-examination/ap-credit-guide",
-"ib_url": "https://www.ohio.edu/admissions/transfer-credits/credit-examination/international-baccalaureate-credit-guide"
-},
-{
-"name": "Oklahoma State University",
-"state": "OK",
-"ap_url": "https://go.okstate.edu/admissions/credit-by-exam",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Seton Hall University",
-"state": "NJ",
-"ap_url": "https://catalogue.shu.edu/undergraduate/enrollment-services/admission",
-"ib_url": null
-},
-{
-"name": "University of Arkansas",
-"state": "AR",
-"ap_url": "https://catalog.uark.edu/undergraduatecatalog/academicregulations/advancedstandingprograms",
-"ib_url": null
-},
-{
-"name": "University of Rhode Island",
-"state": "RI",
-"ap_url": "https://web.uri.edu/admission/first-year/credit/",
-"ib_url": null
-},
-{
-"name": "University of Texas at Dallas",
-"state": "TX",
-"ap_url": "https://transfercredit.utdallas.edu/search-by-test/ap-credit",
-"ib_url": "https://transfercredit.utdallas.edu/search-by-test-2/ib-credit"
-},
-{
-"name": "Hofstra University",
-"state": "NY",
-"ap_url": "https://www.hofstra.edu/admission/college-credit.html",
-"ib_url": null
-},
-{
-"name": "Illinois Institute of Technology",
-"state": "IL",
-"ap_url": "https://www.iit.edu/resources-admitted-students/undergraduate/academics-and-advising/course-credit",
-"ib_url": "https://www.iit.edu/ugaa/services/international-baccalaureate-policy",
-"unchecked": true
-},
-{
-"name": "James Madison University",
-"state": "VA",
-"ap_url": "https://www.jmu.edu/registrar/prospective-student/test-credit-ap.shtml",
-"ib_url": "https://www.jmu.edu/registrar/prospective-student/test-credit-ib.shtml"
-},
-{
-"name": "Loyola University Chicago",
-"state": "IL",
-"ap_url": "https://www.luc.edu/undergrad/academics/creditbyexam/apguidelines/",
-"ib_url": "https://www.luc.edu/undergrad/academics/creditbyexam/ibguidelines/"
-},
-{
-"name": "Rowan University",
-"state": "NJ",
-"ap_url": "https://sites.rowan.edu/registrar/transferring-credits/",
-"ib_url": "https://sites.rowan.edu/registrar/_docs/ib-equivalency-guide-9-30-21.pdf",
-"caution": true
-},
-{
-"name": "Texas Tech University",
-"state": "TX",
-"ap_url": "https://www.depts.ttu.edu/testing/uce.php",
-"ib_url": "https://www.depts.ttu.edu/opmanual/OP34.08.php"
-},
-{
-"name": "University of Mississippi",
-"state": "MS",
-"ap_url": null,
-"ib_url": "https://olemiss.edu/registrar/transfer-equivalencies/schools/ib",
-"caution": true,
-"unchecked": true
-},
-{
-"name": "University of San Francisco",
-"state": "CA",
-"ap_url": "https://www.usfca.edu/admission/undergraduate/ap-ib-college-credit",
-"ib_url": null
-},
-{
-"name": "University of Maryland, Baltimore County",
-"state": "MD",
-"ap_url": "https://registrar.umbc.edu/transfer-credits/transferring-coursework/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Chapman University",
-"state": "CA",
-"ap_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ap-equivalencies.aspx",
-"ib_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ib-equivalencies.aspx",
-"caution": true
-},
-{
-"name": "DePaul University",
-"state": "IL",
-"ap_url": "https://www.depaul.edu/admission-and-aid/test-credit-and-placement/credit-given-by-exam/Pages/ap.aspx",
-"ib_url": "https://www.depaul.edu/admission-and-aid/test-credit-and-placement/credit-given-by-exam/Pages/ib.aspx"
-},
-{
-"name": "Duquesne University",
-"state": "PA",
-"ap_url": "https://duq.edu/admission-and-aid/how-to-apply/undergraduate/college-in-highschool/ap-credits.php",
-"ib_url": "https://duq.edu/admission-and-aid/how-to-apply/undergraduate/college-in-highschool/international-baccalaureate.php"
-},
-{
-"name": "Florida Agricultural and Mechanical University",
-"state": "FL",
-"ap_url": "https://famu.edu/academics/registrars-office/transfer-students.php",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Kent State University",
-"state": "OH",
-"ap_url": "https://www.kent.edu/credittransfer/ap-chart",
-"ib_url": "https://www.kent.edu/node/263971"
-},
-{
-"name": "Montclair State University",
-"state": "NJ",
-"ap_url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/how-apply-montclairs-undergraduate-programs/college-credit-earned-high-school",
-"ib_url": null
-},
-{
-"name": "Rutgers University-Camden",
-"state": "NJ",
-"ap_url": null,
-"ib_url": null,
-"caution": true
-},
-{
-"name": "San Diego State University",
-"state": "CA",
-"ap_url": "https://caa.sdsu.edu/_resources/files/curriculum/policies/credits_earned_by_high_school_students.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Dayton",
-"state": "OH",
-"ap_url": "https://catalog.udayton.edu/undergraduate/generalinformation/admission/advancedstandingbyexamination/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Maine",
-"state": "ME",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "University of New Mexico",
-"state": "NM",
-"ap_url": "https://admissions.unm.edu/academics/testing/index.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of St. Thomas (Minnesota)",
-"state": "MN",
-"ap_url": "https://www.stthomas.edu/tr/credit/tool/",
-"ib_url": "https://stthomas.edu/catalog/undergradinfoandpolicies/bacinfoandpolicies/admissions/credits/internationalbaccalaureate/",
-"caution": true
-},
-{
-"name": "West Virginia University",
-"state": "WV",
-"ap_url": "https://www.wvu.edu/admissions/undergraduate/admits/first-time-freshmen/ap-clep-and-ib-equivalency/",
-"ib_url": null
-},
-{
-"name": "Pace University",
-"state": "NY",
-"ap_url": "https://www.pace.edu/admission-and-aid/undergraduate-admission/how-apply/ap-ib-and-college-credits",
-"ib_url": null
-},
-{
-"name": "Catholic University of America",
-"state": "DC",
-"ap_url": "https://catholic.edu/admission/undergraduate/first-year-students/ap-ib-dual-enrollment/index.html",
-"ib_url": "https://arts-sciences.catholic.edu/academics/undergraduate-programs/first-year-info/ibcreditguidelines.pdf"
-},
-{
-"name": "Seattle University",
-"state": "WA",
-"ap_url": "https://www.seattleu.edu/office-of-the-registrar/transfer-tools/credit-earned-in-high-school/",
-"ib_url": null
-},
-{
-"name": "University of Louisville",
-"state": "KY",
-"ap_url": "https://louisville.edu/admissions/apply/test-credit/ap-credit",
-"ib_url": "https://louisville.edu/admissions/apply/test-credit/ib-credit"
-},
-{
-"name": "University of Hawaii at Manoa",
-"state": "HI",
-"ap_url": "https://manoa.hawaii.edu/admissions/factsheet/ap.html",
-"ib_url": null
-},
-{
-"name": "University of Idaho",
-"state": "ID",
-"ap_url": "https://uidaho.edu/registrar/transfer/ap",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Montana State University",
-"state": "MT",
-"ap_url": "https://www.montana.edu/admissions/early-credit",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of Wyoming",
-"state": "WY",
-"ap_url": "https://www.uwyo.edu/mathstats/math-placement/ap-ib-clep-score-tables.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Wayne State University",
-"state": "MI",
-"ap_url": "https://wayne.edu/transfercredit/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Western Michigan University",
-"state": "MI",
-"ap_url": "https://wmich.edu/registrar/students/advising/students-advising-ap",
-"ib_url": "https://wmich.edu/registrar/students/advising/students-advising-ib"
-},
-{
-"name": "Georgia State University",
-"state": "GA",
-"ap_url": "https://advisement.gsu.edu/atlanta/credits/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Kennesaw State University",
-"state": "GA",
-"ap_url": "https://www.kennesaw.edu/academic-advising/orientation/transfer-credit.php",
-"ib_url": null
-},
-{
-"name": "George Fox University",
-"state": "OR",
-"ap_url": "https://www.georgefox.edu/offices/registrar/student-resources/alternative-credits/ap.html",
-"ib_url": "https://georgefox.edu/offices/registrar/student-resources/alternative-credits/index.html"
-},
-{
-"name": "Hampton University",
-"state": "VA",
-"ap_url": "https://home.hamptonu.edu/orientation/prerequisite-information/",
-"ib_url": "https://home.hamptonu.edu/wp-content/uploads/sites/126/2026/04/International-Baccalaureate-Credits.pdf"
-},
-{
-"name": "Morgan State University",
-"state": "MD",
-"ap_url": "https://morgan.edu/office-of-the-registrar/transfer-evaluation-and-articulation-services/ap-clep-and-ib",
-"ib_url": null
-},
-{
-"name": "Towson University",
-"state": "MD",
-"ap_url": "https://www.towson.edu/admissions/undergrad/freshmen/credits/advanced-placement.html",
-"ib_url": "https://www.towson.edu/admissions/undergrad/freshmen/credits/international-baccalaureate.html"
-},
-{
-"name": "Old Dominion University",
-"state": "VA",
-"ap_url": "https://www.odu.edu/academics/academic-records/score-analysis/ap-ib",
-"ib_url": null
-},
-{
-"name": "Mercer University",
-"state": "GA",
-"ap_url": "https://policies.wip.mercer.edu/advance-placement-and-credit-by-examination",
-"ib_url": null,
-"caution": true,
-"unchecked": true
-},
-{
-"name": "Samford University",
-"state": "AL",
-"ap_url": "https://www.samford.edu/departments/files/Registrar/table-APcredit.pdf",
-"ib_url": "https://cascp-web1.samford.edu/departments/files/Registrar/table-IBcredit.pdf"
-},
-{
-"name": "Belmont University",
-"state": "TN",
-"ap_url": "https://belmont.edu/honors/academics/alternative_credit.html",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Bowling Green State University",
-"state": "OH",
-"ap_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/advanced-placement.html",
-"ib_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/international-baccalaureate.html",
-"caution": true
-},
-{
-"name": "University of Toledo",
-"state": "OH",
-"ap_url": "https://www.utoledo.edu/offices/registrar/student_records/advan_credits.html",
-"ib_url": "https://www.utoledo.edu/offices/registrar/student_records/internationalbaccalaureate.html",
-"caution": true
-},
-{
-"name": "University of Akron",
-"state": "OH",
-"ap_url": "https://bulletin.uakron.edu/undergraduate/important-policies/alternative-credit-options/",
-"ib_url": null
-},
-{
-"name": "Ball State University",
-"state": "IN",
-"ap_url": "https://bsu.smartcatalogiq.com/2025-2026/undergraduate-catalog/admissions/credit-for-prior-learning",
-"ib_url": null
-},
-{
-"name": "University of Memphis",
-"state": "TN",
-"ap_url": "https://www.memphis.edu/priorlearning/creditbyexam.php",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Florida Atlantic University",
-"state": "FL",
-"ap_url": "https://www.fau.edu/admissions/ap/",
-"ib_url": "https://www.fau.edu/admissions/freshman/how-to-apply/credit-by-exam/"
-},
-{
-"name": "University of North Carolina at Charlotte",
-"state": "NC",
-"ap_url": "https://admissions.charlotte.edu/apply/credit-tests/ap-credit/",
-"ib_url": null
-},
-{
-"name": "University of North Carolina at Greensboro",
-"state": "NC",
-"ap_url": "https://reg.uncg.edu/transfer-articulation/transfer-credit-policies/?panel=0",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "East Carolina University",
-"state": "NC",
-"ap_url": "https://transfer.ecu.edu/transfer-policies/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Appalachian State University",
-"state": "NC",
-"ap_url": "https://transfer.appstate.edu/node/443",
-"ib_url": "https://admissions.appstate.edu/node/169"
-},
-{
-"name": "University of Alabama at Birmingham",
-"state": "AL",
-"ap_url": "https://www.uab.edu/admissions/apply/credit-equivalencies",
-"ib_url": null
-},
-{
-"name": "University of Texas at Arlington",
-"state": "TX",
-"ap_url": "https://uta.edu/student-success/resources/testing-services/credit-by-examination/precollege-credit",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Texas at San Antonio",
-"state": "TX",
-"ap_url": "https://catalog.utsa.edu/undergraduate/nationalstandardizedtests/",
-"ib_url": null
-},
-{
-"name": "University of North Texas",
-"state": "TX",
-"ap_url": "https://cos.unt.edu/advising/advising-resources/transfer-credit-and-credit-by-exam.html",
-"ib_url": null
-},
-{
-"name": "Texas State University",
-"state": "TX",
-"ap_url": "https://txst.edu/temc/services/testing-lab-services/exams-for-credit/ap.html",
-"ib_url": "https://txst.edu/temc/services/testing-lab-services/exams-for-credit/ib.html"
-},
-{
-"name": "Portland State University",
-"state": "OR",
-"ap_url": "https://www.pdx.edu/admissions/advanced-placement",
-"ib_url": "https://www.pdx.edu/undergraduate-admissions/international-baccalaureate-credit"
-},
-{
-"name": "University of Nevada, Reno",
-"state": "NV",
-"ap_url": "https://www.unr.edu/transfer/credits",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Nevada, Las Vegas",
-"state": "NV",
-"ap_url": "https://unlv.edu/advising/incoming/test-credits",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Northern Arizona University",
-"state": "AZ",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "Utah State University",
-"state": "UT",
-"ap_url": "https://www.usu.edu/registrar/transfer/ap-exam",
-"ib_url": "https://www.usu.edu/registrar/transfer/ibo"
-},
-{
-"name": "University of Montana",
-"state": "MT",
-"ap_url": "https://www.umt.edu/admissions/admission-requirements/advanced-credits/ap.php",
-"ib_url": "https://www.umt.edu/admissions/admission-requirements/advanced-credits/ib.php"
-},
-{
-"name": "University of North Dakota",
-"state": "ND",
-"ap_url": "https://www.und.edu/admissions/freshmen/advanced-coursework.html",
-"ib_url": null
-},
-{
-"name": "North Dakota State University",
-"state": "ND",
-"ap_url": "https://catalog.ndsu.edu/academic-policies/undergraduate-policies/credit-for-prior-learning/",
-"ib_url": "https://catalog.ndsu.edu/academic-policies/undergraduate-policies/credit-for-prior-learning/credit-for-prior-learning_ibtext.pdf"
-},
-{
-"name": "University of South Dakota",
-"state": "SD",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "South Dakota State University",
-"state": "SD",
-"ap_url": "https://www.sdstate.edu/admissions/transferring-credits",
-"ib_url": null
-},
-{
-"name": "Illinois State University",
-"state": "IL",
-"ap_url": "https://illinoisstate.edu/catalog/undergraduate/academic-practices-policies/advanced-placement",
-"ib_url": "https://illinoisstate.edu/catalog/undergraduate/academic-practices-policies/international-baccalaureate"
-},
-{
-"name": "Northern Illinois University",
-"state": "IL",
-"ap_url": "https://admissions.niu.edu/admissions/apply/credit/index.shtml",
-"ib_url": "https://www.niu.edu/testing/credit-by-exam/international-baccalaureate.shtml",
-"caution": true
-},
-{
-"name": "Southern Illinois University Carbondale",
-"state": "IL",
-"ap_url": "https://registrar.siu.edu/articulation/nontraditional/ap.php",
-"ib_url": "https://registrar.siu.edu/articulation/nontraditional/ib-credit.php"
-},
-{
-"name": "University of Missouri-Kansas City",
-"state": "MO",
-"ap_url": "https://www.umkc.edu/registrar/transfer-credit/test-credit.html",
-"ib_url": null
-},
-{
-"name": "Missouri University of Science and Technology",
-"state": "MO",
-"ap_url": "https://futurestudents.mst.edu/admissions/transfer/credit-by-exam",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of New Orleans",
-"state": "LA",
-"ap_url": "https://www.uno.edu/admissions/ap-exam-equivalency-chart",
-"ib_url": "https://www.uno.edu/admissions/apply-international-student/international-baccalaureate"
-},
-{
-"name": "University of Southern Mississippi",
-"state": "MS",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "University of Massachusetts Lowell",
-"state": "MA",
-"ap_url": "https://www.uml.edu/Catalog/Undergraduate/Policies/Admissions-Policies/Advanced-Placement-Policies.aspx",
-"ib_url": null
-},
-{
-"name": "University of Massachusetts Boston",
-"state": "MA",
-"ap_url": "https://www.umb.edu/registrar/policies/ap-credit-chart/",
-"ib_url": "https://www.umb.edu/admissions/admitted-students/checklist/advanced-credits/"
-},
-{
-"name": "University of Massachusetts Dartmouth",
-"state": "MA",
-"ap_url": "https://www.umassd.edu/registrar/credit/advanced-placement/",
-"ib_url": "https://www.umassd.edu/registrar/credit/ib-credit/"
-},
-{
-"name": "Suffolk University",
-"state": "MA",
-"ap_url": "https://www.suffolk.edu/admission/undergraduate/29453.php",
-"ib_url": "https://www.suffolk.edu/undergraduate-admission/apply/ib-a-levels-or-national-exam-policy"
-},
-{
-"name": "Simmons University",
-"state": "MA",
-"ap_url": "https://www.simmons.edu/academics/registrar/credits-requirements/transferring",
-"ib_url": "https://www.simmons.edu/sites/default/files/2025-04/current-ib-equivalencies.pdf"
-},
-{
-"name": "Adelphi University",
-"state": "NY",
-"ap_url": "https://www.adelphi.edu/admissions/transfer/apply/transfer-credits/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "St. John's University (New York)",
-"state": "NY",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "The New School",
-"state": "NY",
-"ap_url": "https://www.newschool.edu/registrar/transfer-credit/",
-"ib_url": null,
-"caution": true,
-"unchecked": true
-},
-{
-"name": "Clarkson University",
-"state": "NY",
-"ap_url": "https://www.clarkson.edu/student-achievement-services-sas/ap-credit-transfer-information",
-"ib_url": null
-},
-{
-"name": "St. John Fisher University",
-"state": "NY",
-"ap_url": "https://www.sjf.edu/admissions-aid/freshman-admissions/applying-to-fisher/credit-by-examination",
-"ib_url": null
-},
-{
-"name": "Long Island University",
-"state": "NY",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "CUNY City College of New York",
-"state": "NY",
-"ap_url": "https://www.ccny.cuny.edu/admissions/advanced-placement-ap-equivalencies-guidelines",
-"ib_url": "https://www.ccny.cuny.edu/admissions/international-baccalaureate-ib-equivalencies-guidelines",
-"unchecked": true
-},
-{
-"name": "Quinnipiac University",
-"state": "CT",
-"ap_url": "https://handbook.qu.edu/general-information/admissions/advanced-standing-placement/advanced-standing-placement.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Hartford",
-"state": "CT",
-"ap_url": "https://www.hartford.edu/admission/undergraduate/_files/ap-credits-from-testing-1-28-24.pdf",
-"ib_url": "https://www.hartford.edu/admission/_files/UniversityIBPolicy.pdf",
-"caution": true
-},
-{
-"name": "University of Bridgeport",
-"state": "CT",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "Fairfield University",
-"state": "CT",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "Sacred Heart University",
-"state": "CT",
-"ap_url": "https://www.sacredheart.edu/admissions--aid/undergraduate-admissions/freshman-admission/apib-credit-policies",
-"ib_url": null
-},
-{
-"name": "Seton Hill University",
-"state": "PA",
-"ap_url": "https://www.setonhill.edu/_media/documents/AP_Exam_Requirements_and_Credits.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Widener University",
-"state": "PA",
-"ap_url": "https://www.widener.edu/ap-ib-dual-enrollment-credit",
-"ib_url": null
-},
-{
-"name": "Robert Morris University",
-"state": "PA",
-"ap_url": "https://rmu.edu/admissions/undergraduate/ap-ib-credit",
-"ib_url": null
-},
-{
-"name": "Saint Joseph's University",
-"state": "PA",
-"ap_url": "https://www.sju.edu/offices/advising/resources/ap-credits",
-"ib_url": "https://www.sju.edu/credits",
-"caution": true
-},
-{
-"name": "Thomas Jefferson University",
-"state": "PA",
-"ap_url": "https://jefferson.edu/life-at-jefferson/handbooks/policies/undergraduate-policies/advanced-placement.html",
-"ib_url": null
-},
-{
-"name": "Indiana University of Pennsylvania",
-"state": "PA",
-"ap_url": "https://www.iup.edu/admissions/undergraduate/apply-next-steps/freshmen/freshmen-with-college-credits.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "West Chester University",
-"state": "PA",
-"ap_url": "https://www.wcupa.edu/registrar/transfer/testCredit.aspx",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Kutztown University",
-"state": "PA",
-"ap_url": "https://www.kutztown.edu/about-ku/administrative-offices/registrar/transfer-credit-center/advanced-placement-(ap)-credits.html",
-"ib_url": "https://kutztown.edu/about-ku/administrative-offices/registrar/transfer-credit-center/dsstib.html"
-},
-{
-"name": "Millersville University",
-"state": "PA",
-"ap_url": "https://millersville.edu/admissions/undergrad/basics/advanced-placement-scores.php",
-"ib_url": "https://www.millersville.edu/admissions/undergrad/basics/ib-credit.php"
-},
-{
-"name": "Shippensburg University",
-"state": "PA",
-"ap_url": "https://www.ship.edu/admissions/clep_credit_ap_credit/",
-"ib_url": "https://www.ship.edu/admissions/undergraduate/international_baccalaureate_program_ib"
-},
-{
-"name": "Liberty University",
-"state": "VA",
-"ap_url": "https://www.liberty.edu/registrar/credit-by-exam-or-test/ap-exams/",
-"ib_url": "https://www.liberty.edu/registrar/credit-by-exam-or-test/international-baccalaureate/"
-},
-{
-"name": "Regent University",
-"state": "VA",
-"ap_url": "https://www.regent.edu/admissions-aid/transfer-credits/",
-"ib_url": "https://www.regent.edu/wp-content/uploads/2021/05/IB-Exam-Credits.pdf",
-"caution": true
-},
-{
-"name": "Radford University",
-"state": "VA",
-"ap_url": "https://radford.edu/admissions/transfer/credit-resources.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Mary Washington",
-"state": "VA",
-"ap_url": "https://catalog.umw.edu/undergraduate/admission-enrollment/advanced-placement-international-baccalaureate-cambridge-credits/",
-"ib_url": null
-},
-{
-"name": "Christopher Newport University",
-"state": "VA",
-"ap_url": "https://cnu.edu/registrar/placement",
-"ib_url": "https://www.cnu.edu/registrar/_pdf/cnu-ib_score_chart.pdf",
-"caution": true
-},
-{
-"name": "University of Richmond",
-"state": "VA",
-"ap_url": "https://registrar.richmond.edu/services/policies/creditbyexamyear/exam-credit_2026policy.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Washington and Lee University",
-"state": "VA",
-"ap_url": "https://my.wlu.edu/university-registrar/policies-and-procedures/credit-from-away-ap",
-"ib_url": "https://my.wlu.edu/university-registrar/policies-and-procedures/credit-from-away-ib"
-},
-{
-"name": "Frostburg State University",
-"state": "MD",
-"ap_url": "https://frostburg.edu/admissions-and-cost/undergraduate/apply/ap-ib-clep-credit.php",
-"ib_url": null
-},
-{
-"name": "Salisbury University",
-"state": "MD",
-"ap_url": "https://salisbury.edu/admissions/freshman-students/credit-by-exam.aspx",
-"ib_url": null
-},
-{
-"name": "Bowie State University",
-"state": "MD",
-"ap_url": null,
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Coppin State University",
-"state": "MD",
-"ap_url": "https://www.coppin.edu/admissions/advanced-placement-ap-and-prior-learning-credit",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "University of Maryland Eastern Shore",
-"state": "MD",
-"ap_url": "https://wwwcp.umes.edu/registrar/wp-content/uploads/sites/129/2024/10/4.2-Prior-Learning-Policy.docx-1-1.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "St. Mary's College of Maryland",
-"state": "MD",
-"ap_url": "https://www.smcm.edu/office-student-success-services/students/clep-ap-and-ib-exam-equivalencies/",
-"ib_url": null
-},
-{
-"name": "Loyola University Maryland",
-"state": "MD",
-"ap_url": "https://loyola.edu/department/academic-advising/students/first-year/ap-ib-college-courses",
-"ib_url": null
-},
-{
-"name": "Hood College",
-"state": "MD",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "Goucher College",
-"state": "MD",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "McDaniel College",
-"state": "MD",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "Stevenson University",
-"state": "MD",
-"ap_url": "https://www.stevenson.edu/admissions-aid/how-apply/advanced-placement/",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "Mount St. Mary's University",
-"state": "MD",
-"ap_url": null,
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Washington College",
-"state": "MD",
-"ap_url": "https://www.washcoll.edu/people_departments/offices/registrar/advanced-standing.php",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of Maryland Global Campus",
-"state": "MD",
-"ap_url": "https://www.umgc.edu/transfers-and-credits/fast-paths-to-credit/credit-by-exam/ap",
-"ib_url": "https://www.umgc.edu/transfers-and-credits/fast-paths-to-credit/credit-by-exam/international-baccalaureate"
-},
-{
-"name": "Montgomery College",
-"state": "MD",
-"ap_url": "https://montgomerycollege.edu/academics/credit-for-prior-learning",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Gallaudet University",
-"state": "DC",
-"ap_url": "https://gallaudet.edu/registrar/transfer-credits/advanced-placement-tests",
-"ib_url": "https://gallaudet.edu/registrar/transfer-credits/international-credits/",
-"caution": true,
-"unchecked": true
-},
-{
-"name": "Trinity Washington University",
-"state": "DC",
-"ap_url": "https://discover.trinitydc.edu/policies/transfer-credit-policy/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "University of the District of Columbia",
-"state": "DC",
-"ap_url": "https://www.udc.edu/admissions/transfer-students/transfer-credit-policy",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Kean University",
-"state": "NJ",
-"ap_url": "https://www.kean.edu/academics/general-studies/advanced-placement-ap-credits",
-"ib_url": null
-},
-{
-"name": "Ramapo College of New Jersey",
-"state": "NJ",
-"ap_url": "https://www.ramapo.edu/undergraduate/wp-content/uploads/sites/283/2023/05/AP-Credit-Chart.pdf",
-"ib_url": null
-},
-{
-"name": "Stockton University",
-"state": "NJ",
-"ap_url": "https://www.stockton.edu/academic-advising/academic-information/advanced-placement-credits.html",
-"ib_url": null
-},
-{
-"name": "The College of New Jersey",
-"state": "NJ",
-"ap_url": "https://advisingresources.tcnj.edu/?p=70",
-"ib_url": null,
-"unchecked": true
-},
-{
-"name": "William Paterson University",
-"state": "NJ",
-"ap_url": "https://www.wpunj.edu/admissions/undergraduate/accepted-students/advanced-placement-information",
-"ib_url": "https://www.wpunj.edu/admissions/undergraduate/accepted-students/international-baccalaureate-equivalencies"
-},
-{
-"name": "New Jersey City University",
-"state": "NJ",
-"ap_url": "https://catalog.njcu.edu/undergraduate/academic-requirements-policies-procedures/advanced-standing-transfer-credit-or-credit-by-examination",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Monmouth University",
-"state": "NJ",
-"ap_url": "https://catalog.monmouth.edu/undergraduate-catalog/undergraduate-admission/credits-awarded-advanced-placement-exams/",
-"ib_url": null
-},
-{
-"name": "Fairleigh Dickinson University",
-"state": "NJ",
-"ap_url": "https://www.fdu.edu/academics/academic-policies/ap-exam-scores/",
-"ib_url": "https://www.fdu.edu/academics/academic-policies/international-baccalaureate-courses/"
-},
-{
-"name": "Rider University",
-"state": "NJ",
-"ap_url": "https://catalog.rider.edu/policies/undergraduate/advanced-placement-credit",
-"ib_url": "https://catalog.rider.edu/policies/undergraduate/ib-credits"
-},
-{
-"name": "Drew University",
-"state": "NJ",
-"ap_url": "https://drew.edu/?p=46181",
-"ib_url": "https://drew.edu/?p=16979"
-},
-{
-"name": "Delaware State University",
-"state": "DE",
-"ap_url": "https://www.desu.edu/admissions/other-admissions-types/academic-regulations",
-"ib_url": null,
-"caution": true,
-"unchecked": true
-},
-{
-"name": "Morehouse College",
-"state": "GA",
-"ap_url": "https://morehouse.edu/academics/registrar/academic-policies",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Spelman College",
-"state": "GA",
-"ap_url": "https://spelman.edu/admissions/transfer-applicants/transfer-credit-policy.html",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "North Carolina A&T State University",
-"state": "NC",
-"ap_url": "https://www.ncat.edu/admissions/transfer-admissions/ap-credit-chart-updated-2026.pdf",
-"ib_url": null
-},
-{
-"name": "Tuskegee University",
-"state": "AL",
-"ap_url": "https://www.tuskegee.edu/academics/Academic_regulations_and_procedures.pdf",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Xavier University of Louisiana",
-"state": "LA",
-"ap_url": "https://www.xula.edu/admissions/credit-information.html",
-"ib_url": "https://www.xula.edu/admissions/ib-credit.html",
-"caution": true
-},
-{
-"name": "Lafayette College",
-"state": "PA",
-"ap_url": "https://registrar.lafayette.edu/additional-resources/ap-ib-exam-information/",
-"ib_url": null
-},
-{
-"name": "Swarthmore College",
-"state": "PA",
-"ap_url": "https://www.swarthmore.edu/registrar/ap-or-ib-credit",
-"ib_url": null
-},
-{
-"name": "Haverford College",
-"state": "PA",
-"ap_url": "https://catalog.haverford.edu/academic-regulations/transfer-credit-policy/",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Bucknell University",
-"state": "PA",
-"ap_url": "https://bucknell.edu/azdirectory/registrar/advanced-placement-ap-credit",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Williams College",
-"state": "MA",
-"ap_url": "https://registrar.williams.edu/course-registration/first-year-students/first-year-placement-information/",
-"ib_url": null,
-"caution": true,
-"unchecked": true
-},
-{
-"name": "Amherst College",
-"state": "MA",
-"ap_url": null,
-"ib_url": null
-},
-{
-"name": "Middlebury College",
-"state": "VT",
-"ap_url": "https://www.middlebury.edu/registrar/registration/ap-credit-information",
-"ib_url": "https://www.middlebury.edu/registrar/registration/ib-credit-information",
-"unchecked": true
-},
-{
-"name": "Wellesley College",
-"state": "MA",
-"ap_url": "https://www.wellesley.edu/registrar/credit/ap",
-"ib_url": "https://www1.wellesley.edu/registrar/credit/ap-ib-credit",
-"unchecked": true
-},
-{
-"name": "Bowdoin College",
-"state": "ME",
-"ap_url": "https://www.bowdoin.edu/registrar/students/completing-degree/advanced-placement-ib.html",
-"ib_url": null
-},
-{
-"name": "Pomona College",
-"state": "CA",
-"ap_url": "https://catalog.pomona.edu/academicpolicies/academicstandingcredit",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Carleton College",
-"state": "MN",
-"ap_url": "https://www.carleton.edu/registrar/academic-term/registration/new-students/first-year/credits-by-examination-ap-ib-and-other-exams/",
-"ib_url": null
-},
-{
-"name": "Davidson College",
-"state": "NC",
-"ap_url": "https://www.davidson.edu/offices-and-services/registrar/transfer-credit/pre-college-credit/ap-exams",
-"ib_url": "https://www.davidson.edu/offices-and-services/registrar/transfer-credit/pre-college-credit/ib-exams"
-},
-{
-"name": "Colgate University",
-"state": "NY",
-"ap_url": "https://www.colgate.edu/about/campus-services-and-resources/transfer-and-pre-matriculation-credit",
-"ib_url": null,
-"caution": true
-},
-{
-"name": "Hamilton College",
-"state": "NY",
-"ap_url": "https://hamilton.edu/academics/open-curriculum/advising/faculty/ap-and-transfer-credit",
-"ib_url": null
-},
-{
-"name": "Vassar College",
-"state": "NY",
-"ap_url": "https://vassar.edu/node/9331",
-"ib_url": null
-},
-{
-"name": "Barnard College",
-"state": "NY",
-"ap_url": "https://barnard.edu/external-credit",
-"ib_url": null,
-"caution": true,
-"unchecked": true
-},
-{
-"name": "Smith College",
-"state": "MA",
-"ap_url": "https://www.smith.edu/node/31956",
-"ib_url": null
-},
-{
-"name": "Oberlin College",
-"state": "OH",
-"ap_url": "https://www.oberlin.edu/registrar/transfer-of-credit/ap-ib-credit",
-"ib_url": null
-},
-{
-"name": "Grinnell College",
-"state": "IA",
-"ap_url": "https://www.grinnell.edu/node/4277",
-"ib_url": "https://grinnell.edu/node/5293"
-}
+ {
+  "name": "Princeton University",
+  "state": "NJ",
+  "ap_url": "https://advising.princeton.edu/placement/advanced-standing",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Massachusetts Institute of Technology",
+  "state": "MA",
+  "ap_url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/advanced-placement",
+  "ib_url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations"
+ },
+ {
+  "name": "Harvard University",
+  "state": "MA",
+  "ap_url": "https://registrar.fas.harvard.edu/placement-exam-scores",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Stanford University",
+  "state": "CA",
+  "ap_url": "https://advising.stanford.edu/current-students/advising-student-handbook/ap-ib-transfer",
+  "ib_url": "https://bulletin.stanford.edu/policies/undergraduate-academic-requirements/2-8-undergraduate-test-credit"
+ },
+ {
+  "name": "Yale University",
+  "state": "CT",
+  "ap_url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit",
+  "ib_url": null
+ },
+ {
+  "name": "California Institute of Technology",
+  "state": "CA",
+  "ap_url": "https://catalog-prod.resources.caltech.edu/documents/catalog_25_26_part3.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Duke University",
+  "state": "NC",
+  "ap_url": "https://registrar.duke.edu/student-resources/advanced-placement-credit/",
+  "ib_url": null
+ },
+ {
+  "name": "Johns Hopkins University",
+  "state": "MD",
+  "ap_url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/external-credit-policies.pdf",
+  "ib_url": null
+ },
+ {
+  "name": "Northwestern University",
+  "state": "IL",
+  "ap_url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
+  "ib_url": null
+ },
+ {
+  "name": "University of Pennsylvania",
+  "state": "PA",
+  "ap_url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+  "ib_url": null
+ },
+ {
+  "name": "Cornell University",
+  "state": "NY",
+  "ap_url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Chicago",
+  "state": "IL",
+  "ap_url": "http://collegecatalog.uchicago.edu/thecollege/apibalevelexams/",
+  "ib_url": null
+ },
+ {
+  "name": "Brown University",
+  "state": "RI",
+  "ap_url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams",
+  "ib_url": "https://college.brown.edu/design-your-education/academic-policies/advanced-placement-exams/international-exams",
+  "unchecked": true
+ },
+ {
+  "name": "Columbia University",
+  "state": "NY",
+  "ap_url": "https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2026-2027_1.pdf",
+  "ib_url": null
+ },
+ {
+  "name": "Dartmouth College",
+  "state": "NH",
+  "ap_url": "https://registrar.dartmouth.edu/students/enrollment/prematriculation-credits-exemptions/credit-entranceexemption-charts",
+  "ib_url": "https://www.dartmouth.edu/reg/docs/prematric_ib_chart.pdf",
+  "unchecked": true
+ },
+ {
+  "name": "University of California, Los Angeles",
+  "state": "CA",
+  "ap_url": "https://admission.ucla.edu/admitted-students/ap-credit-the-college",
+  "ib_url": "https://admission.ucla.edu/admitted-students/ib-credit-the-college"
+ },
+ {
+  "name": "University of California, Berkeley",
+  "state": "CA",
+  "ap_url": "https://ceu.berkeley.edu/transfer-credit/examinations/",
+  "ib_url": null
+ },
+ {
+  "name": "Rice University",
+  "state": "TX",
+  "ap_url": "https://registrar.rice.edu/students/exam-credit",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of Notre Dame",
+  "state": "IN",
+  "ap_url": "https://advising.nd.edu/first-year-and-incoming-students/requirements-and-credits/advanced-credit-and-placements/",
+  "ib_url": null
+ },
+ {
+  "name": "Vanderbilt University",
+  "state": "TN",
+  "ap_url": "https://as.vanderbilt.edu/internal/policies/apibcredit.php",
+  "ib_url": null
+ },
+ {
+  "name": "Carnegie Mellon University",
+  "state": "PA",
+  "ap_url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+  "ib_url": null
+ },
+ {
+  "name": "University of Michigan-Ann Arbor",
+  "state": "MI",
+  "ap_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ap-guidelines",
+  "ib_url": "https://admissions.umich.edu/apply/first-year-applicants/ap-ib-credit/ib-guidelines",
+  "unchecked": true
+ },
+ {
+  "name": "Washington University in St. Louis",
+  "state": "MO",
+  "ap_url": "https://college.artsci.wustl.edu/policies/placement_credit/ap",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Emory University",
+  "state": "GA",
+  "ap_url": "https://apply.emory.edu/apply/requirements/credits",
+  "ib_url": null
+ },
+ {
+  "name": "Georgetown University",
+  "state": "DC",
+  "ap_url": "https://bulletin.georgetown.edu/admissions/advanced-credit/",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of Virginia",
+  "state": "VA",
+  "ap_url": "https://admission.virginia.edu/node/361",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of North Carolina at Chapel Hill",
+  "state": "NC",
+  "ap_url": "https://catalog.unc.edu/policies-procedures/credit-evaluation/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Southern California",
+  "state": "CA",
+  "ap_url": "https://arr.usc.edu/ap-exam-credit-at-usc/",
+  "ib_url": "https://arr.usc.edu/students/transfer-credit-services/ib-exam-credit-at-usc/"
+ },
+ {
+  "name": "University of California, San Diego",
+  "state": "CA",
+  "ap_url": "https://catalog.ucsd.edu/_files/advanced-placement-credit-chart-2026.pdf",
+  "ib_url": "https://catalog.ucsd.edu/_files/international-baccalaureate-credits-chart-2025.pdf"
+ },
+ {
+  "name": "New York University",
+  "state": "NY",
+  "ap_url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants/advanced-credits.html",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of Florida",
+  "state": "FL",
+  "ap_url": "https://catalog.ufl.edu/UGRD/academic-advising/exam-credit/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Texas at Austin",
+  "state": "TX",
+  "ap_url": "https://catalog.utexas.edu/general-information/academic-policies-and-procedures/testing-and-evaluation-services/",
+  "ib_url": null
+ },
+ {
+  "name": "Georgia Institute of Technology",
+  "state": "GA",
+  "ap_url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/advanced-placement-exams/",
+  "ib_url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/international-baccalaureate-exams/"
+ },
+ {
+  "name": "University of California, Davis",
+  "state": "CA",
+  "ap_url": "https://www.ucdavis.edu/admissions/undergraduate/first-year/requirements/advanced-placement-exam",
+  "ib_url": "https://catalog.ucdavis.edu/academic-information-policies-regulations/academic-credit/international-baccalaureate-ib-examinations/international-baccalaureate-ib-examinations.pdf"
+ },
+ {
+  "name": "University of California, Irvine",
+  "state": "CA",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "University of Illinois Urbana-Champaign",
+  "state": "IL",
+  "ap_url": "https://www.admissions.illinois.edu/apply/freshman/college-credit",
+  "ib_url": "https://citl.illinois.edu/test-placement-proficiency/current-cutoffs/international-baccalaureate-ib-program"
+ },
+ {
+  "name": "Boston College",
+  "state": "MA",
+  "ap_url": "https://www.bc.edu/bc-web/admission/sites/advanced-placement.html",
+  "ib_url": null
+ },
+ {
+  "name": "Tufts University",
+  "state": "MA",
+  "ap_url": "https://students.tufts.edu/registrar/make-request/transfer-credit/undergraduate-exam-equivalencies",
+  "ib_url": null
+ },
+ {
+  "name": "University of California, Santa Barbara",
+  "state": "CA",
+  "ap_url": "https://catalog.ucsb.edu/pages/z4bq6o92J2KP8EOUPArd",
+  "ib_url": "https://catalog.ucsb.edu/pages/m1JyxnDW27iJl5r5K2VK"
+ },
+ {
+  "name": "University of Wisconsin-Madison",
+  "state": "WI",
+  "ap_url": "https://guide.wisc.edu/undergraduate/undergraduate_placementandcreditbyexamtext.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Boston University",
+  "state": "MA",
+  "ap_url": "https://www.bu.edu/admissions/files/2025/03/FINAL_AP-Guide-2025-2026.pdf",
+  "ib_url": "https://www.bu.edu/admissions/files/2018/05/ib_course_equivalence.pdf",
+  "caution": true
+ },
+ {
+  "name": "Ohio State University",
+  "state": "OH",
+  "ap_url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/advanced-placement-ap/",
+  "ib_url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/international-baccalaureate-ib/"
+ },
+ {
+  "name": "Rutgers University-New Brunswick",
+  "state": "NJ",
+  "ap_url": "https://sebs.rutgers.edu/academics/incoming/ap-tests",
+  "ib_url": "https://catalogs.rutgers.edu/generated/nb-ug_2425/pg778.html"
+ },
+ {
+  "name": "University of Maryland, College Park",
+  "state": "MD",
+  "ap_url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Rochester",
+  "state": "NY",
+  "ap_url": "https://www.rochester.edu/college/ccas/handbook/transfer-credit.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Lehigh University",
+  "state": "PA",
+  "ap_url": "https://catalog.lehigh.edu/informationofgeneralinterest/advancedplacement/",
+  "ib_url": null
+ },
+ {
+  "name": "Purdue University",
+  "state": "IN",
+  "ap_url": "https://admissions.purdue.edu/become-student/transfer/credit/ap/",
+  "ib_url": "https://admissions.purdue.edu/become-student/transfer/credit/ib/"
+ },
+ {
+  "name": "University of Georgia",
+  "state": "GA",
+  "ap_url": "https://reg.uga.edu/student-records/credit-from-testing/",
+  "ib_url": "https://reg.uga.edu/student-records/credit-from-testing/ib-equivalences/"
+ },
+ {
+  "name": "University of Washington",
+  "state": "WA",
+  "ap_url": "https://admit.washington.edu/apply/transfer/exams-for-credit/ap/",
+  "ib_url": "https://admit.washington.edu/apply/first-year/exams-for-credit/ib-archive/",
+  "caution": true
+ },
+ {
+  "name": "Wake Forest University",
+  "state": "NC",
+  "ap_url": "https://registrar.wfu.edu/registration/ap-ib/ap-ib-archives/ap-policy-2026-27/",
+  "ib_url": "https://registrar.wfu.edu/registration/ap-ib/ap-ib-archives/ib-policy-2026-27/"
+ },
+ {
+  "name": "Case Western Reserve University",
+  "state": "OH",
+  "ap_url": "https://bulletin.case.edu/undergraduate-academics/ap-ib-credit-equivalencies/",
+  "ib_url": null
+ },
+ {
+  "name": "Texas A&M University",
+  "state": "TX",
+  "ap_url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Virginia Tech",
+  "state": "VA",
+  "ap_url": "https://transferguide.registrar.vt.edu/Advanced-Placement/Advanced-Placement-2026.html",
+  "ib_url": "https://transferguide.registrar.vt.edu/International-Baccalaureate.html"
+ },
+ {
+  "name": "Florida State University",
+  "state": "FL",
+  "ap_url": "https://admissions.fsu.edu/credit/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Northeastern University",
+  "state": "MA",
+  "ap_url": "https://admissions.northeastern.edu/wp-content/uploads/2026/06/AP-Transfer-Credit-Policy.pdf",
+  "ib_url": "https://admissions.northeastern.edu/wp-content/uploads/2026/06/IB-Transfer-Credit-Policy.pdf"
+ },
+ {
+  "name": "University of Minnesota Twin Cities",
+  "state": "MN",
+  "ap_url": "https://admissions.tc.umn.edu/advanced-placement-course-awards",
+  "ib_url": "https://admissions.tc.umn.edu/international-baccalaureate-course-awards"
+ },
+ {
+  "name": "William & Mary",
+  "state": "VA",
+  "ap_url": "https://wm.edu/admission/undergraduateadmission/how-to-apply/freshmanapplicants/standardizedtesting/apibcredit",
+  "ib_url": null
+ },
+ {
+  "name": "Stony Brook University",
+  "state": "NY",
+  "ap_url": "https://www.stonybrook.edu/undergraduate-admissions/apply/freshman/ap-college-credit/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Connecticut",
+  "state": "CT",
+  "ap_url": "https://admissions.uconn.edu/apply/first-year/special-programs/ap-ib-and-a-level-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Brandeis University",
+  "state": "MA",
+  "ap_url": "https://www.brandeis.edu/registrar/transfer/placement.html",
+  "ib_url": null
+ },
+ {
+  "name": "Michigan State University",
+  "state": "MI",
+  "ap_url": "https://admissions.msu.edu/apply/freshman/advanced-credits",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "North Carolina State University",
+  "state": "NC",
+  "ap_url": "https://admissions.ncsu.edu/apply/credit-opportunities/",
+  "ib_url": null
+ },
+ {
+  "name": "Pennsylvania State University",
+  "state": "PA",
+  "ap_url": "https://www.psu.edu/admission/undergraduate/credit/ap-credit",
+  "ib_url": "https://www.psu.edu/admission/undergraduate/credit/ib-credit"
+ },
+ {
+  "name": "Rensselaer Polytechnic Institute",
+  "state": "NY",
+  "ap_url": "https://registrar.rpi.edu/services/transfer-credits/advanced-placement-ap-and-international-baccalaureate-ib-transfer-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Santa Clara University",
+  "state": "CA",
+  "ap_url": "https://www.scu.edu/bulletin/undergraduate/chapter-8-academic-and-administrative-policies-and-regulations/academic-credit-evaluation.html",
+  "ib_url": null
+ },
+ {
+  "name": "George Washington University",
+  "state": "DC",
+  "ap_url": "https://registrar.gwu.edu/node/215",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Massachusetts Amherst",
+  "state": "MA",
+  "ap_url": "https://www.umass.edu/registrar/advanced-placement-test-university-recommended-scorescredits",
+  "ib_url": "https://www.umass.edu/registrar/internationalbaccalaureate-ib-exam-university-recommended-scorescredits"
+ },
+ {
+  "name": "University of Miami",
+  "state": "FL",
+  "ap_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ap-credit-equivalencies/index.html",
+  "ib_url": "https://admissions.miami.edu/undergraduate/application-process/credit-information/ib-credit-equivalencies/index.html",
+  "unchecked": true
+ },
+ {
+  "name": "University of Pittsburgh",
+  "state": "PA",
+  "ap_url": "https://www.asundergrad.pitt.edu/advising/new-student-advising/receiving-test-or-transfer-credits",
+  "ib_url": null
+ },
+ {
+  "name": "Villanova University",
+  "state": "PA",
+  "ap_url": "https://www.villanova.edu/content/dam/villanova/VSB/undergrad/Updated_VSB_A_Level_AP_and_IB_Credits_for_Class_of_2029.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Binghamton University",
+  "state": "NY",
+  "ap_url": "https://www.binghamton.edu/harpur/advising/transfer-credit/ap-equivalencies/index.html",
+  "ib_url": "https://www.binghamton.edu/harpur/advising/transfer-credit/international-baccalaureate.html"
+ },
+ {
+  "name": "Indiana University Bloomington",
+  "state": "IN",
+  "ap_url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/ap-exam-credit.html",
+  "ib_url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/ib-exam-credits.html"
+ },
+ {
+  "name": "Tulane University",
+  "state": "LA",
+  "ap_url": "https://admission.tulane.edu/node/526",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Colorado School of Mines",
+  "state": "CO",
+  "ap_url": "https://registrar.mines.edu/advanced-and-military-credits/",
+  "ib_url": "https://registrar.mines.edu/ib-credit/"
+ },
+ {
+  "name": "Pepperdine University",
+  "state": "CA",
+  "ap_url": "https://seaver.pepperdine.edu/academics/academic-support/advising/content/ap2026-2027.pdf",
+  "ib_url": "https://seaver.pepperdine.edu/academics/academic-support/advising/content/ibplacementpolicy07092018.pdf",
+  "caution": true
+ },
+ {
+  "name": "Syracuse University",
+  "state": "NY",
+  "ap_url": "https://artsandsciences.syracuse.edu/student-success/advising-services/degree-completion/ap-credit/",
+  "ib_url": "https://artsandsciences.syracuse.edu/student-success/advising-services/degree-completion/ib-credit/"
+ },
+ {
+  "name": "University of California, Riverside",
+  "state": "CA",
+  "ap_url": "https://student.engr.ucr.edu/apib-credit",
+  "ib_url": null,
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "University at Buffalo",
+  "state": "NY",
+  "ap_url": "https://registrar.buffalo.edu/registration/policies/advancedplacement.php",
+  "ib_url": "https://www.registrar.buffalo.edu/tc/pdfs/IBchart.pdf",
+  "unchecked": true
+ },
+ {
+  "name": "University of Delaware",
+  "state": "DE",
+  "ap_url": "https://www.udel.edu/academics/registrar/students/transfer-credit/test-credit/",
+  "ib_url": null
+ },
+ {
+  "name": "Stevens Institute of Technology",
+  "state": "NJ",
+  "ap_url": "https://www.stevens.edu/admission-aid/undergraduate-admissions/accepted-students/ap-ib-and-college-transfer-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Worcester Polytechnic Institute",
+  "state": "MA",
+  "ap_url": "https://www.wpi.edu/offices/registrar/policies-procedures/ap-credit",
+  "ib_url": "https://www.wpi.edu/offices/registrar/policies-procedures/ib-credit"
+ },
+ {
+  "name": "Rutgers University-Newark",
+  "state": "NJ",
+  "ap_url": "https://catalogs.rutgers.edu/generated/nwk-ug_2022/pg21.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Iowa",
+  "state": "IA",
+  "ap_url": "https://admissions.uiowa.edu/node/406",
+  "ib_url": "https://admissions.uiowa.edu/academics/ib",
+  "caution": true
+ },
+ {
+  "name": "University of California, Santa Cruz",
+  "state": "CA",
+  "ap_url": "https://catalog.ucsc.edu/en/2024-2025/general-catalog/undergraduate-information/undergraduate-academic-program/ap-ibh-and-a-level-examinations",
+  "ib_url": null
+ },
+ {
+  "name": "Clemson University",
+  "state": "SC",
+  "ap_url": "https://www.clemson.edu/admissions/applying-to-clemson/credit-transfer.html",
+  "ib_url": null
+ },
+ {
+  "name": "Fordham University",
+  "state": "NY",
+  "ap_url": "https://www.fordham.edu/fordham-college-at-rose-hill/student-resources/academic-resources/apib-and-college-transfer-credits/",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of Illinois Chicago",
+  "state": "IL",
+  "ap_url": "https://advising.uic.edu/news-stories/for-your-information-ap-credit-policy-update-2",
+  "ib_url": null
+ },
+ {
+  "name": "Southern Methodist University",
+  "state": "TX",
+  "ap_url": "https://www.smu.edu/admission/apply/undergraduate-admission/home-schooled-nontraditional-students/advanced-placement",
+  "ib_url": "https://www.smu.edu/provost/saes/academic-support/university-advising-center/incoming-students/ap-ib-dual-credit"
+ },
+ {
+  "name": "American University",
+  "state": "DC",
+  "ap_url": "https://www-cdn.american.edu/admissions/examcredit.cfm",
+  "ib_url": null
+ },
+ {
+  "name": "Baylor University",
+  "state": "TX",
+  "ap_url": "https://studenttesting.web.baylor.edu/standardized-tests/credit-exam-ap-clep-ib-etc",
+  "ib_url": "https://studenttesting.web.baylor.edu/ib-exams",
+  "unchecked": true
+ },
+ {
+  "name": "Marquette University",
+  "state": "WI",
+  "ap_url": "https://www.marquette.edu/apply/credit-transfer.php",
+  "ib_url": null
+ },
+ {
+  "name": "University of Arizona",
+  "state": "AZ",
+  "ap_url": "https://uagcmedia.static.arizona.edu/Transfer_Guides/AP_Transfer_Guide.pdf",
+  "ib_url": "https://uagcmedia.static.arizona.edu/Transfer_Guides/International_Baccalaureate_Transfer_Guide.pdf"
+ },
+ {
+  "name": "University of Colorado Boulder",
+  "state": "CO",
+  "ap_url": "https://colorado.edu/even/prospective-students/undergraduate-studies/apib-transfer-credit",
+  "ib_url": null
+ },
+ {
+  "name": "University of Utah",
+  "state": "UT",
+  "ap_url": "https://admissions.utah.edu/?p=803",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Auburn University",
+  "state": "AL",
+  "ap_url": "https://www.auburn.edu/administration/registrar/creditTables",
+  "ib_url": "https://eng.auburn.edu/counselors/ap-ib-tables.pdf",
+  "caution": true
+ },
+ {
+  "name": "Brigham Young University",
+  "state": "UT",
+  "ap_url": "https://enrollment.byu.edu/ap-guide-2026",
+  "ib_url": "https://enrollment.byu.edu/ib-guide-2014-2026"
+ },
+ {
+  "name": "Howard University",
+  "state": "DC",
+  "ap_url": "https://financialservices.howard.edu/sites/financialaid.howard.edu/files/2022-10/APCredit.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Loyola Marymount University",
+  "state": "CA",
+  "ap_url": "https://admission.lmu.edu/about/academics/advancedplacement/",
+  "ib_url": "https://registrar.lmu.edu/transfercreditinformation/prospectivestudents/",
+  "caution": true
+ },
+ {
+  "name": "Texas Christian University",
+  "state": "TX",
+  "ap_url": "https://admissions.tcu.edu/apply/freshman/college-credits/credit-by-exam.php",
+  "ib_url": null
+ },
+ {
+  "name": "University of Tennessee",
+  "state": "TN",
+  "ap_url": "https://tickle.utk.edu/wp-content/uploads/2025/06/Academic-Credit-Worksheet-2025.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "New Jersey Institute of Technology",
+  "state": "NJ",
+  "ap_url": "https://www.njit.edu/apib-and-college-transfer-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Gonzaga University",
+  "state": "WA",
+  "ap_url": "https://www.gonzaga.edu/undergraduate-admission/apply/how-to-apply/first-year-students/advanced-placement",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Iowa State University",
+  "state": "IA",
+  "ap_url": "https://www.iastate.edu/admission-and-aid/admissions/first-year-students/credit-by-exam",
+  "ib_url": "https://azure.www.iastate.edu/files/documents/IB_equivalency_guide.pdf",
+  "caution": true
+ },
+ {
+  "name": "Rochester Institute of Technology",
+  "state": "NY",
+  "ap_url": "https://www.rit.edu/academicaffairs/registrar/transfer_test_credit",
+  "ib_url": "https://www.rit.edu/registrar/sites/rit.edu.registrar/files/documents/IB%20Credit%20Awards%20-%20AY%202025-2026.pdf"
+ },
+ {
+  "name": "Temple University",
+  "state": "PA",
+  "ap_url": "https://undergraduate.temple.edu/transfer-info/course-equivalency-tables/ap-equivalencies",
+  "ib_url": "https://undergraduate.temple.edu/transfer-info/course-equivalency-tables/international-baccalaureate-ib-equivalencies"
+ },
+ {
+  "name": "University of Alabama",
+  "state": "AL",
+  "ap_url": "https://catalog.ua.edu/undergraduate/about/academic-regulations/policies/credit-by-examination",
+  "ib_url": null
+ },
+ {
+  "name": "University of Oregon",
+  "state": "OR",
+  "ap_url": "https://honors.uoregon.edu/ap-ib-and-transfer-credits",
+  "ib_url": "https://registrar.uoregon.edu/transfer/standardized-tests"
+ },
+ {
+  "name": "University of South Carolina",
+  "state": "SC",
+  "ap_url": "https://sc.edu/about/offices_and_divisions/undergraduate_admissions/apply/for_freshmen/ap_ib_credits",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Drexel University",
+  "state": "PA",
+  "ap_url": "https://drexel.edu/drexelcentral/registration/placement/credit-policies",
+  "ib_url": null
+ },
+ {
+  "name": "Saint Louis University",
+  "state": "MO",
+  "ap_url": "https://catalog.slu.edu/academic-policies/academic-policies-procedures/credit-exam/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Kansas",
+  "state": "KS",
+  "ap_url": "https://registrar.ku.edu/credit-prior-learning",
+  "ib_url": null
+ },
+ {
+  "name": "Clark University",
+  "state": "MA",
+  "ap_url": "https://www.clarku.edu/undergraduate-admissions/apply/transfer-students/transfer-credit/",
+  "ib_url": null
+ },
+ {
+  "name": "Elon University",
+  "state": "NC",
+  "ap_url": "https://www.elon.edu/u/registrar/student-resources/ap-ib-and-clep-policies/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Denver",
+  "state": "CO",
+  "ap_url": "https://www.du.edu/registrar/new-student/apib-transfer-credits",
+  "ib_url": "https://www.du.edu/sites/default/files/2026-07/ib20262027.pdf"
+ },
+ {
+  "name": "University of San Diego",
+  "state": "CA",
+  "ap_url": "https://www.sandiego.edu/torero-hub/documents/ap-final-2025-approved-credits-1.pdf",
+  "ib_url": "https://www.sandiego.edu/torero-hub/documents/ib-final-2025-approved-credits-1.pdf"
+ },
+ {
+  "name": "Yeshiva University",
+  "state": "NY",
+  "ap_url": "https://Blogs.yu.edu/sites/default/files/inline-files/AP%20Examination%20Equivalency%20Chart%20Revised%202023_2.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Arizona State University",
+  "state": "AZ",
+  "ap_url": "https://catalog.asu.edu/credit_exam",
+  "ib_url": null
+ },
+ {
+  "name": "Creighton University",
+  "state": "NE",
+  "ap_url": "https://catalog.creighton.edu/undergraduate/admissions/incoming-credit/",
+  "ib_url": "https://choose.creighton.edu/www/doc/ug/ib-guidelines.pdf"
+ },
+ {
+  "name": "George Mason University",
+  "state": "VA",
+  "ap_url": "https://www.gmu.edu/freshman/requirements/exam-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Miami University",
+  "state": "OH",
+  "ap_url": "https://www.miamioh.edu/admission/high-school/ap-ib-credit/index.html",
+  "ib_url": null
+ },
+ {
+  "name": "Oregon State University",
+  "state": "OR",
+  "ap_url": "https://admissions.oregonstate.edu/credit-opportunities-new-students-entering-fall-2023",
+  "ib_url": null
+ },
+ {
+  "name": "University of Kentucky",
+  "state": "KY",
+  "ap_url": "https://registrar.uky.edu/credit-examination",
+  "ib_url": null
+ },
+ {
+  "name": "University of Missouri",
+  "state": "MO",
+  "ap_url": "https://admissions.missouri.edu/apply/freshmen/college-credits",
+  "ib_url": null
+ },
+ {
+  "name": "University of Nebraska-Lincoln",
+  "state": "NE",
+  "ap_url": "https://creditevaluation.unl.edu/credit-types/ap",
+  "ib_url": "https://creditevaluation.unl.edu/types-credit"
+ },
+ {
+  "name": "University of New Hampshire",
+  "state": "NH",
+  "ap_url": "https://www.unh.edu/uac/faculty/transfer-credit-ap-clep-ib",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Washington State University",
+  "state": "WA",
+  "ap_url": "https://admission.wsu.edu/?p=773",
+  "ib_url": "https://admission.wsu.edu/?p=795"
+ },
+ {
+  "name": "University of Oklahoma",
+  "state": "OK",
+  "ap_url": "https://www.ou.edu/registrar/academic-records/transferring-credit/prior-learning-assessment-credits/advanced-placement",
+  "ib_url": "https://ou.edu/registrar/academic-records/transferring-credit/prior-learning-assessment-credits/international-baccalaureate"
+ },
+ {
+  "name": "University of Vermont",
+  "state": "VT",
+  "ap_url": "https://uvm.edu/registrar/transfer-credit-exam",
+  "ib_url": null
+ },
+ {
+  "name": "Virginia Commonwealth University",
+  "state": "VA",
+  "ap_url": "https://transfer.vcu.edu/transferring-credits/college-credit-earned-in-high-school/",
+  "ib_url": null
+ },
+ {
+  "name": "University of California, Merced",
+  "state": "CA",
+  "ap_url": "https://bobcat-advising-center.ucmerced.edu/node/701",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University at Albany",
+  "state": "NY",
+  "ap_url": "https://www.albany.edu/AP-credit",
+  "ib_url": null
+ },
+ {
+  "name": "University of Cincinnati",
+  "state": "OH",
+  "ap_url": "https://www.uc.edu/about/registrar/credit/test-credits.html",
+  "ib_url": null
+ },
+ {
+  "name": "Colorado State University",
+  "state": "CO",
+  "ap_url": "https://registrar.colostate.edu/advanced-placement-ap/",
+  "ib_url": "https://registrar.colostate.edu/international-baccalaureate-ib/"
+ },
+ {
+  "name": "Florida International University",
+  "state": "FL",
+  "ap_url": "https://transfer.fiu.edu/transfer-101/credit-options/credit-by-exam-tables/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Central Florida",
+  "state": "FL",
+  "ap_url": "https://www.ucf.edu/question/what-scores-do-i-need-to-get-on-my-aice-ap-clep-ib-exams-to-get-ucf-credit",
+  "ib_url": null
+ },
+ {
+  "name": "University of Houston",
+  "state": "TX",
+  "ap_url": "https://www.uh.edu/undergraduate-admissions/apply/transfer/transferring-credit/index.php",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of South Florida",
+  "state": "FL",
+  "ap_url": "https://usf.edu/undergrad-catalog-credit-by-exam-equivalents",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Kansas State University",
+  "state": "KS",
+  "ap_url": "https://www.k-state.edu/admissions/undergrad/manhattan/apply/policies-requirements/advanced-standing-credit/index.html",
+  "ib_url": "https://www.k-state.edu/admissions/undergrad/manhattan/apply/policies-requirements/advanced-standing-credit/international-baccalaureate.html"
+ },
+ {
+  "name": "Louisiana State University",
+  "state": "LA",
+  "ap_url": "https://lsu.edu/admissions/academics/early-credit.php",
+  "ib_url": null
+ },
+ {
+  "name": "Mississippi State University",
+  "state": "MS",
+  "ap_url": "https://catalog.msstate.edu/undergraduate/academicpolicies/creditsgradesandstanding/creditbyexamination/",
+  "ib_url": null
+ },
+ {
+  "name": "Ohio University",
+  "state": "OH",
+  "ap_url": "https://www.ohio.edu/admissions/transfer-credits/credit-examination/ap-credit-guide",
+  "ib_url": "https://www.ohio.edu/admissions/transfer-credits/credit-examination/international-baccalaureate-credit-guide"
+ },
+ {
+  "name": "Oklahoma State University",
+  "state": "OK",
+  "ap_url": "https://go.okstate.edu/admissions/credit-by-exam",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Seton Hall University",
+  "state": "NJ",
+  "ap_url": "https://catalogue.shu.edu/undergraduate/enrollment-services/admission",
+  "ib_url": null
+ },
+ {
+  "name": "University of Arkansas",
+  "state": "AR",
+  "ap_url": "https://catalog.uark.edu/undergraduatecatalog/academicregulations/advancedstandingprograms",
+  "ib_url": null
+ },
+ {
+  "name": "University of Rhode Island",
+  "state": "RI",
+  "ap_url": "https://web.uri.edu/admission/first-year/credit/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Texas at Dallas",
+  "state": "TX",
+  "ap_url": "https://transfercredit.utdallas.edu/search-by-test/ap-credit",
+  "ib_url": "https://transfercredit.utdallas.edu/search-by-test-2/ib-credit"
+ },
+ {
+  "name": "Hofstra University",
+  "state": "NY",
+  "ap_url": "https://www.hofstra.edu/admission/college-credit.html",
+  "ib_url": null
+ },
+ {
+  "name": "Illinois Institute of Technology",
+  "state": "IL",
+  "ap_url": "https://www.iit.edu/resources-admitted-students/undergraduate/academics-and-advising/course-credit",
+  "ib_url": "https://www.iit.edu/ugaa/services/international-baccalaureate-policy",
+  "unchecked": true
+ },
+ {
+  "name": "James Madison University",
+  "state": "VA",
+  "ap_url": "https://www.jmu.edu/registrar/prospective-student/test-credit-ap.shtml",
+  "ib_url": "https://www.jmu.edu/registrar/prospective-student/test-credit-ib.shtml"
+ },
+ {
+  "name": "Loyola University Chicago",
+  "state": "IL",
+  "ap_url": "https://www.luc.edu/undergrad/academics/creditbyexam/apguidelines/",
+  "ib_url": "https://www.luc.edu/undergrad/academics/creditbyexam/ibguidelines/"
+ },
+ {
+  "name": "Rowan University",
+  "state": "NJ",
+  "ap_url": "https://sites.rowan.edu/registrar/transferring-credits/",
+  "ib_url": "https://sites.rowan.edu/registrar/_docs/ib-equivalency-guide-9-30-21.pdf",
+  "caution": true
+ },
+ {
+  "name": "Texas Tech University",
+  "state": "TX",
+  "ap_url": "https://www.depts.ttu.edu/testing/uce.php",
+  "ib_url": "https://www.depts.ttu.edu/opmanual/OP34.08.php"
+ },
+ {
+  "name": "University of Mississippi",
+  "state": "MS",
+  "ap_url": null,
+  "ib_url": "https://olemiss.edu/registrar/transfer-equivalencies/schools/ib",
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "University of San Francisco",
+  "state": "CA",
+  "ap_url": "https://www.usfca.edu/admission/undergraduate/ap-ib-college-credit",
+  "ib_url": null
+ },
+ {
+  "name": "University of Maryland, Baltimore County",
+  "state": "MD",
+  "ap_url": "https://registrar.umbc.edu/transfer-credits/transferring-coursework/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Chapman University",
+  "state": "CA",
+  "ap_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ap-equivalencies.aspx",
+  "ib_url": "https://www.chapman.edu/students/academic-resources/registrar/student-services/course-registration/new-student/ib-equivalencies.aspx",
+  "caution": true
+ },
+ {
+  "name": "DePaul University",
+  "state": "IL",
+  "ap_url": "https://www.depaul.edu/admission-and-aid/test-credit-and-placement/credit-given-by-exam/Pages/ap.aspx",
+  "ib_url": "https://www.depaul.edu/admission-and-aid/test-credit-and-placement/credit-given-by-exam/Pages/ib.aspx"
+ },
+ {
+  "name": "Duquesne University",
+  "state": "PA",
+  "ap_url": "https://duq.edu/admission-and-aid/how-to-apply/undergraduate/college-in-highschool/ap-credits.php",
+  "ib_url": "https://duq.edu/admission-and-aid/how-to-apply/undergraduate/college-in-highschool/international-baccalaureate.php"
+ },
+ {
+  "name": "Florida Agricultural and Mechanical University",
+  "state": "FL",
+  "ap_url": "https://famu.edu/academics/registrars-office/transfer-students.php",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Kent State University",
+  "state": "OH",
+  "ap_url": "https://www.kent.edu/credittransfer/ap-chart",
+  "ib_url": "https://www.kent.edu/node/263971"
+ },
+ {
+  "name": "Montclair State University",
+  "state": "NJ",
+  "ap_url": "https://www.montclair.edu/admissions-aid/how-apply-montclair-state-university/how-apply-montclairs-undergraduate-programs/college-credit-earned-high-school",
+  "ib_url": null
+ },
+ {
+  "name": "Rutgers University-Camden",
+  "state": "NJ",
+  "ap_url": null,
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "San Diego State University",
+  "state": "CA",
+  "ap_url": "https://caa.sdsu.edu/_resources/files/curriculum/policies/credits_earned_by_high_school_students.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Dayton",
+  "state": "OH",
+  "ap_url": "https://catalog.udayton.edu/undergraduate/generalinformation/admission/advancedstandingbyexamination/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Maine",
+  "state": "ME",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "University of New Mexico",
+  "state": "NM",
+  "ap_url": "https://admissions.unm.edu/academics/testing/index.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of St. Thomas (Minnesota)",
+  "state": "MN",
+  "ap_url": "https://www.stthomas.edu/tr/credit/tool/",
+  "ib_url": "https://stthomas.edu/catalog/undergradinfoandpolicies/bacinfoandpolicies/admissions/credits/internationalbaccalaureate/",
+  "caution": true
+ },
+ {
+  "name": "West Virginia University",
+  "state": "WV",
+  "ap_url": "https://www.wvu.edu/admissions/undergraduate/admits/first-time-freshmen/ap-clep-and-ib-equivalency/",
+  "ib_url": null
+ },
+ {
+  "name": "Pace University",
+  "state": "NY",
+  "ap_url": "https://www.pace.edu/admission-and-aid/undergraduate-admission/how-apply/ap-ib-and-college-credits",
+  "ib_url": null
+ },
+ {
+  "name": "Catholic University of America",
+  "state": "DC",
+  "ap_url": "https://catholic.edu/admission/undergraduate/first-year-students/ap-ib-dual-enrollment/index.html",
+  "ib_url": "https://arts-sciences.catholic.edu/academics/undergraduate-programs/first-year-info/ibcreditguidelines.pdf"
+ },
+ {
+  "name": "Seattle University",
+  "state": "WA",
+  "ap_url": "https://www.seattleu.edu/office-of-the-registrar/transfer-tools/credit-earned-in-high-school/",
+  "ib_url": null
+ },
+ {
+  "name": "University of Louisville",
+  "state": "KY",
+  "ap_url": "https://louisville.edu/admissions/apply/test-credit/ap-credit",
+  "ib_url": "https://louisville.edu/admissions/apply/test-credit/ib-credit"
+ },
+ {
+  "name": "University of Hawaii at Manoa",
+  "state": "HI",
+  "ap_url": "https://manoa.hawaii.edu/admissions/factsheet/ap.html",
+  "ib_url": null
+ },
+ {
+  "name": "University of Idaho",
+  "state": "ID",
+  "ap_url": "https://uidaho.edu/registrar/transfer/ap",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Montana State University",
+  "state": "MT",
+  "ap_url": "https://www.montana.edu/admissions/early-credit",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of Wyoming",
+  "state": "WY",
+  "ap_url": "https://www.uwyo.edu/mathstats/math-placement/ap-ib-clep-score-tables.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Wayne State University",
+  "state": "MI",
+  "ap_url": "https://wayne.edu/transfercredit/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Western Michigan University",
+  "state": "MI",
+  "ap_url": "https://wmich.edu/registrar/students/advising/students-advising-ap",
+  "ib_url": "https://wmich.edu/registrar/students/advising/students-advising-ib"
+ },
+ {
+  "name": "Georgia State University",
+  "state": "GA",
+  "ap_url": "https://advisement.gsu.edu/atlanta/credits/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Kennesaw State University",
+  "state": "GA",
+  "ap_url": "https://www.kennesaw.edu/academic-advising/orientation/transfer-credit.php",
+  "ib_url": null
+ },
+ {
+  "name": "George Fox University",
+  "state": "OR",
+  "ap_url": "https://www.georgefox.edu/offices/registrar/student-resources/alternative-credits/ap.html",
+  "ib_url": "https://georgefox.edu/offices/registrar/student-resources/alternative-credits/index.html"
+ },
+ {
+  "name": "Hampton University",
+  "state": "VA",
+  "ap_url": "https://home.hamptonu.edu/orientation/prerequisite-information/",
+  "ib_url": "https://home.hamptonu.edu/wp-content/uploads/sites/126/2026/04/International-Baccalaureate-Credits.pdf"
+ },
+ {
+  "name": "Morgan State University",
+  "state": "MD",
+  "ap_url": "https://morgan.edu/office-of-the-registrar/transfer-evaluation-and-articulation-services/ap-clep-and-ib",
+  "ib_url": null
+ },
+ {
+  "name": "Towson University",
+  "state": "MD",
+  "ap_url": "https://www.towson.edu/admissions/undergrad/freshmen/credits/advanced-placement.html",
+  "ib_url": "https://www.towson.edu/admissions/undergrad/freshmen/credits/international-baccalaureate.html"
+ },
+ {
+  "name": "Old Dominion University",
+  "state": "VA",
+  "ap_url": "https://www.odu.edu/academics/academic-records/score-analysis/ap-ib",
+  "ib_url": null
+ },
+ {
+  "name": "Mercer University",
+  "state": "GA",
+  "ap_url": "https://policies.wip.mercer.edu/advance-placement-and-credit-by-examination",
+  "ib_url": null,
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "Samford University",
+  "state": "AL",
+  "ap_url": "https://www.samford.edu/departments/files/Registrar/table-APcredit.pdf",
+  "ib_url": "https://cascp-web1.samford.edu/departments/files/Registrar/table-IBcredit.pdf"
+ },
+ {
+  "name": "Belmont University",
+  "state": "TN",
+  "ap_url": "https://belmont.edu/honors/academics/alternative_credit.html",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Bowling Green State University",
+  "state": "OH",
+  "ap_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/advanced-placement.html",
+  "ib_url": "https://www.bgsu.edu/content/bgsu/en/catalog/academic-policies/international-baccalaureate.html",
+  "caution": true
+ },
+ {
+  "name": "University of Toledo",
+  "state": "OH",
+  "ap_url": "https://www.utoledo.edu/offices/registrar/student_records/advan_credits.html",
+  "ib_url": "https://www.utoledo.edu/offices/registrar/student_records/internationalbaccalaureate.html",
+  "caution": true
+ },
+ {
+  "name": "University of Akron",
+  "state": "OH",
+  "ap_url": "https://bulletin.uakron.edu/undergraduate/important-policies/alternative-credit-options/",
+  "ib_url": null
+ },
+ {
+  "name": "Ball State University",
+  "state": "IN",
+  "ap_url": "https://bsu.smartcatalogiq.com/2025-2026/undergraduate-catalog/admissions/credit-for-prior-learning",
+  "ib_url": null
+ },
+ {
+  "name": "University of Memphis",
+  "state": "TN",
+  "ap_url": "https://www.memphis.edu/priorlearning/creditbyexam.php",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Florida Atlantic University",
+  "state": "FL",
+  "ap_url": "https://www.fau.edu/admissions/ap/",
+  "ib_url": "https://www.fau.edu/admissions/freshman/how-to-apply/credit-by-exam/"
+ },
+ {
+  "name": "University of North Carolina at Charlotte",
+  "state": "NC",
+  "ap_url": "https://admissions.charlotte.edu/apply/credit-tests/ap-credit/",
+  "ib_url": null
+ },
+ {
+  "name": "University of North Carolina at Greensboro",
+  "state": "NC",
+  "ap_url": "https://reg.uncg.edu/transfer-articulation/transfer-credit-policies/?panel=0",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "East Carolina University",
+  "state": "NC",
+  "ap_url": "https://transfer.ecu.edu/transfer-policies/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Appalachian State University",
+  "state": "NC",
+  "ap_url": "https://transfer.appstate.edu/node/443",
+  "ib_url": "https://admissions.appstate.edu/node/169"
+ },
+ {
+  "name": "University of Alabama at Birmingham",
+  "state": "AL",
+  "ap_url": "https://www.uab.edu/admissions/apply/credit-equivalencies",
+  "ib_url": null
+ },
+ {
+  "name": "University of Texas at Arlington",
+  "state": "TX",
+  "ap_url": "https://uta.edu/student-success/resources/testing-services/credit-by-examination/precollege-credit",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Texas at San Antonio",
+  "state": "TX",
+  "ap_url": "https://catalog.utsa.edu/undergraduate/nationalstandardizedtests/",
+  "ib_url": null
+ },
+ {
+  "name": "University of North Texas",
+  "state": "TX",
+  "ap_url": "https://cos.unt.edu/advising/advising-resources/transfer-credit-and-credit-by-exam.html",
+  "ib_url": null
+ },
+ {
+  "name": "Texas State University",
+  "state": "TX",
+  "ap_url": "https://txst.edu/temc/services/testing-lab-services/exams-for-credit/ap.html",
+  "ib_url": "https://txst.edu/temc/services/testing-lab-services/exams-for-credit/ib.html"
+ },
+ {
+  "name": "Portland State University",
+  "state": "OR",
+  "ap_url": "https://www.pdx.edu/admissions/advanced-placement",
+  "ib_url": "https://www.pdx.edu/undergraduate-admissions/international-baccalaureate-credit"
+ },
+ {
+  "name": "University of Nevada, Reno",
+  "state": "NV",
+  "ap_url": "https://www.unr.edu/transfer/credits",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Nevada, Las Vegas",
+  "state": "NV",
+  "ap_url": "https://unlv.edu/advising/incoming/test-credits",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Northern Arizona University",
+  "state": "AZ",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "Utah State University",
+  "state": "UT",
+  "ap_url": "https://www.usu.edu/registrar/transfer/ap-exam",
+  "ib_url": "https://www.usu.edu/registrar/transfer/ibo"
+ },
+ {
+  "name": "University of Montana",
+  "state": "MT",
+  "ap_url": "https://www.umt.edu/admissions/admission-requirements/advanced-credits/ap.php",
+  "ib_url": "https://www.umt.edu/admissions/admission-requirements/advanced-credits/ib.php"
+ },
+ {
+  "name": "University of North Dakota",
+  "state": "ND",
+  "ap_url": "https://www.und.edu/admissions/freshmen/advanced-coursework.html",
+  "ib_url": null
+ },
+ {
+  "name": "North Dakota State University",
+  "state": "ND",
+  "ap_url": "https://catalog.ndsu.edu/academic-policies/undergraduate-policies/credit-for-prior-learning/",
+  "ib_url": "https://catalog.ndsu.edu/academic-policies/undergraduate-policies/credit-for-prior-learning/credit-for-prior-learning_ibtext.pdf"
+ },
+ {
+  "name": "University of South Dakota",
+  "state": "SD",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "South Dakota State University",
+  "state": "SD",
+  "ap_url": "https://www.sdstate.edu/admissions/transferring-credits",
+  "ib_url": null
+ },
+ {
+  "name": "Illinois State University",
+  "state": "IL",
+  "ap_url": "https://illinoisstate.edu/catalog/undergraduate/academic-practices-policies/advanced-placement",
+  "ib_url": "https://illinoisstate.edu/catalog/undergraduate/academic-practices-policies/international-baccalaureate"
+ },
+ {
+  "name": "Northern Illinois University",
+  "state": "IL",
+  "ap_url": "https://admissions.niu.edu/admissions/apply/credit/index.shtml",
+  "ib_url": "https://www.niu.edu/testing/credit-by-exam/international-baccalaureate.shtml",
+  "caution": true
+ },
+ {
+  "name": "Southern Illinois University Carbondale",
+  "state": "IL",
+  "ap_url": "https://registrar.siu.edu/articulation/nontraditional/ap.php",
+  "ib_url": "https://registrar.siu.edu/articulation/nontraditional/ib-credit.php"
+ },
+ {
+  "name": "University of Missouri-Kansas City",
+  "state": "MO",
+  "ap_url": "https://www.umkc.edu/registrar/transfer-credit/test-credit.html",
+  "ib_url": null
+ },
+ {
+  "name": "Missouri University of Science and Technology",
+  "state": "MO",
+  "ap_url": "https://futurestudents.mst.edu/admissions/transfer/credit-by-exam",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of New Orleans",
+  "state": "LA",
+  "ap_url": "https://www.uno.edu/admissions/ap-exam-equivalency-chart",
+  "ib_url": "https://www.uno.edu/admissions/apply-international-student/international-baccalaureate"
+ },
+ {
+  "name": "University of Southern Mississippi",
+  "state": "MS",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "University of Massachusetts Lowell",
+  "state": "MA",
+  "ap_url": "https://www.uml.edu/Catalog/Undergraduate/Policies/Admissions-Policies/Advanced-Placement-Policies.aspx",
+  "ib_url": null
+ },
+ {
+  "name": "University of Massachusetts Boston",
+  "state": "MA",
+  "ap_url": "https://www.umb.edu/registrar/policies/ap-credit-chart/",
+  "ib_url": "https://www.umb.edu/admissions/admitted-students/checklist/advanced-credits/"
+ },
+ {
+  "name": "University of Massachusetts Dartmouth",
+  "state": "MA",
+  "ap_url": "https://www.umassd.edu/registrar/credit/advanced-placement/",
+  "ib_url": "https://www.umassd.edu/registrar/credit/ib-credit/"
+ },
+ {
+  "name": "Suffolk University",
+  "state": "MA",
+  "ap_url": "https://www.suffolk.edu/admission/undergraduate/29453.php",
+  "ib_url": "https://www.suffolk.edu/undergraduate-admission/apply/ib-a-levels-or-national-exam-policy"
+ },
+ {
+  "name": "Simmons University",
+  "state": "MA",
+  "ap_url": "https://www.simmons.edu/academics/registrar/credits-requirements/transferring",
+  "ib_url": "https://www.simmons.edu/sites/default/files/2025-04/current-ib-equivalencies.pdf"
+ },
+ {
+  "name": "Adelphi University",
+  "state": "NY",
+  "ap_url": "https://www.adelphi.edu/admissions/transfer/apply/transfer-credits/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "St. John's University (New York)",
+  "state": "NY",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "The New School",
+  "state": "NY",
+  "ap_url": "https://www.newschool.edu/registrar/transfer-credit/",
+  "ib_url": null,
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "Clarkson University",
+  "state": "NY",
+  "ap_url": "https://www.clarkson.edu/student-achievement-services-sas/ap-credit-transfer-information",
+  "ib_url": null
+ },
+ {
+  "name": "St. John Fisher University",
+  "state": "NY",
+  "ap_url": "https://www.sjf.edu/admissions-aid/freshman-admissions/applying-to-fisher/credit-by-examination",
+  "ib_url": null
+ },
+ {
+  "name": "Long Island University",
+  "state": "NY",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "CUNY City College of New York",
+  "state": "NY",
+  "ap_url": "https://www.ccny.cuny.edu/admissions/advanced-placement-ap-equivalencies-guidelines",
+  "ib_url": "https://www.ccny.cuny.edu/admissions/international-baccalaureate-ib-equivalencies-guidelines",
+  "unchecked": true
+ },
+ {
+  "name": "Quinnipiac University",
+  "state": "CT",
+  "ap_url": "https://handbook.qu.edu/general-information/admissions/advanced-standing-placement/advanced-standing-placement.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Hartford",
+  "state": "CT",
+  "ap_url": "https://www.hartford.edu/admission/undergraduate/_files/ap-credits-from-testing-1-28-24.pdf",
+  "ib_url": "https://www.hartford.edu/admission/_files/UniversityIBPolicy.pdf",
+  "caution": true
+ },
+ {
+  "name": "University of Bridgeport",
+  "state": "CT",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "Fairfield University",
+  "state": "CT",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "Sacred Heart University",
+  "state": "CT",
+  "ap_url": "https://www.sacredheart.edu/admissions--aid/undergraduate-admissions/freshman-admission/apib-credit-policies",
+  "ib_url": null
+ },
+ {
+  "name": "Seton Hill University",
+  "state": "PA",
+  "ap_url": "https://www.setonhill.edu/_media/documents/AP_Exam_Requirements_and_Credits.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Widener University",
+  "state": "PA",
+  "ap_url": "https://www.widener.edu/ap-ib-dual-enrollment-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Robert Morris University",
+  "state": "PA",
+  "ap_url": "https://rmu.edu/admissions/undergraduate/ap-ib-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Saint Joseph's University",
+  "state": "PA",
+  "ap_url": "https://www.sju.edu/offices/advising/resources/ap-credits",
+  "ib_url": "https://www.sju.edu/credits",
+  "caution": true
+ },
+ {
+  "name": "Thomas Jefferson University",
+  "state": "PA",
+  "ap_url": "https://jefferson.edu/life-at-jefferson/handbooks/policies/undergraduate-policies/advanced-placement.html",
+  "ib_url": null
+ },
+ {
+  "name": "Indiana University of Pennsylvania",
+  "state": "PA",
+  "ap_url": "https://www.iup.edu/admissions/undergraduate/apply-next-steps/freshmen/freshmen-with-college-credits.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "West Chester University",
+  "state": "PA",
+  "ap_url": "https://www.wcupa.edu/registrar/transfer/testCredit.aspx",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Kutztown University",
+  "state": "PA",
+  "ap_url": "https://www.kutztown.edu/about-ku/administrative-offices/registrar/transfer-credit-center/advanced-placement-(ap)-credits.html",
+  "ib_url": "https://kutztown.edu/about-ku/administrative-offices/registrar/transfer-credit-center/dsstib.html"
+ },
+ {
+  "name": "Millersville University",
+  "state": "PA",
+  "ap_url": "https://millersville.edu/admissions/undergrad/basics/advanced-placement-scores.php",
+  "ib_url": "https://www.millersville.edu/admissions/undergrad/basics/ib-credit.php"
+ },
+ {
+  "name": "Shippensburg University",
+  "state": "PA",
+  "ap_url": "https://www.ship.edu/admissions/clep_credit_ap_credit/",
+  "ib_url": "https://www.ship.edu/admissions/undergraduate/international_baccalaureate_program_ib"
+ },
+ {
+  "name": "Liberty University",
+  "state": "VA",
+  "ap_url": "https://www.liberty.edu/registrar/credit-by-exam-or-test/ap-exams/",
+  "ib_url": "https://www.liberty.edu/registrar/credit-by-exam-or-test/international-baccalaureate/"
+ },
+ {
+  "name": "Regent University",
+  "state": "VA",
+  "ap_url": "https://www.regent.edu/admissions-aid/transfer-credits/",
+  "ib_url": "https://www.regent.edu/wp-content/uploads/2021/05/IB-Exam-Credits.pdf",
+  "caution": true
+ },
+ {
+  "name": "Radford University",
+  "state": "VA",
+  "ap_url": "https://radford.edu/admissions/transfer/credit-resources.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Mary Washington",
+  "state": "VA",
+  "ap_url": "https://catalog.umw.edu/undergraduate/admission-enrollment/advanced-placement-international-baccalaureate-cambridge-credits/",
+  "ib_url": null
+ },
+ {
+  "name": "Christopher Newport University",
+  "state": "VA",
+  "ap_url": "https://cnu.edu/registrar/placement",
+  "ib_url": "https://www.cnu.edu/registrar/_pdf/cnu-ib_score_chart.pdf",
+  "caution": true
+ },
+ {
+  "name": "University of Richmond",
+  "state": "VA",
+  "ap_url": "https://registrar.richmond.edu/services/policies/creditbyexamyear/exam-credit_2026policy.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Washington and Lee University",
+  "state": "VA",
+  "ap_url": "https://my.wlu.edu/university-registrar/policies-and-procedures/credit-from-away-ap",
+  "ib_url": "https://my.wlu.edu/university-registrar/policies-and-procedures/credit-from-away-ib"
+ },
+ {
+  "name": "Frostburg State University",
+  "state": "MD",
+  "ap_url": "https://frostburg.edu/admissions-and-cost/undergraduate/apply/ap-ib-clep-credit.php",
+  "ib_url": null
+ },
+ {
+  "name": "Salisbury University",
+  "state": "MD",
+  "ap_url": "https://salisbury.edu/admissions/freshman-students/credit-by-exam.aspx",
+  "ib_url": null
+ },
+ {
+  "name": "Bowie State University",
+  "state": "MD",
+  "ap_url": null,
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Coppin State University",
+  "state": "MD",
+  "ap_url": "https://www.coppin.edu/admissions/advanced-placement-ap-and-prior-learning-credit",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "University of Maryland Eastern Shore",
+  "state": "MD",
+  "ap_url": "https://wwwcp.umes.edu/registrar/wp-content/uploads/sites/129/2024/10/4.2-Prior-Learning-Policy.docx-1-1.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "St. Mary's College of Maryland",
+  "state": "MD",
+  "ap_url": "https://www.smcm.edu/office-student-success-services/students/clep-ap-and-ib-exam-equivalencies/",
+  "ib_url": null
+ },
+ {
+  "name": "Loyola University Maryland",
+  "state": "MD",
+  "ap_url": "https://loyola.edu/department/academic-advising/students/first-year/ap-ib-college-courses",
+  "ib_url": null
+ },
+ {
+  "name": "Hood College",
+  "state": "MD",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "Goucher College",
+  "state": "MD",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "McDaniel College",
+  "state": "MD",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "Stevenson University",
+  "state": "MD",
+  "ap_url": "https://www.stevenson.edu/admissions-aid/how-apply/advanced-placement/",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "Mount St. Mary's University",
+  "state": "MD",
+  "ap_url": null,
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Washington College",
+  "state": "MD",
+  "ap_url": "https://www.washcoll.edu/people_departments/offices/registrar/advanced-standing.php",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of Maryland Global Campus",
+  "state": "MD",
+  "ap_url": "https://www.umgc.edu/transfers-and-credits/fast-paths-to-credit/credit-by-exam/ap",
+  "ib_url": "https://www.umgc.edu/transfers-and-credits/fast-paths-to-credit/credit-by-exam/international-baccalaureate"
+ },
+ {
+  "name": "Montgomery College",
+  "state": "MD",
+  "ap_url": "https://montgomerycollege.edu/academics/credit-for-prior-learning",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Gallaudet University",
+  "state": "DC",
+  "ap_url": "https://gallaudet.edu/registrar/transfer-credits/advanced-placement-tests",
+  "ib_url": "https://gallaudet.edu/registrar/transfer-credits/international-credits/",
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "Trinity Washington University",
+  "state": "DC",
+  "ap_url": "https://discover.trinitydc.edu/policies/transfer-credit-policy/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "University of the District of Columbia",
+  "state": "DC",
+  "ap_url": "https://www.udc.edu/admissions/transfer-students/transfer-credit-policy",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Kean University",
+  "state": "NJ",
+  "ap_url": "https://www.kean.edu/academics/general-studies/advanced-placement-ap-credits",
+  "ib_url": null
+ },
+ {
+  "name": "Ramapo College of New Jersey",
+  "state": "NJ",
+  "ap_url": "https://www.ramapo.edu/undergraduate/wp-content/uploads/sites/283/2023/05/AP-Credit-Chart.pdf",
+  "ib_url": null
+ },
+ {
+  "name": "Stockton University",
+  "state": "NJ",
+  "ap_url": "https://www.stockton.edu/academic-advising/academic-information/advanced-placement-credits.html",
+  "ib_url": null
+ },
+ {
+  "name": "The College of New Jersey",
+  "state": "NJ",
+  "ap_url": "https://advisingresources.tcnj.edu/?p=70",
+  "ib_url": null,
+  "unchecked": true
+ },
+ {
+  "name": "William Paterson University",
+  "state": "NJ",
+  "ap_url": "https://www.wpunj.edu/admissions/undergraduate/accepted-students/advanced-placement-information",
+  "ib_url": "https://www.wpunj.edu/admissions/undergraduate/accepted-students/international-baccalaureate-equivalencies"
+ },
+ {
+  "name": "New Jersey City University (merged into Kean University, Summer 2026)",
+  "state": "NJ",
+  "ap_url": "https://www.kean.edu/academics/general-studies/advanced-placement-ap-credits",
+  "ib_url": null
+ },
+ {
+  "name": "Monmouth University",
+  "state": "NJ",
+  "ap_url": "https://catalog.monmouth.edu/undergraduate-catalog/undergraduate-admission/credits-awarded-advanced-placement-exams/",
+  "ib_url": null
+ },
+ {
+  "name": "Fairleigh Dickinson University",
+  "state": "NJ",
+  "ap_url": "https://www.fdu.edu/academics/academic-policies/ap-exam-scores/",
+  "ib_url": "https://www.fdu.edu/academics/academic-policies/international-baccalaureate-courses/"
+ },
+ {
+  "name": "Rider University",
+  "state": "NJ",
+  "ap_url": "https://catalog.rider.edu/policies/undergraduate/advanced-placement-credit",
+  "ib_url": "https://catalog.rider.edu/policies/undergraduate/ib-credits"
+ },
+ {
+  "name": "Drew University",
+  "state": "NJ",
+  "ap_url": "https://drew.edu/?p=46181",
+  "ib_url": "https://drew.edu/?p=16979"
+ },
+ {
+  "name": "Delaware State University",
+  "state": "DE",
+  "ap_url": "https://www.desu.edu/admissions/other-admissions-types/academic-regulations",
+  "ib_url": null,
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "Morehouse College",
+  "state": "GA",
+  "ap_url": "https://morehouse.edu/academics/registrar/academic-policies",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Spelman College",
+  "state": "GA",
+  "ap_url": "https://spelman.edu/admissions/transfer-applicants/transfer-credit-policy.html",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "North Carolina A&T State University",
+  "state": "NC",
+  "ap_url": "https://www.ncat.edu/admissions/transfer-admissions/ap-credit-chart-updated-2026.pdf",
+  "ib_url": null
+ },
+ {
+  "name": "Tuskegee University",
+  "state": "AL",
+  "ap_url": "https://www.tuskegee.edu/academics/Academic_regulations_and_procedures.pdf",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Xavier University of Louisiana",
+  "state": "LA",
+  "ap_url": "https://www.xula.edu/admissions/credit-information.html",
+  "ib_url": "https://www.xula.edu/admissions/ib-credit.html",
+  "caution": true
+ },
+ {
+  "name": "Lafayette College",
+  "state": "PA",
+  "ap_url": "https://registrar.lafayette.edu/additional-resources/ap-ib-exam-information/",
+  "ib_url": null
+ },
+ {
+  "name": "Swarthmore College",
+  "state": "PA",
+  "ap_url": "https://www.swarthmore.edu/registrar/ap-or-ib-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Haverford College",
+  "state": "PA",
+  "ap_url": "https://catalog.haverford.edu/academic-regulations/transfer-credit-policy/",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Bucknell University",
+  "state": "PA",
+  "ap_url": "https://bucknell.edu/azdirectory/registrar/advanced-placement-ap-credit",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Williams College",
+  "state": "MA",
+  "ap_url": "https://registrar.williams.edu/course-registration/first-year-students/first-year-placement-information/",
+  "ib_url": null,
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "Amherst College",
+  "state": "MA",
+  "ap_url": null,
+  "ib_url": null
+ },
+ {
+  "name": "Middlebury College",
+  "state": "VT",
+  "ap_url": "https://www.middlebury.edu/registrar/registration/ap-credit-information",
+  "ib_url": "https://www.middlebury.edu/registrar/registration/ib-credit-information",
+  "unchecked": true
+ },
+ {
+  "name": "Wellesley College",
+  "state": "MA",
+  "ap_url": "https://www.wellesley.edu/registrar/credit/ap",
+  "ib_url": "https://www1.wellesley.edu/registrar/credit/ap-ib-credit",
+  "unchecked": true
+ },
+ {
+  "name": "Bowdoin College",
+  "state": "ME",
+  "ap_url": "https://www.bowdoin.edu/registrar/students/completing-degree/advanced-placement-ib.html",
+  "ib_url": null
+ },
+ {
+  "name": "Pomona College",
+  "state": "CA",
+  "ap_url": "https://catalog.pomona.edu/academicpolicies/academicstandingcredit",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Carleton College",
+  "state": "MN",
+  "ap_url": "https://www.carleton.edu/registrar/academic-term/registration/new-students/first-year/credits-by-examination-ap-ib-and-other-exams/",
+  "ib_url": null
+ },
+ {
+  "name": "Davidson College",
+  "state": "NC",
+  "ap_url": "https://www.davidson.edu/offices-and-services/registrar/transfer-credit/pre-college-credit/ap-exams",
+  "ib_url": "https://www.davidson.edu/offices-and-services/registrar/transfer-credit/pre-college-credit/ib-exams"
+ },
+ {
+  "name": "Colgate University",
+  "state": "NY",
+  "ap_url": "https://www.colgate.edu/about/campus-services-and-resources/transfer-and-pre-matriculation-credit",
+  "ib_url": null,
+  "caution": true
+ },
+ {
+  "name": "Hamilton College",
+  "state": "NY",
+  "ap_url": "https://hamilton.edu/academics/open-curriculum/advising/faculty/ap-and-transfer-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Vassar College",
+  "state": "NY",
+  "ap_url": "https://vassar.edu/node/9331",
+  "ib_url": null
+ },
+ {
+  "name": "Barnard College",
+  "state": "NY",
+  "ap_url": "https://barnard.edu/external-credit",
+  "ib_url": null,
+  "caution": true,
+  "unchecked": true
+ },
+ {
+  "name": "Smith College",
+  "state": "MA",
+  "ap_url": "https://www.smith.edu/node/31956",
+  "ib_url": null
+ },
+ {
+  "name": "Oberlin College",
+  "state": "OH",
+  "ap_url": "https://www.oberlin.edu/registrar/transfer-of-credit/ap-ib-credit",
+  "ib_url": null
+ },
+ {
+  "name": "Grinnell College",
+  "state": "IA",
+  "ap_url": "https://www.grinnell.edu/node/4277",
+  "ib_url": "https://grinnell.edu/node/5293"
+ }
 ]
