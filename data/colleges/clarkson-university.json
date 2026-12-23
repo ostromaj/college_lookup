@@ -1,0 +1,548 @@
+{
+ "id": "clarkson-university",
+ "name": "Clarkson University",
+ "short": "Clarkson",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Clarkson University"
+ ],
+ "coverage": "AP table and IB table on the current AP Credit Transfer Information page (no year printed), plus the 'Advanced Placement Exam Credit Equivalencies' PDF it links for less common AP exams; that PDF is from 2024 by its upload folder (March 2024), and the file itself is dated January 2023. Checked 2026-12-23.",
+ "sources": [
+  {
+   "label": "Clarkson: AP Credit Transfer Information (AP and IB tables)",
+   "url": "https://www.clarkson.edu/admissions-financial-aid/sas/information-new-students/ap-credit-transfer"
+  },
+  {
+   "label": "Clarkson: Advanced Placement Exam Credit Equivalencies (PDF)",
+   "url": "https://www.clarkson.edu/sites/default/files/2024-03/APExamPDF23.pdf"
+  }
+ ],
+ "policy": [
+  "AP score of 4 or higher may receive credit.",
+  "AP, CLEP, IB and other exam credit is limited to a combined 30 credit hours.",
+  "Send official scores to Clarkson (College Board code 2084).",
+  "First-year students must also do satisfactorily on the Math Readiness Survey or the on-campus advanced-standing exam to get MA 131 or MA 132 credit.",
+  "IB credit is granted course by course in consultation with your intended department.",
+  "IB languages: A1 and A2 get Intermediate Language credit (satisfying the Cultures and Society knowledge area); B languages get introductory language credit."
+ ],
+ "ibDiploma": "Clarkson says it recognizes the IB diploma as preparation; credit is listed per Higher Level exam, with no extra diploma credit stated.",
+ "ibNote": "Credit for Higher Level scores of 5-7 only; no advanced credit for Standard (subsidiary) Level.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "HUM1"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "DA 110"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "DA 110"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "ARTS 100"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "DA 110"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "LANG 110"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "EC 151"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "EC 150"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "SC 110"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "LANG 150"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    3,
+    "LANG 151"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL 220"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL 250"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST 100"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST 101"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HIST 220"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "SS 230"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    3,
+    "LANG 152"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "LANG 111"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "LIT 103"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "ARTS 101"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "MA180"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PY 151"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "LANG 153"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "LIT 105"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "STAT 282"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    4,
+    "BY 100, Biology Elective with Lab"
+   ],
+   [
+    "5",
+    10,
+    "BY 140/142 Biology I and BY 160/162 Biology II"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "CM 131 General Chemistry I"
+   ],
+   [
+    "5",
+    8,
+    "CM 131 and CM 132 General Chemistry I and II"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CS 141 Intro to Computer Science"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "COMM 210"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "LIT 101"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    3,
+    "MA 131 Calculus I; MA 131/132 credit also requires satisfactory Math Readiness Survey or on-campus advanced-standing exam"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    3,
+    "MA 131 Calculus I; MA 131/132 credit also requires satisfactory Math Readiness Survey or on-campus advanced-standing exam"
+   ],
+   [
+    "5",
+    6,
+    "MA 131 and MA 132 Calculus I and II; MA 131/132 credit also requires satisfactory Math Readiness Survey or on-campus advanced-standing exam"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PH 131 Physics I"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PH 132 Physics II"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "SC 141 Intro to Physics I; will not replace PH 131 or PH 132, required by many Clarkson majors"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "SC 142 Intro to Physics II; will not replace PH 131 or PH 132, required by many Clarkson majors"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     4,
+     "BY100, Biology Elective with Lab"
+    ],
+    [
+     "6-7",
+     10,
+     "BY 140/142 Biology I and BY 160/162 Biology II"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SB 01 Business Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-6",
+     4,
+     "CM 131 General Chemistry I"
+    ],
+    [
+     "7",
+     8,
+     "CM 131 and CM 132 General Chemistry I and II"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     7,
+     "CS 141 and CS 142"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "TECH 100"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "EC 02 Economics Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "LIT 101 (listed as English A1)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "LIT 101 (listed as English A1)"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SS 230"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "European History: HIST 100"
+    ],
+    [
+     "5-7",
+     3,
+     "History: HIST 101"
+    ],
+    [
+     "5-7",
+     3,
+     "History of the Americas: HIST 102"
+    ],
+    [
+     "5-7",
+     3,
+     "Islamic History: HIST 103"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5",
+     4,
+     "MA 180 (listed as Mathematics HL)"
+    ],
+    [
+     "6-7",
+     3,
+     "MA 131 Calculus I (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5",
+     4,
+     "MA 180 (listed as Mathematics HL)"
+    ],
+    [
+     "6-7",
+     3,
+     "MA 131 Calculus I (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ARTS 200"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHIL 201"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-6",
+     4,
+     "SC 141 Intro to Physics I"
+    ],
+    [
+     "7",
+     8,
+     "SC 141 and SC 142"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5",
+     0,
+     "No credit"
+    ],
+    [
+     "6-7",
+     3,
+     "PY 151"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 200 (listed as Social Anthropology)"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ARTS 100"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Introductory language credit (B languages)"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "id": "adelphi-university",
+ "name": "Adelphi University",
+ "short": "Adelphi",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Adelphi University"
+ ],
+ "coverage": "AP and IB charts on the undergraduate admissions page 'How to Earn College Credits in High School', as posted on 2026-12-23 (no year printed).",
+ "sources": [
+  {
+   "label": "Adelphi: How to Earn College Credits in High School (AP and IB charts)",
+   "url": "https://www.adelphi.edu/admissions/first-year/apply/credit-awarded/"
+  }
+ ],
+ "policy": [
+  "Minimum AP score varies by exam (3 or 4); see each row.",
+  "Up to 30 credits can be earned from exams or college courses completed before finishing high school.",
+  "Once accepted, send your official score report for evaluation.",
+  "IB credit is for Higher Level exams only.",
+  "The IB chart also lists 'Language A1' (ENG107, ENG108; 6 credits) and 'Language A2' (121 and 122 courses in the language; 6 credits), minimum 4.",
+  "The AP chart uses some older exam names (for example 'Latin Literature' and 'Virgil'); ask Adelphi how the current AP Latin exam is credited."
+ ],
+ "ibDiploma": "The page does not mention any extra credit for the IB Diploma.",
+ "ibNote": "Credit only for Higher Level exams (minimum 4 on the chart); Standard Level exams get no credit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "ABC (course code as printed on the chart)"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    6,
+    "ARH"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ART"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ART"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIO111, BIO112"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MTH141"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MTH141, MTH142"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    null,
+    "Seminar and Research count only together (both courses and both exams, Spring 2021 and beyond): 4 credits total, Arts & Sciences general elective"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    null,
+    "Seminar and Research count only together (both courses and both exams, Spring 2021 and beyond): 4 credits total, Arts & Sciences general elective"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "CHE111"
+   ],
+   [
+    "5",
+    8,
+    "CHE111, CHE112"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    6,
+    "CHI111, CHI112"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL260"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CSC171"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSC101"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "ENV102"
+   ],
+   [
+    "4-5",
+    5,
+    "ENV102, (ENV)"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIS102"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    6,
+    "FRE111, FRE112 (listed as 'French Lang (Level 3)')"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    6,
+    "GER111, GER112 (listed as 'German Lang (Level 3)')"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    6,
+    "HIS250, (HIS)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    6,
+    "ITA111, ITA112"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    6,
+    "JPN 111, JPN 112"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "ENG107"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "ENG108"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECA112"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECA111"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    null,
+    "Chart lists 'Music Theory I' (MUA110, 3 cr) and 'Music Theory II' (MUA111, 3 cr) separately, both minimum 3; confirm with college what one AP Music Theory exam earns"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "MTH 140"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHY (listed as 'Physics B (or AP Physics 1 or 2)')"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHY (listed as 'Physics B (or AP Physics 1 or 2)')"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHY"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHY"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PIA101"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    6,
+    "SPA111, SPA112"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    6,
+    "SPA112, SPA121"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MTH113"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "HIS103, HIS104"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL101"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "HIS105, HIS106"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "BIO111, BIO112"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "BUS162, MGT262 (listed as Business & Management)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "CHE111, CHE112"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Latin 111, 112 (listed as Classical Languages: Latin/Greek 111, 112)"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Greek 111, 112 (listed as Classical Languages: Latin/Greek 111, 112)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "CSC171, CSC172"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ART"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ECA111, ECA112"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ENG107, ENG108 (chart lists 'English A1' and 'English A2')"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ENG107, ENG108 (chart lists 'English A1' and 'English A2')"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Arts and Sciences credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "COM"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "History Americas: HIS103, HIS104"
+    ],
+    [
+     "4-7",
+     6,
+     "Islamic History: HIS"
+    ],
+    [
+     "4-7",
+     6,
+     "World History: HIS105, HIS106"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "111 and 112 courses in the language (listed as 'Language B2')"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MTH (listed as Mathematics Higher Level)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MTH (listed as Mathematics Higher Level)"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MUA"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "PHI105, PHI110"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "PHY111, PHY112"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PIA101, (PIA)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ANT105, ANT111"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PFA108, (PFA) (listed as Theatre Arts)"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ARH196, (ARH)"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

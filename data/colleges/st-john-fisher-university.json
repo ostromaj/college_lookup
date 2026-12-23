@@ -1,0 +1,496 @@
+{
+ "id": "st-john-fisher-university",
+ "name": "St. John Fisher University",
+ "short": "St. John Fisher",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "St. John Fisher University"
+ ],
+ "coverage": "AP and IB equivalency tables on the first-year Credit By Examination page, as posted on 2026-12-23 (no year printed).",
+ "sources": [
+  {
+   "label": "St. John Fisher: Credit By Examination (AP, IB, CLEP)",
+   "url": "https://www.sjf.edu/admissions-aid/first-year-admissions/applying-to-fisher/credit-by-examination/"
+  }
+ ],
+ "policy": [
+  "AP credit needs a score of 3 or higher; generally 4 or higher for biology, chemistry, computer science, U.S. history, modern languages, physics and world history.",
+  "Rows marked 'General rule:' have no score printed in the chart; their range comes from the page's general AP minimum.",
+  "Credit is given for only one of AP English Language and AP English Literature.",
+  "Wegmans School of Pharmacy: AP/IB/CLEP can count toward some pre-pharmacy requirements, but not the biology, chemistry or physics courses.",
+  "The IB chart also lists Further Mathematics (5+: MATH 120, 4 credits; 6-7: MATH 120 and 122, 8 credits)."
+ ],
+ "ibDiploma": "The page does not mention any extra credit for the IB Diploma.",
+ "ibNote": "Students typically need 5 or higher (Psychology HL: 4 or higher); the chart lists Higher Level exams only.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "General rule: AFAM 150"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "General rule: POSC Core course (listed as American Government)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "General rule: Non-liberal arts credit (listed as '2D Design or 3D Design')"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "General rule: Non-liberal arts credit (listed as '2D Design or 3D Design')"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "General rule: Non-liberal arts credit"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "General rule: ARTS Core course"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "Liberal arts credit"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    8,
+    "CHEM 103 and CHEM 104 (with labs)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    6,
+    "LCHN 111 and 112"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "General rule: POSC Core course"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CSCI 161"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "General rule: ECON 106"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "General rule: ECON 105"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    6,
+    "General rule: Liberal arts credit and ENGL 150 (credit for only one of the two AP English exams)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "General rule: Liberal arts credit (credit for only one of the two AP English exams)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "General rule: BIOL 101"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST Core course"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    3,
+    "LFRN 112"
+   ],
+   [
+    "5",
+    6,
+    "LFRN 112 and LFRN 211"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    3,
+    "LGRM 112"
+   ],
+   [
+    "5",
+    6,
+    "LGRM 112 and LGRM 211"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "General rule: GEOG Core course"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    3,
+    "LITL 112"
+   ],
+   [
+    "5",
+    6,
+    "LITL 112 and LITL 211"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    6,
+    "LJPN 111 and 112"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    6,
+    "LATN 101 and 102"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    4,
+    "General rule: MATH 120"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 120"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 120 and MATH 122"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "General rule: Liberal arts credit"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "General rule: MATH 119"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 141"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 142"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS Core course"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS Core course"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "General rule: PSYC 100"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "General rule: Liberal arts credit"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    3,
+    "LSPN 112"
+   ],
+   [
+    "5",
+    6,
+    "LSPN 112 and LSPN 211"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "General rule: LSPN 3XX Spanish elective (no score printed; the page says modern language exams generally need 4+)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "General rule: ECON 221"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HIST Core course"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST Core course"
+   ]
+  ]
+ },
+ "ib": {
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH major elective and Core course"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "COMM 1XX"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUSC Core course (printed as 'Music H')"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ARTS Core course"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THEA Core course"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Liberal arts credit"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Non-liberal arts credit"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "CHEM 103 and CHEM 104 (with labs)"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECON 105 and ECON 106"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Liberal arts credit and ENGL 150"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 150"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Elementary II and Intermediate I, e.g. LSPN 112 and 211 (listed as Foreign Language, 'Language HL')"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "HIST 103 and HIST 104 (U.S. History)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 120 (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 120 (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GREK 101"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "LATN 101"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHIL 123"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSYC 100"
+    ]
+   ]
+  }
+ }
+}
