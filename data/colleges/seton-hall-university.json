@@ -1,0 +1,333 @@
+{
+ "id": "seton-hall-university",
+ "name": "Seton Hall University",
+ "aliases": [
+  "Seton Hall University"
+ ],
+ "short": "Seton Hall",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "AP: Seton Hall AP Equivalents chart labeled Fall 2023 (the chart the current online catalogue links to). IB: general statements in the catalogue and admissions FAQ; no IB course chart.",
+ "sources": [
+  {
+   "label": "Seton Hall undergraduate catalogue: Admission (Credit by Examination, IB)",
+   "url": "https://catalogue.shu.edu/undergraduate/enrollment-services/admission/"
+  },
+  {
+   "label": "Seton Hall AP Credit Chart (Fall 2023)",
+   "url": "https://www.shu.edu/documents/AP-Credit-Chart.pdf"
+  },
+  {
+   "label": "Seton Hall Undergraduate Admissions FAQ (AP/IB)",
+   "url": "https://www.shu.edu/undergraduate-admissions/frequently-asked-questions.html"
+  },
+  {
+   "label": "Seton Hall eRepository: 2026 Faculty Senate motion on IB scores (listing only; text restricted)",
+   "url": "https://scholarship.shu.edu/faculty-senate-resolutions/599"
+  }
+ ],
+ "policy": [
+  "An IB policy change was under review in 2026 (Faculty Senate motion on IB scores; its text and outcome are not public). Confirm the current IB rule.",
+  "AP: scores of 4 or 5 earn credit.",
+  "Max 30 credits through examinations (AP, CLEP, IB); entering freshmen may transfer at most 45 credits in total.",
+  "Some majors do not accept certain AP credit; see the notes on each exam.",
+  "The AP chart is dated Fall 2023; the university reserves the right to change course equivalents.",
+  "IB: higher-level exams only, grades 5, 6 or 7; some departments and programs require 6 or 7. No subject-by-subject IB chart is published on the pages checked.",
+  "The admissions FAQ says IB credit needs a higher-level grade of 6 or higher, while the catalogue allows 5. Confirm a grade of 5 with the college."
+ ],
+ "ibDiploma": "The sources checked give no extra credit for the Diploma; IB credit is described per higher-level exam.",
+ "ibNote": "Only HL exams count. The catalogue says 5 or higher (some departments require 6 or 7); the admissions FAQ says 6 or higher.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "ARTH 1101"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "MUTH 2500 (3 cr). Aural subscore 4+: MUTH 2501 (1 cr); nonaural subscore 4+: MUTH elective (1 cr)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "ADIM 1223"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "ADIM elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "ADIM 1110"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 1201"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 2101"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS elective"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "GENL elective"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    6,
+    "GENL elective"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "GENL elective (listed as History, World)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "GENL elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 1403"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 1402"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 1101 (no AP transfer credit for majors coded SOBT)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLS 1211"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 1401"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    4,
+    "MATH 1401 (a Calculus AB subscore of 4+ also earns MATH 1401, 4 cr)"
+   ],
+   [
+    "5",
+    8,
+    "MATH 1401-1411"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "MATH 1101 (no AP transfer credit for majors coded SOBT)"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSAS elective"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    3,
+    "BIOL 1101"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    6,
+    "CHEM 1101 + 3 cr CHEM elective"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "ENVL elective"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 1701-1811 (not allowed for majors coded BIOT, BIOZ, BIAZ, SOBZ)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 1702-1812 (not allowed for majors coded BIOT)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    "4-5",
+    "PHYS, PHYE, MATH and CHAC majors: PHYS 1705+1815 (5 cr). CHEM, BIOL and all other majors: PHYS 1701+1811 (4 cr). The chart prints a BIOT, BIOZ, BIAZ, SOBZ restriction beside the neighboring Physics B line; confirm if you are in one of those"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS, PHYE, MATH and CHAC majors: PHYS 1706+1816. CHEM, BIOL and all other majors: PHYS 1702+1812. The chart prints a BIOT, BIOZ, BIAZ, SOBZ restriction beside the neighboring Physics B line; confirm if you are in one of those"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4",
+    6,
+    "CHIN 1102-1103"
+   ],
+   [
+    "5",
+    6,
+    "CHIN 2010-2012"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    6,
+    "FREN 2001-2002"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    6,
+    "GERM 2001-2002"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    6,
+    "ITAL 1001-1002"
+   ],
+   [
+    "5",
+    6,
+    "ITAL 2001-2002"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    6,
+    "JAPN 1102-1103"
+   ],
+   [
+    "5",
+    6,
+    "JAPN 2101-2102"
+   ]
+  ],
+  "Latin": [
+   [
+    "4",
+    6,
+    "LATN 1101-1102"
+   ],
+   [
+    "5",
+    6,
+    "LATN 2101-2102"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 2001-2002"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 3311 + 3 cr SPAN elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5",
+     null,
+     "HL placement and credit per the catalogue, but the admissions FAQ says 6 or higher and a 2026 policy change was under review. Confirm with college"
+    ],
+    [
+     "6-7",
+     null,
+     "HL placement and credit; confirm course and credits with college"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "id": "pace-university",
+ "name": "Pace University",
+ "aliases": [
+  "Pace University"
+ ],
+ "short": "Pace",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "AP: chart dated 8/10/2026, published by Dyson College of Arts and Sciences on its University Core Curriculum page (Pace Admission points all applicants to it); the chart does not say whether other schools' majors treat awards differently. IB: general statement in the online catalog and admission pages; no IB course chart.",
+ "sources": [
+  {
+   "label": "Pace AP Equivalencies (Dyson College, 8/10/2026)",
+   "url": "https://www.pace.edu/sites/default/files/2026-08/dyson-advanced-placement-courses.pdf"
+  },
+  {
+   "label": "Pace Admission: AP, IB and college credits",
+   "url": "https://www.pace.edu/admission-and-aid/undergraduate-admission/how-apply/ap-ib-and-college-credits"
+  },
+  {
+   "label": "Pace 2026-2027 catalog: Transfer Credit Policy",
+   "url": "https://catalog.pace.edu/undergraduate/academic/academic-policies-general-regulations/transfer-credit-policy/"
+  },
+  {
+   "label": "Pace University Core Curriculum (Dyson): AP Exam Equivalencies",
+   "url": "https://www.pace.edu/dyson/about-dyson/university-core-curriculum"
+  },
+  {
+   "label": "Pace catalog: University Core Curriculum Policies",
+   "url": "https://catalog.pace.edu/undergraduate/schools/dyson-college-arts-sciences/university-core-curriculum/"
+  }
+ ],
+ "policy": [
+  "AP: 4 or 5 may earn credit; Computer Science A accepts 3.",
+  "Max 30 credits from standardized exams (AP, IB, CLEP and others).",
+  "Submit scores at least two weeks before orientation; AP scores go through College Board.",
+  "If you took an AP exam that isn't on the chart, call the Admission Office.",
+  "IB: Higher Level only, scores 4-7 may be awarded transfer credit; credit depends on subject and score.",
+  "French, German and Spanish AP: the chart lists 3 credits, but the core curriculum catalog says 4 or 5 gives 6 credits. Confirm with Pace."
+ ],
+ "ibDiploma": "The sources checked give no extra credit for the Diploma; IB credit is described per higher-level exam.",
+ "ibNote": "HL only: 4, 5, 6 or 7 may earn credit.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "Free elective"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "ART 164 Principles of Design"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "ART 169 3D Design"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "ART 140 Drawing I"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIO 101 & 102 General Biology I and II"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MAT 131 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MAT 131 & 132 Calculus I & II (an AB subscore of 4+ earns MAT 131, 4 cr)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    9,
+    "CHE 111 & 112 General Chemistry I and II. Nursing majors instead: CHE 101 or CHE 110 (3 cr)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "CHI 280 Intensive Review of Chinese"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL 101"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    4,
+    "CS 121 Computer Programming"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CIS 101 Intro to Computing"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    4,
+    "ENG 120 Critical Writing"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "LIT 211D Literature elective"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "ENV 100"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    6,
+    "HIS 103 & 104 History of Western Civilization"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "FRE 280 (the 2026 chart says 3 credits; the core curriculum catalog says 6 for French, German or Spanish AP — confirm)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    3,
+    "GER 280 (the 2026 chart says 3 credits; the core curriculum catalog says 6 for French, German or Spanish AP — confirm)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "ANT 226 Environmental Anthropology"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    3,
+    "ITA 280"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "JPN 280"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "LAT 280"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECO 105"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECO 106"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "Literature and Art elective: MUS (LA MUS)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    8,
+    "PHY 111 & 112 General Physics I & II (same award is listed for both Physics C exams — confirm if you have both)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    8,
+    "PHY 111 & 112 General Physics I & II (same award is listed for both Physics C exams — confirm if you have both)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHY 101 College Physics 1"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHY 102 College Physics II"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    4,
+    "PSY 112 Introduction to Psychology"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "SPA 280 (the 2026 chart says 3 credits; the core curriculum catalog says 6 for French, German or Spanish AP — confirm)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "SPA 280 (the 2026 chart says 3 credits; the core curriculum catalog says 6 for French, German or Spanish AP — confirm)"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    3,
+    "GEN 000"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    3,
+    "GEN 000"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "MAT 134 Intro to Probability & Statistics"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL 111 American Government & Political Institutions"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "HIS 111 & 112 American Civilization"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "HIS 107 & 108 World Civilization (listed as World History)"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "May be awarded transfer credit; course and credits depend on subject and score (no chart published)"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

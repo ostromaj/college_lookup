@@ -1,0 +1,1025 @@
+{
+ "id": "rowan-university",
+ "name": "Rowan University",
+ "aliases": [
+  "Rowan University"
+ ],
+ "short": "Rowan",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "AP: Rowan AP Equivalents Guide updated 4/10/26. IB: Rowan IB Equivalents Guide dated 9/30/21 (still the one linked by the Registrar).",
+ "sources": [
+  {
+   "label": "Rowan Registrar: Non-traditional credit (AP, IB)",
+   "url": "https://sites.rowan.edu/registrar/transferring-credits/non-traditional-transfer-credits.html"
+  },
+  {
+   "label": "Rowan AP Equivalents Guide (4/10/26)",
+   "url": "https://sites.rowan.edu/registrar/_docs/ap-equivalent-guide-updated-4.10.26.pdf"
+  },
+  {
+   "label": "Rowan IB Equivalents Guide (9/30/21)",
+   "url": "https://sites.rowan.edu/registrar/_docs/ib-equivalency-guide-9-30-21.pdf"
+  }
+ ],
+ "policy": [
+  "AP: minimum score 3; some awards need more.",
+  "AP scores must be sent directly from the College Board; final approval may vary by department.",
+  "AP credit is recorded as transfer credit, counts toward graduation but not GPA, and is removed if you later earn credit for the equivalent course.",
+  "Departments may re-evaluate and change awards.",
+  "IB guide is from 2021; confirm current awards with the Registrar.",
+  "The IB guide also lists Further Mathematics HL, World Arts and Cultures SL, a general Mathematics HL row (11 cr), and Danish, Dutch, Finnish, Indonesian and Norwegian B."
+ ],
+ "ibDiploma": "The sources checked give no extra credit for the Diploma; credit is listed per exam.",
+ "ibNote": "Most subjects are listed for HL only (usually 5+; Computer Science 4+). Language B and Latin (and World Arts and Cultures) also earn credit at SL with 5+.",
+ "ap": {
+  "Research": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4-5",
+    3,
+    "COMP 01112 College Composition II"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-4",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "5",
+    3,
+    "COMP 01112 College Composition II"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ARHS 03130 Art History"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4-5",
+    3,
+    "MUS 04118 Music Fundamentals"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "INTR 99070 free elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "INTR 99070 free elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "INTR 99070 free elective"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "COMP 01111 College Composition I"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 02123 Topics in Literature"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSC 07230 Comparative Political Systems"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIST 05101 Western Civilization Since 1660"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 16110 Cultural Geography"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 04101 Macroeconomics"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 04102 Microeconomics"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 01107 Essentials of Psychology"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSC 07110 American Government"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    3,
+    "HIST 05151 US History since 1865"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 05120 World History Since 1500"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4-5",
+    3,
+    "AFST 11104 Intro to Africana Studies"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 01122 Pre-Calculus"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH 01075 GE Math Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 01130 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    3,
+    "MATH 01075 GE Math Elective; with an AB subscore of 4 or 5, MATH 01130 Calculus I (4 cr) instead"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 01130 Calculus I & MATH 01131 Calculus II"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    3,
+    "CS 01101 Computer Science Principles (the chart lists only a score of 3; confirm 4-5 with college)"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "CS 01104 Intro to Scientific Programming"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "STAT 02260 Statistics I"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4",
+    4,
+    "BIOL 01100 Biology I"
+   ],
+   [
+    "5",
+    8,
+    "BIOL 01100 & 01101 Biology I & II"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CHEM 05100 Essentials of General Chemistry"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 06100 Chemistry I"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 06100 & 06101 Chemistry I & II"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-4",
+    3,
+    "EVSC 01121 Global Enviro Change"
+   ],
+   [
+    "5",
+    4,
+    "BIOL 20330 Environmental Science"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    3,
+    "ASTR 17071 Non-Lab Science Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 00075 GE Physics Elective. With 4-5 on both Physics 1 and 2, presented together: PHYS 00210 & 00211 (8 cr total)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    3,
+    "ASTR 17071 Non-Lab Science Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 00075 GE Physics Elective. With 4-5 on both Physics 1 and 2, presented together: PHYS 00210 & 00211 (8 cr total)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 00222 Intro to Electricity/Magnetism"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    3,
+    "INTR 99070 free elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 00220 Introductory Mechanics"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "CHIN 07101 Elementary Chinese I"
+   ],
+   [
+    "4",
+    6,
+    "CHIN 07101 & CHIN 07102 Elementary Chinese I & II"
+   ],
+   [
+    "5",
+    9,
+    "CHIN 07101, CHIN 07102 & CHIN 07201: Elementary Chinese I & II, Intermediate Chinese I"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 02101 Elementary French I"
+   ],
+   [
+    "4",
+    6,
+    "FREN 02101 & FREN 02102 Elementary French I & II"
+   ],
+   [
+    "5",
+    9,
+    "FREN 02101, FREN 02102 & FREN 02201: Elementary French I & II, Intermediate French I"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GERM 03101 Elementary German I"
+   ],
+   [
+    "4",
+    6,
+    "GERM 03101 & GERM 03102 Elementary German I & II"
+   ],
+   [
+    "5",
+    9,
+    "GERM 03101, GERM 03102 & GERM 03201: Elementary German I & II, Intermediate German I"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    6,
+    "ITAL 04101 & 04102 Elementary Italian I & II"
+   ],
+   [
+    "4",
+    9,
+    "ITAL 04101, 04102 & 04201"
+   ],
+   [
+    "5",
+    12,
+    "ITAL 04101, 04102, 04201 & 04211 (through Intermediate Italian II)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    6,
+    "JAPA 08101 & 08102 Elementary Japanese I & II"
+   ],
+   [
+    "4",
+    9,
+    "JAPA 08101, 08102 & 08201"
+   ],
+   [
+    "5",
+    12,
+    "JAPA 08101, 08102, 08201 & 08211 (through Intermediate Japanese II)"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "LAT 09101 Elementary Latin I"
+   ],
+   [
+    "4",
+    6,
+    "LAT 09101 & 09102"
+   ],
+   [
+    "5",
+    9,
+    "LAT 09101, 09102 & 09201"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 05101 Spanish I"
+   ],
+   [
+    "4",
+    6,
+    "SPAN 05101 & 05102 Spanish I & II"
+   ],
+   [
+    "5",
+    9,
+    "SPAN 05101, 05102 & 05201 Spanish I-III"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 05212 Spanish Reading and Composition"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 05212 & 05301"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "BIOL 01100 & 01101 Biology I & II"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BUS 01105 Business Perspectives"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CHEM 06100 Chemistry I"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 06100 & 06101 Chemistry I & II"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     9,
+     "CS 01077 CS elective, CS 01101 CS Principles, CS 01102 Intro to Programming"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THD 08135 Elements of Dance"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ENGR 01101 & 01102 First Year Engineering Clinic I & II"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECON 04101 & 04102 Macro & Microeconomics"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENST 94075 Environmental Studies elective"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "RTF 03370 Film Production I"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GEOG 16100 & 16131"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "POSC 07230 & 07075"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Africa or Asia/Oceania: HIST 05120 World History Since 1500. Americas: HIST 05101 (titled US History Since 1865). Europe: HIST 05101 (titled Western Civilization Since 1660)"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MIS 02234 Management Information Systems (listed as Information Technology in Global Society)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "COMP 01111 College Composition I + ENGL 02075 elective (listed as Language A: Language and Literature)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 02123 Topics in Literature (listed as Language A: Literature)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "MATH 01130 & 01131 Calculus I & II"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "MATH 01210 Linear Algebra & MATH 03150 Discrete Math"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUS 04118 Music Fundamentals"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PHIL 09120 & 09110"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PHYS 00210 & 00211 Physics I & II without Calculus"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PSY 01107 & 01075"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ANTH 02202 & 02075"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THD 07215 Experiencing Acting"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     9,
+     "ART 09301, ART 02100 & ART 02240"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "ARAB: through Intermediate II"
+    ],
+    [
+     "6-7",
+     15,
+     "ARAB: through Intermediate II plus a further course"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "ARAB: through Intermediate I"
+    ],
+    [
+     "6-7",
+     12,
+     "ARAB: through Intermediate II"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "FREN: through Intermediate II"
+    ],
+    [
+     "6-7",
+     15,
+     "FREN: through Intermediate II plus a further course"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "FREN: through Intermediate I"
+    ],
+    [
+     "6-7",
+     12,
+     "FREN: through Intermediate II"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "GERM: through Intermediate II"
+    ],
+    [
+     "6-7",
+     15,
+     "GERM: through Intermediate II plus a further course"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "GERM: through Intermediate I"
+    ],
+    [
+     "6-7",
+     12,
+     "GERM: through Intermediate II"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "ITAL: through Intermediate II"
+    ],
+    [
+     "6-7",
+     15,
+     "ITAL: through Intermediate II plus a further course"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "ITAL: through Intermediate I"
+    ],
+    [
+     "6-7",
+     12,
+     "ITAL: through Intermediate II"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "JAPA: through Intermediate II"
+    ],
+    [
+     "6-7",
+     15,
+     "JAPA: through Intermediate II plus a further course"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "JAPA: through Intermediate I"
+    ],
+    [
+     "6-7",
+     12,
+     "JAPA: through Intermediate II"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "RUSS: through Intermediate II"
+    ],
+    [
+     "6-7",
+     15,
+     "RUSS: through Intermediate II plus a further course"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "RUSS: through Intermediate I"
+    ],
+    [
+     "6-7",
+     12,
+     "RUSS: through Intermediate II"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "SPAN: Spanish I-III + Reading and Conversation"
+    ],
+    [
+     "6-7",
+     15,
+     "SPAN: adds Spanish Reading and Composition"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "SPAN: Spanish I-III"
+    ],
+    [
+     "6-7",
+     12,
+     "SPAN: adds Reading and Conversation"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "SL": [
+    [
+     "5",
+     9,
+     "CHIN 07101, 07102 & 07201 (through Intermediate Chinese I)"
+    ],
+    [
+     "6-7",
+     12,
+     "CHIN 07101, 07102, 07201 & 07211 (through Intermediate Chinese II)"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5",
+     12,
+     "LAT 09101, 09102, 09201 & 09202 (listed as Classical Studies Latin)"
+    ],
+    [
+     "6-7",
+     15,
+     "LAT 09101, 09102, 09201, 09202 & 09440"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "LAT 09101, 09102 & 09201"
+    ],
+    [
+     "6-7",
+     12,
+     "LAT 09101, 09102, 09201 & 09202"
+    ]
+   ]
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     15,
+     "LANG 01076 language elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     12,
+     "LANG 01076 language elective"
+    ]
+   ]
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     15,
+     "LANG 01076 language elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     12,
+     "LANG 01076 language elective"
+    ]
+   ]
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "5",
+     12,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     15,
+     "LANG 01076 language elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     12,
+     "LANG 01076 language elective"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5",
+     12,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     15,
+     "LANG 01076 language elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "LANG 01076 language elective"
+    ],
+    [
+     "6-7",
+     12,
+     "LANG 01076 language elective"
+    ]
+   ]
+  }
+ }
+}

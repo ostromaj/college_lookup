@@ -1,0 +1,1039 @@
+{
+ "id": "hofstra-university",
+ "name": "Hofstra University",
+ "aliases": [
+  "Hofstra University"
+ ],
+ "short": "Hofstra",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Hofstra Admission's online AP and IB equivalency pages (no year printed), checked December 2026; credit cap from the 2026-2027 Undergraduate Bulletin.",
+ "sources": [
+  {
+   "label": "Hofstra AP equivalents",
+   "url": "https://www.hofstra.edu/admission/advanced-placement-ap-equivalents.html"
+  },
+  {
+   "label": "Hofstra IB equivalents",
+   "url": "https://www.hofstra.edu/admission/international-baccalaureate.html"
+  },
+  {
+   "label": "Hofstra 2026-2027 Undergraduate Bulletin: Admission (Advanced Standing)",
+   "url": "https://bulletin.hofstra.edu/content.php?catoid=147&navoid=28200"
+  }
+ ],
+ "policy": [
+  "Minimum AP score varies by exam (3 or 4).",
+  "Max 30 credits from tested credit.",
+  "Send official results to the Office of Admission.",
+  "IB credit is given for both HL and SL; minimum score varies by subject.",
+  "Hofstra's IB page also lists Modern Greek B and Kiswahili B (not shown here), shows 'No Credit' for Mathematical Studies SL, and shows 'No equivalent' for Philosophy SL and HL.",
+  "The IB math list uses older course names (Mathematics SL/HL), so confirm how Analysis & Approaches or Applications & Interpretation is treated.",
+  "Questions: admission@hofstra.edu."
+ ],
+ "ibDiploma": "Full Diploma students may receive up to 30 credits if the transcript shows all Diploma coursework completed, the total is at least 30, and three HL exams scored 5 or higher. Evaluation is still course by course; unassigned credit is awarded as LA 999.",
+ "ibNote": "Both HL and SL can earn credit; thresholds differ by subject and level.",
+ "ap": {
+  "Art History": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    3,
+    "LA 999A"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "FA 999P (listed as Art Studio)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "FA 999P (listed as Art Studio)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "FA 999P (listed as Art Studio)"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    3,
+    "BIOL 111"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 71"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 71"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 71 & MATH 72"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    6,
+    "CHEM 3A (3 cr) and CHEM 4A (3 cr), listed as two lines under 4 or 5; confirm with college"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4",
+    3,
+    "CHIN 5"
+   ],
+   [
+    "5",
+    3,
+    "CHIN 101"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PSC 2"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSC 15"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CSC 5"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    6,
+    "LA 999 & WSC 1"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    6,
+    "WSC 1 & ENGL 999"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "GEOL 005"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST 11"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    3,
+    "FREN 4"
+   ],
+   [
+    "5",
+    6,
+    "FREN 4 & FREN 999X"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    3,
+    "GERM 4"
+   ],
+   [
+    "5",
+    6,
+    "GERM 4 & 999"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "GEOG 2"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    3,
+    "ITAL 4"
+   ],
+   [
+    "5",
+    6,
+    "ITAL 4 & ITAL 999X"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4",
+    3,
+    "JPAN 103"
+   ],
+   [
+    "5",
+    3,
+    "JPAN 113"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "LAT 4"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    3,
+    "ECO 1"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    3,
+    "ECO 2"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    3,
+    "MUS 1"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 001A & PHYS 001B"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 002A & PHYS 002B"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    5,
+    "PHYS 11A & PHYS 11B"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    3,
+    "LA 999"
+   ],
+   [
+    "4-5",
+    5,
+    "PHYS 12A & PHYS 12B"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSY 1"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    3,
+    "SPAN 4"
+   ],
+   [
+    "5",
+    6,
+    "SPAN 4 & SPAN 999X"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "SPAN 999L"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 8 or BAN 1"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HIST 3A"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PSC 1"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST 999H (listed as World History)"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "ENGL 999"
+    ],
+    [
+     "6-7",
+     6,
+     "WSC 001 and ENGL 999L"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "ENGL 999"
+    ],
+    [
+     "6-7",
+     6,
+     "WSC 001 and ENGL 999"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "WSC 001"
+    ],
+    [
+     "6-7",
+     9,
+     "WSC 001, WSC 002 and ENGL 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "WSC 001"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "6-7",
+     3,
+     "ENGL 999"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "CHIN 001 and CHIN 002"
+    ],
+    [
+     "5",
+     6,
+     "CHIN 003 and CHIN 004"
+    ],
+    [
+     "6-7",
+     6,
+     "CHIN 004 and CHIN 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "CHIN 003"
+    ],
+    [
+     "6",
+     3,
+     "CHIN 004"
+    ],
+    [
+     "7",
+     3,
+     "CHIN 101"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "FREN 001 and FREN 002"
+    ],
+    [
+     "5",
+     6,
+     "FREN 003 and FREN 004"
+    ],
+    [
+     "6-7",
+     6,
+     "FREN 004 and FREN 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "FREN 003"
+    ],
+    [
+     "6",
+     3,
+     "FREN 004"
+    ],
+    [
+     "7",
+     3,
+     "FREN 999"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "GERM 001 and GERM 002"
+    ],
+    [
+     "5",
+     6,
+     "GERM 003 and GERM 004"
+    ],
+    [
+     "6-7",
+     6,
+     "GERM 004 and GERM 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "GERM 003"
+    ],
+    [
+     "6",
+     3,
+     "GERM 004"
+    ],
+    [
+     "7",
+     3,
+     "GERM 101"
+    ]
+   ]
+  },
+  "Hebrew B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "HEBR 001 and HEBR 002"
+    ],
+    [
+     "5",
+     6,
+     "HEBR 003 and HEBR 004"
+    ],
+    [
+     "6-7",
+     6,
+     "HEBR 004 and HEBR 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "HEBR 003"
+    ],
+    [
+     "6",
+     3,
+     "HEBR 004"
+    ],
+    [
+     "7",
+     3,
+     "HEBR 101"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "ITAL 001 and ITAL 002"
+    ],
+    [
+     "5",
+     6,
+     "ITAL 003 and ITAL 004"
+    ],
+    [
+     "6-7",
+     6,
+     "ITAL 004 and ITAL 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "ITAL 003"
+    ],
+    [
+     "6",
+     3,
+     "ITAL 004"
+    ],
+    [
+     "7",
+     3,
+     "ITAL 999"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "JPAN 001 and JPAN 002"
+    ],
+    [
+     "5",
+     6,
+     "JPAN 003 and JPAN 004"
+    ],
+    [
+     "6-7",
+     6,
+     "JPAN 004 and JPAN 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "JPAN 003"
+    ],
+    [
+     "6",
+     3,
+     "JPAN 004"
+    ],
+    [
+     "7",
+     3,
+     "JPAN 101"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "RUS 001 and RUS 002"
+    ],
+    [
+     "5",
+     6,
+     "RUS 003 and RUS 004"
+    ],
+    [
+     "6-7",
+     6,
+     "RUS 004 and RUS 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "RUS 003"
+    ],
+    [
+     "6",
+     3,
+     "RUS 004"
+    ],
+    [
+     "7",
+     3,
+     "RUS 101"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4",
+     6,
+     "SPAN 001 and SPAN 002"
+    ],
+    [
+     "5",
+     6,
+     "SPAN 003 and SPAN 004"
+    ],
+    [
+     "6-7",
+     6,
+     "SPAN 004 and SPAN 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "SPAN 003"
+    ],
+    [
+     "6",
+     3,
+     "SPAN 004"
+    ],
+    [
+     "7",
+     3,
+     "SPAN 999"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4",
+     6,
+     "LAT 001 & LAT 002"
+    ],
+    [
+     "5",
+     6,
+     "LAT 003 & LAT 004"
+    ],
+    [
+     "6-7",
+     6,
+     "LAT 004 & LAT 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "LAT 003"
+    ],
+    [
+     "6",
+     3,
+     "LAT 004"
+    ],
+    [
+     "7",
+     3,
+     "LAT 101"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUS 999 (Creating or Performance)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUS 003 (Creating or Performance)"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "DRAM 999"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     3,
+     "DRAM 999"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Dance minors and non-majors: DNCE 127 and LA 999. Dance majors: LA 999 twice"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Dance minors and non-majors: DNCE 127. Dance majors: LA 999"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5",
+     6,
+     "FA 999 and AH 999"
+    ],
+    [
+     "6-7",
+     6,
+     "FA 010 and AH 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "FA 999"
+    ],
+    [
+     "6-7",
+     3,
+     "FA 010"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "RTVF 010"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "RTVF 001"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECO 001 and ECO 002"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ECO 999"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GEOG 003"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "All regions: HIST 999. Africa: HIST 118A. Americas: HIST 14. West and South Asia: HIST 999. Europe and Middle East: HIST 12"
+    ],
+    [
+     "6-7",
+     6,
+     "All regions: HIST 999. Africa: HIST 118A and HIST 999. Americas: HIST 14 and HIST 999. West and South Asia: HIST 999. Europe and Middle East: HIST 12 and HIST 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "HIST 999"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PSY 007 and LA 999"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "PSY 007"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ANTH 003 and ANTH 004"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     3,
+     "ANTH 004"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4",
+     3,
+     "BIO 003"
+    ],
+    [
+     "5",
+     "3-4",
+     "BIO 013 (4 cr), or BIO 003 (3 cr) for non-majors"
+    ],
+    [
+     "6-7",
+     8,
+     "BIO 013 and BIO 012"
+    ]
+   ],
+   "SL": [
+    [
+     "4",
+     3,
+     "BIO 003"
+    ],
+    [
+     "5-6",
+     "3-4",
+     "BIO 013 (4 cr), or BIO 003 (3 cr) for non-majors"
+    ],
+    [
+     "7",
+     8,
+     "BIO 013 and BIO 012"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PHYS 1A, 2A, 1B and 2B. Majors needing calculus-based PHYS 11/12 may seek a waiver for PHYS 11A; contact the Physics chair"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "PHYS 1A and PHYS 1B"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4",
+     4,
+     "MATH 071 (listed as Mathematics HL)"
+    ],
+    [
+     "5-7",
+     8,
+     "MATH 071 and MATH 008, only for the options listed as Mathematics HL (with differential equations) or (with statistics + probabilities); confirm how your course is treated"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "MATH 061 (listed as Mathematics SL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4",
+     4,
+     "MATH 071 (listed as Mathematics HL)"
+    ],
+    [
+     "5-7",
+     8,
+     "MATH 071 and MATH 008, only for the options listed as Mathematics HL (with differential equations) or (with statistics + probabilities); confirm how your course is treated"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "MATH 061 (listed as Mathematics SL)"
+    ]
+   ]
+  }
+ }
+}
