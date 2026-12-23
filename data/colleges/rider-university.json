@@ -1,0 +1,858 @@
+{
+ "id": "rider-university",
+ "name": "Rider University",
+ "short": "Rider",
+ "state": "NJ",
+ "aliases": [
+  "Rider University"
+ ],
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Rider's AP chart (credit policy and scores updated effective July 27, 2026) and IB Course Equivalency page (the page the 2026-2027 catalog refers to).",
+ "sources": [
+  {
+   "label": "Rider AP Credits",
+   "url": "https://www.rider.edu/admissions/first-year/how-to-apply/college-credit/ap/"
+  },
+  {
+   "label": "Rider IB Course Equivalency",
+   "url": "https://www.rider.edu/admissions/first-year/how-to-apply/college-credit/ib-course-equivalency"
+  },
+  {
+   "label": "2026-2027 catalog: IB credits",
+   "url": "https://catalog.rider.edu/policies/undergraduate/ib-credits/"
+  }
+ ],
+ "policy": [
+  "AP: send official score reports directly from College Board (code 2758).",
+  "IB: send an official IB transcript to the Office of Undergraduate Admission.",
+  "IB credit is capped at 20 credits.",
+  "AP, CLEP and IB together are capped at 30 credits; more needs a dean's permission in exceptional circumstances.",
+  "AP English is capped at 9 credits.",
+  "Departments may re-evaluate exams and change credit and course equivalences.",
+  "Rider notes that policy can differ for WCC and SCMPA students."
+ ],
+ "ibDiploma": "Rider's pages award credit per exam and do not mention extra credit for the IB Diploma.",
+ "ibNote": "Credit is only awarded for Higher Level courses, with a score of at least 5. Rider's chart uses older names such as Language A1/A2.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "Free Elective"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ART 104"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ART 103"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 105"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 230"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-4",
+    6,
+    "BIO 100 and Biology Elective"
+   ],
+   [
+    "5",
+    8,
+    "BIO 100 and Biology Elective"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "4-5",
+    3,
+    "CBA 110"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CHE 115"
+   ],
+   [
+    "4-5",
+    4,
+    "CHE 120 and CHE 121"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "Computer Science Elective"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSC 105"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    3,
+    "CYB 105"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4",
+    3,
+    "CMP 120"
+   ],
+   [
+    "5",
+    6,
+    "CMP 120 and Liberal Arts Elective"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4",
+    3,
+    "CMP 120"
+   ],
+   [
+    "5",
+    6,
+    "CMP 120 and ENG 205"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECO 201"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECO 200"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "ENV 100, 100L"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "Global Perspectives (LAS); Liberal Arts Elective (BUS and EDU); Social Science Elective (SFPA)"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    6,
+    "HIS 190, 191"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    6,
+    "HIS 150, 151"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    6,
+    "HIS 180, 181"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3",
+    3,
+    "Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "CMP 120"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Free Elective"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4",
+    4,
+    "MTH 106"
+   ],
+   [
+    "5",
+    4,
+    "MTH 210"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    8,
+    "MTH 106, MTH 1XX"
+   ],
+   [
+    "5",
+    8,
+    "MTH 106, 210"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4",
+    3,
+    "MTH Core"
+   ],
+   [
+    "5",
+    4,
+    "MTH 106"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "MSD 205 (Business students only; MSD 105 waived)"
+   ],
+   [
+    "4",
+    3,
+    "MTH Core (non-Business students); Business students get MSD 205"
+   ],
+   [
+    "5",
+    3,
+    "MTH 120 (non-Business students); Business students get MSD 205"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "CHI 100"
+   ],
+   [
+    "4-5",
+    6,
+    "CHI 100, 101"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FRE 100"
+   ],
+   [
+    "4-5",
+    6,
+    "FRE 100, 101"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "ITA 100"
+   ],
+   [
+    "4-5",
+    6,
+    "ITA 100, 101"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GER 100"
+   ],
+   [
+    "4-5",
+    6,
+    "GER 100, 101"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPA 100"
+   ],
+   [
+    "4-5",
+    6,
+    "SPA 100, 101"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "FLL 100"
+   ],
+   [
+    "4-5",
+    6,
+    "FLL 100, 101"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "FLL 100"
+   ],
+   [
+    "4-5",
+    6,
+    "FLL 100, 101"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPA 201"
+   ],
+   [
+    "4-5",
+    3,
+    "SPA 320"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    4,
+    "MUS 113 and MUS 113L (Westminster students only: TH 141, minimum score 4)"
+   ]
+  ],
+  "Networking": [
+   [
+    "3-5",
+    3,
+    "Cybersecurity elective (CAS and EDU); CIS 270 (NBCB)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    3,
+    "PHY 180"
+   ],
+   [
+    "4-5",
+    4,
+    "PHY 100, 100L"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    3,
+    "Physics Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHY 101, 101L"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    3,
+    "Physics Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHY 200, 200L"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    3,
+    "Physics Elective (chart labels it 'Physics D')"
+   ],
+   [
+    "4-5",
+    4,
+    "PHY 201, 201L (chart labels it 'Physics D')"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POL 100"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POL 102 (non-Political Science majors) or POL 216 (Political Science majors)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 100 (non-Psychology majors) or Liberal Arts Elective (Psychology majors)"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "BIO 115, BIO 116"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CHE 115"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "COM 131, ENG 226"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CMP 120, ENG 205 (listed as English A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CMP 120, ENG 205 (listed as English A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "CHI 100, CHI 101 (listed as Chinese A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "FRE 100, FRE 101 (listed as French A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GER 100, GER 101 (listed as German A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ITA 100, ITA 101 (listed as Italian A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "RUS 100, RUS 101 (listed as Russian A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "SPA 100, SPA 101 (listed as Spanish A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core (listed as Other Language A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core (listed as Other Language A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core (listed as Other Language A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core (listed as Other Language A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core (listed as Other Language A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core (listed as Other Language A1/A2)"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "100 and 101 foreign language core"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "LIT 250"
+    ],
+    [
+     "7",
+     6,
+     "LIT 250, LIT 251"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "LIT 250"
+    ],
+    [
+     "7",
+     6,
+     "LIT 250, LIT 251"
+    ]
+   ],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SCI Core (listed as Sport Exercise Science)"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Liberal Arts Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "HIS 150, HIS 151"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MTH 105 (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MTH 105 (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHL 115 or PHL 202"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "PHY 100, PHY 101L"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "POL 215"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PSY 100"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SOC 110"
+    ]
+   ],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "DAN 100, DAN 350"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "MUS 110, MUS 111"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THE 120"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ART 103"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Business or free elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CBA 110 (listed as Business and Management)"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECO 200, ECO 201"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Business or free elective (listed as ITGS)"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Business or free elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Any subject (any)": {
+   "SL": []
+  }
+ }
+}

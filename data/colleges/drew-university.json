@@ -1,0 +1,941 @@
+{
+ "id": "drew-university",
+ "name": "Drew University",
+ "short": "Drew",
+ "state": "NJ",
+ "aliases": [
+  "Drew University"
+ ],
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Drew Registrar's Transfer Credit page: undergraduate AP and IB equivalency grids, as posted December 2026.",
+ "sources": [
+  {
+   "label": "Drew Registrar: Transfer Credit (AP and IB grids)",
+   "url": "https://drew.edu/academic/office-of-the-registrar/transfer-credit/"
+  },
+  {
+   "label": "Drew Admissions: IB students",
+   "url": "https://drew.edu/admissions-and-aid/undergraduate-admissions/international-baccalaureate-students/"
+  }
+ ],
+ "policy": [
+  "AP: most exams need a 4 or 5 (Precalculus 3+, Calculus BC 3+). Maximum 32 AP course credits.",
+  "IB: score of 5 or higher; HL earns 8 credits and SL 4, up to a maximum of 32.",
+  "First-year students may transfer in up to 32 credits.",
+  "Submit AP or IB official scores during admission, or afterward through the Registrar's Transfer Credit Document Submission form.",
+  "IB Art History SL (5+) gives credit for ARTH 101, or ARTH 102 on request.",
+  "IB subjects or levels missing from Drew's grid are not listed here; check with Drew."
+ ],
+ "ibDiploma": "With the IB Diploma you have the potential to enter with sophomore standing (a maximum of 32 credits).",
+ "ibNote": "Both levels need a 5 or higher; HL generally earns 8 credits and SL 4.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    4,
+    "AFRC 101"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    "0-4",
+    "ART 189; 0 or 4 credits, consult the department (listed as Art (Studio))"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    "0-4",
+    "ART 189; 0 or 4 credits, consult the department (listed as Art (Studio))"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    "0-4",
+    "ART 189; 0 or 4 credits, consult the department (listed as Art (Studio))"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    4,
+    "ARTH 101 or ARTH 102"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "BIOL 189"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 150 (only once if you also take BC)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 150"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 150 and MATH 151 (only MATH 151 if you already have credit for AB)"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 100"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "CHEM 189"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 150/160"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "CHIN 201; completes language requirement"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSCI 151 (listed as Computer Science A or AB)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    4,
+    "CSCI 189"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON 101"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON 102"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    4,
+    "ENGH 189"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    4,
+    "ENGH 189"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "ENV 150"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    4,
+    "FREN 201; completes language requirement"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    4,
+    "GERM 201; completes language requirement"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    4,
+    "PSCI 103"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    4,
+    "PSCI 102"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    4,
+    "HIST 101 or HIST 102"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    4,
+    "HIST 104 or HIST 105"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    4,
+    "HIST 189 (does not fill the History major's World History requirement)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    4,
+    "ANTH 189"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    4,
+    "ITAL 201; completes language requirement"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "TR 189; completes language requirement"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    4,
+    "LAT 201; completes language requirement (listed as Latin Vergil or Literature)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    4,
+    "MUS 189 (listed as Music; no extra credit for subscores)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 189"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 189"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 111 or PHYS 112 (Physics 1 and 2 listed together)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 111 or PHYS 112 (Physics 1 and 2 listed together)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    4,
+    "PSYC 101"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    4,
+    "TR 189"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    4,
+    "TR 189"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    4,
+    "SPAN 201; completes language requirement"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    4,
+    "SPAN 201; completes language requirement"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "STAT 117"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: Arabic 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Equivalent of Arabic 201, completes language requirement, and 8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Biology": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "100-level elective credits (BNS); test for exemption from BIOL 150/160"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: BIOL 150 and 160"
+    ]
+   ]
+  },
+  "Business Management": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "100-level elective credits toward major or minor"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Four 100-level elective credits toward major or minor plus four Drew elective credits"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective credits; with 6+ consult department chair about CHEM 150/160"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Elective credits; with 6+ consult department about CHEM 150/160"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: Chinese 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Equivalent of Chinese 201, completes language requirement, and 8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Latin": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Completes language requirement; 4 credits in the language (listed as Classic Languages)"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Completes language requirement; 8 credits in the language (listed as Classic Languages)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Completes language requirement; 4 credits in the language (listed as Classic Languages)"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Completes language requirement; 8 credits in the language (listed as Classic Languages)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective credits; contact department chair about major/minor"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Elective credits; contact department chair about major/minor"
+    ]
+   ]
+  },
+  "Dance": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Dance 101/201, or Dance 101 plus 2 elective credits toward major; decided with department chair"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: Dance 101/201 plus 4 elective credits toward minor"
+    ]
+   ]
+  },
+  "Economics": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ECON 101 (or ECON 102 on request)"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: ECON 101 and ECON 102"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ENGL 150"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "ENGL 150 (counts as a Writing Intensive course) plus 4 elective credits"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ENGL 150"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "ENGL 150 (counts as a Writing Intensive course) plus 4 elective credits"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ESS 215"
+    ]
+   ]
+  },
+  "Film": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ENGH 120"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: ENGH 120 plus 4 elective credits"
+    ]
+   ]
+  },
+  "French A": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: FREN 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "French B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: FREN 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Italian A": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ITAL 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Equivalent of Italian 201, completes language requirement, and 8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Italian B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ITAL 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Equivalent of Italian 201, completes language requirement, and 8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: SPAN 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: SPAN 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "French ab initio": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "No course equivalency listed; take placement test. Drew's general rule gives SL 5+ 4 credits; confirm with Drew"
+    ]
+   ]
+  },
+  "German ab initio": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "No course equivalency listed; take placement test. Drew's general rule gives SL 5+ 4 credits; confirm with Drew"
+    ]
+   ]
+  },
+  "Italian ab initio": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "No course equivalency listed; take placement test. Drew's general rule gives SL 5+ 4 credits; confirm with Drew"
+    ]
+   ]
+  },
+  "Spanish ab initio": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "No course equivalency listed; take placement test. Drew's general rule gives SL 5+ 4 credits; confirm with Drew"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: Equivalent of ESS 189"
+    ]
+   ]
+  },
+  "German A": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: GERM 201; completes language requirement (listed as German A Language and Literature)"
+    ]
+   ]
+  },
+  "German B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: German 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Equivalent of German 201, completes language requirement, and 8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: PSCI 104"
+    ]
+   ]
+  },
+  "History": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "HIST 101 (American History Survey requirement) or HIST 189 (Global History)"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "History elective credits (HIST 189)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: THEA 101 (counts as a Writing Intensive course)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective MATH credits"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "MATH 150"
+    ],
+    [
+     "6-7",
+     8,
+     "MATH 150 and MATH 151"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective STAT credits"
+    ]
+   ],
+   "HL": [
+    [
+     "5",
+     4,
+     "STAT 207"
+    ],
+    [
+     "6-7",
+     8,
+     "MATH 150 and STAT 207"
+    ]
+   ]
+  },
+  "Music": {
+   "SL": [
+    [
+     "5-7",
+     null,
+     "Depends on your IB options: solo performance (75 hours) earns one semester of 100-level lessons; creation (75 hours) earns MUS 260; group performance (75 hours) earns 2 elective credits; placement test may give MUS 102/227. Contact department chair"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     null,
+     "MUS 260; solo performance (75 hours) also earns one semester of 100-level lessons; placement test may give MUS 102/227. Contact department chair"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Contact department chair about course equivalencies"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Contact department chair about course equivalencies"
+    ]
+   ]
+  },
+  "Physics": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective credits; contact department chair about major/minor"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: PHYS 111 and PHYS 113 plus 4 elective credits (with Math HL 5+ too, you may take an exam for PHYS 150 exemption)"
+    ]
+   ]
+  },
+  "Psychology": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: PSYC 101"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: PSYC 101 plus 4 elective credits"
+    ]
+   ]
+  },
+  "Russian B": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: Russian 201; completes language requirement"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "Equivalent of Russian 201, completes language requirement, and 8 credits toward minor/major; take placement test"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ANTH 104"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: ANTH 104 plus 4 ANTH elective credits"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Generic degree credit (TR 189)"
+    ]
+   ]
+  },
+  "Theatre": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Elective credits toward major/minor, or THEA 101 or THEA 135; contact department chair"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     null,
+     "THEA 101 or THEA 135 plus elective credits; contact department chair. The page's wording on the total is unclear (it says 8 credits plus four elective credits, while Drew's general rule gives HL 8); confirm with Drew"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: ART 104"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     null,
+     "ART 104/2D Design, and possibly a second 100-level course after portfolio review. Drew's general rule says HL earns 8; confirm the total with Drew"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "General rule: REL 101"
+    ]
+   ],
+   "HL": [
+    [
+     "5-7",
+     8,
+     "General rule: REL 101 plus 4 elective credits toward major"
+    ]
+   ]
+  }
+ }
+}

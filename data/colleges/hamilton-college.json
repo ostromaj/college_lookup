@@ -1,0 +1,522 @@
+{
+ "id": "hamilton-college",
+ "name": "Hamilton College",
+ "short": "Hamilton",
+ "state": "NY",
+ "aliases": [
+  "Hamilton College"
+ ],
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private college",
+ "checked": "2026-12-23",
+ "coverage": "Current College Catalogue Advanced Placement department policies and the Registrar's IB Departmental Policies PDF (dated 6.6.25), as posted December 2026.",
+ "sources": [
+  {
+   "label": "Catalogue: Advanced Placement Policies",
+   "url": "https://hamilton.smartcatalogiq.com/current/college-catalogue/academic-policies-and-regulations/advanced-placement-policies/"
+  },
+  {
+   "label": "Registrar: IB policy per subject (PDF)",
+   "url": "https://www.hamilton.edu/offices/registrar/ib-policy-per-subject"
+  },
+  {
+   "label": "Registrar: Transfer Credit Policies",
+   "url": "https://www.hamilton.edu/offices/registrar/transfer-credit-information"
+  },
+  {
+   "label": "AP and Transfer Credit overview",
+   "url": "https://www.hamilton.edu/academics/open-curriculum/advising/faculty/ap-and-transfer-credit"
+  }
+ ],
+ "policy": [
+  "Hamilton counts units; 8 units is one full year.",
+  "AP credit is not automatic on arrival: you generally take a Hamilton course in the field and earn the required grade to get 1 unit.",
+  "In general you need at least a 4 on the AP exam; some departments require a 5, and Latin also gives credit for a 3.",
+  "If a department does not explicitly say it gives AP credit, you can't get credit in that field.",
+  "Authorize College Board to send your AP scores to Hamilton.",
+  "IB credit requires the full IB Diploma, department approval, at most 1 unit per subject and 8 units total; request it no earlier than the end of your second semester.",
+  "IB credit does not count toward a concentration or minor, except Economics.",
+  "Math: the department places you using AP scores and its own placement exam; no score rule is stated for AP Calculus, so it is not listed as rows. Passing MATH 116 (C- or better) without having taken 113 earns credit for 113, and passing 216 without having taken 116 earns credit for 116. Students who complete MATH 224W (C- or better) get one calculus course credit (MATH 116 for those with AP Calculus BC or IB Math HL).",
+  "IB Math (either course, either level): no automatic credit; you can earn 1 extra unit if Hamilton's placement puts you in MATH 116 or 216 and you pass with C- or higher.",
+  "IB Anthropology, Film, Dance, ITGS, Music, Philosophy and Theatre: contact the department chair or program director.",
+  "IB Theory of Knowledge and Extended Essay can also earn credit (conditions apply)."
+ ],
+ "ibDiploma": "Required: Hamilton only considers IB credit for students who complete the Diploma Programme and earn the Diploma (maximum 8 units).",
+ "ibNote": "Every IB award needs the Diploma. Score minimums vary by subject and sometimes by level.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    1,
+    "Credit after a 200-level Africana Studies course with B or better (listed as African American History)"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    1,
+    "Credit after a 100-level Art History course with B or better; not toward concentration or minor"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "5",
+    1,
+    "Credit after ART 104 or ART 160 with B or better"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "5",
+    1,
+    "Credit after ART 104 or ART 160 with B or better"
+   ]
+  ],
+  "Biology": [
+   [
+    "5",
+    1,
+    "May receive credit after BIO 100 with B or better"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "5",
+    1,
+    "Only if the placement exam puts you in CHEM 190 and you take it first, earning C- or better"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    1,
+    "Credit after CHNSE 140 or higher with B- or better"
+   ]
+  ],
+  "Computer Science A": [],
+  "Computer Science Principles": [],
+  "Microeconomics": [
+   [
+    "4-5",
+    1,
+    "Needs a 5 on one of Micro/Macro and at least 4 on the other: place out of ECON 100, with credit after B- or better in ECON 166 (one unit for the pair)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    1,
+    "Needs a 5 on one of Micro/Macro and at least 4 on the other: place out of ECON 100, with credit after B- or better in ECON 166 (one unit for the pair)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    1,
+    "Credit after ENVST 110 with B+ or better"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    1,
+    "Elective credit after a full-credit 200-level French course with B or better"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    1,
+    "Credit after a full-credit 200-level German course with B or better"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "5",
+    1,
+    "GOVT 116 credit after any 200-level American Politics course with B or better"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "5",
+    1,
+    "GOVT 112 credit after any 200-level Comparative Politics course with B or better"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    1,
+    "Credit after ANTHR 113 with B- or better"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    1,
+    "Credit after ITALN 130 with B- (or a higher-level course with B)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    1,
+    "Credit after JAPN 140 with B- or better"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    1,
+    "Credit after LATIN 210 with B- or better"
+   ],
+   [
+    "4-5",
+    1,
+    "Credit after a 300-level Latin course with B- or better"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4",
+    0,
+    "Placement into LIT 204W or 222W"
+   ],
+   [
+    "5",
+    1,
+    "Placement, plus credit after a writing-intensive Literature course (B- or better) in first two years; one unit total for the two AP English exams"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4",
+    0,
+    "Placement into LIT 204W or 222W"
+   ],
+   [
+    "5",
+    1,
+    "Placement, plus credit after a writing-intensive Literature course (B- or better) in first two years; one unit total for the two AP English exams"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    1,
+    "May place into MATH 254; credit for MATH 152 after passing it with C- or better; not automatic"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "5",
+    0.5,
+    "Extra half credit after MUSIC 211 with B or better"
+   ]
+  ],
+  "Physics 1": [],
+  "Physics 2": [],
+  "Physics C: Mechanics": [],
+  "Physics C: Electricity & Magnetism": [],
+  "Psychology": [
+   [
+    "5",
+    1,
+    "Place into a 200-level course; credit after PSYCH/NEURO 201 with B or better"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    1,
+    "Credit after a 200-level Hispanic Studies course with B- or better; one unit for both AP Spanish exams; you must request it"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    1,
+    "Credit after a 200-level Hispanic Studies course with B- or better; one unit for both AP Spanish exams; you must request it"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    1,
+    "Credit after a writing-intensive 100-level History course with C- or better; one unit total across the three AP History exams"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    1,
+    "Credit after a writing-intensive 100-level History course with C- or better; one unit total across the three AP History exams"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    1,
+    "Credit after a writing-intensive 100-level History course with C- or better; one unit total across the three AP History exams"
+   ]
+  ]
+ },
+ "ib": {
+  "Visual Arts": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Credit after ART 104 or 160 with B or better"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Elective credit after BIO 100 with B or better. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Elective credit after BIO 100 with B or better. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Only if the placement exam puts you in CHEM 190 and you take it first, earning C- or better. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Only if the placement exam puts you in CHEM 190 and you take it first, earning C- or better. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "Chinese (any)": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Credit after Chinese 140 or higher with B- or better; placement exam and department petition"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Credit after Chinese 140 or higher with B- or better; placement exam and department petition"
+    ]
+   ]
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Credit after Japanese 140 with B- or better; placement exam and department petition"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Credit after Japanese 140 with B- or better; placement exam and department petition"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Place out of ECON 100; credit for it after B- or better in ECON 166"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Elective credit after a full-credit 200-level French course with B or better"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Elective credit after a full-credit 200-level French course with B or better"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Elective credit. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Elective credit. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. GOVT 114 credit after a 200-level International Relations course with B or better"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. GOVT 114 credit after a 200-level International Relations course with B or better"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Elective credit after a 200-level Hispanic Studies course with B- or better"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Elective credit after a 200-level Hispanic Studies course with B- or better"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     1,
+     "IB Diploma required. Elective credit after a writing-intensive 100-level History course with C- or better. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     1,
+     "IB Diploma required. Elective credit after a writing-intensive 100-level History course with C- or better. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Credit after a writing-intensive Literature course (B- or better) in first two years; one unit total across these courses and a Language and Literature Extended Essay. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Credit after a writing-intensive Literature course (B- or better) in first two years; one unit total across these courses and a Language and Literature Extended Essay. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. (Listed as Language B: Language and Literature.) Credit after a writing-intensive Literature course (B- or better) in first two years; one unit total across these courses and a Language and Literature Extended Essay. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. (Listed as Language B: Language and Literature.) Credit after a writing-intensive Literature course (B- or better) in first two years; one unit total across these courses and a Language and Literature Extended Essay. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Credit after a writing-intensive Literature course (B- or better) in first two years; one unit total across these courses and a Language and Literature Extended Essay. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Credit after a writing-intensive Literature course (B- or better) in first two years; one unit total across these courses and a Language and Literature Extended Essay. Level not stated: Hamilton does not say whether this means HL, SL or both"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "IB Diploma required. Place into a 200-level course; credit after PSYCH/NEURO 201 with B or better"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "IB Diploma required. Place into a 200-level course; credit after PSYCH/NEURO 201 with B or better"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [],
+   "SL": []
+  },
+  "World Religions": {
+   "HL": [],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [],
+   "SL": []
+  }
+ },
+ "unitLabel": "units",
+ "unitShort": "units"
+}

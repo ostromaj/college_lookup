@@ -1,0 +1,354 @@
+{
+ "id": "vassar-college",
+ "name": "Vassar College",
+ "short": "Vassar",
+ "state": "NY",
+ "aliases": [
+  "Vassar College"
+ ],
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private college",
+ "checked": "2026-12-23",
+ "coverage": "Vassar Catalogue 2026-2027, Prematriculation Credit section.",
+ "sources": [
+  {
+   "label": "Vassar Catalogue 2026-2027: Degree Requirements (Prematriculation Credit)",
+   "url": "https://catalogue.vassar.edu/content.php?catoid=64&navoid=12948"
+  },
+  {
+   "label": "Dean of Studies FAQs",
+   "url": "https://offices.vassar.edu/dean-of-studies/faqs/"
+  }
+ ],
+ "policy": [
+  "AP, general rule for every AP exam: each score of 4 or 5 earns 1.0 unit. The catalogue gives this one rule instead of an exam-by-exam chart, so every AP exam below shows the same award.",
+  "IB: a 5, 6 or 7 earns 1.0 unit (Higher Level exams are eligible).",
+  "At most 2.0 units of exam-based credit in total (AP, IB and other exams combined).",
+  "Vassar counts units: 32 units are required to graduate, equivalent to 120 semester hours.",
+  "Placement into higher-level courses is up to each department.",
+  "AP units don't count toward the minimum units required outside your division of concentration.",
+  "Send AP scores through your College Board account; IB scores need to be shared with the college.",
+  "An AP score of 4 or 5 in a foreign language satisfies the language proficiency requirement."
+ ],
+ "ibDiploma": "The catalogue describes IB credit per exam and does not mention extra credit for the Diploma.",
+ "ibNote": "The catalogue says Higher Level exam scores are eligible; a 5 or higher earns 1.0 unit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Networking": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    1,
+    "General rule (no exam-by-exam chart): any AP 4 or 5 earns 1 unit; at most 2 units from exams total"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "1.0 unit per exam, up to 2.0 units of exam credit in total"
+    ]
+   ]
+  }
+ },
+ "unitLabel": "units",
+ "unitShort": "units"
+}

@@ -1,0 +1,321 @@
+{
+ "id": "colgate-university",
+ "name": "Colgate University",
+ "short": "Colgate",
+ "state": "NY",
+ "aliases": [
+  "Colgate University"
+ ],
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Colgate's Transfer and Pre-matriculation Credit page (AP and IB tables) as posted December 2026. Calculus uses the rule for students entering after Fall 2026.",
+ "sources": [
+  {
+   "label": "Colgate: Transfer and Pre-matriculation Credit",
+   "url": "https://www.colgate.edu/about/campus-services-and-resources/transfer-and-pre-matriculation-credit"
+  }
+ ],
+ "policy": [
+  "Colgate counts course credits: 1.00 Colgate credit converts to 4 semester hours.",
+  "Maximum of 6 transfer course credits in total, including AP, IB and college courses.",
+  "Exams or scores not on Colgate's lists earn no credit.",
+  "AP: have official College Board scores (code 2086) filed with the registrar before course registration in your fourth semester.",
+  "IB: tell the registrar (registrar@colgate.edu) you took IB exams so they can retrieve your scores, before fourth-semester registration.",
+  "AP and IB credit can't fill the Liberal Arts Core Curriculum requirements; each department decides whether it counts toward a major or minor.",
+  "Calculus: students who entered in Fall 2026 or earlier had lower score cutoffs and could get MATH 161 and 162 from Calculus BC."
+ ],
+ "ibDiploma": "Colgate's page lists credit by exam and does not mention extra credit for the IB Diploma.",
+ "ibNote": "Credit needs a 6 or 7, mostly on HL exams; Math: Applications & Interpretation also counts at SL.",
+ "ap": {
+  "Biology": [
+   [
+    "4-5",
+    1,
+    "BIOL 101"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    1,
+    "CHEM 100 (students entering Fall 2024 and later)"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    1,
+    "COSC 101"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    1,
+    "COSC 100"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    1,
+    "ECON 151, only if you score 4+ on BOTH Micro and Macro (1 credit for the pair)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    1,
+    "ECON 151, only if you score 4+ on BOTH Micro and Macro (1 credit for the pair)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    1,
+    "FREN 202"
+   ],
+   [
+    "5",
+    1,
+    "FREN 361"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    1,
+    "GEOG 211"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    1,
+    "GEOL 101"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    1,
+    "GERM 202"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    1,
+    "HIST 101 (.5) and HIST 102 (.5)"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    1,
+    "HIST 103 (.5) and HIST 104 (.5)"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    null,
+    "LATN 122, after completing a higher-level LATN course (such as LATN 201) at Colgate"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "5",
+    1,
+    "MATH 161"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "5",
+    1,
+    "MATH 161"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    1,
+    "MATH 105"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    1,
+    "MUSI 203"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    1,
+    "PHYS 111 (listed as Physics 1 and/or Physics C: Mechanics)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    1,
+    "PHYS 111 (listed as Physics 1 and/or Physics C: Mechanics)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    1,
+    "PHYS 112 (listed as Physics 2 and/or Physics C: E&M)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    1,
+    "PHYS 112 (listed as Physics 2 and/or Physics C: E&M)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "5",
+    1,
+    "PSYC 109"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    1,
+    "SPAN 202"
+   ],
+   [
+    "5",
+    1,
+    "SPAN 361"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    1,
+    "SPAN 202"
+   ],
+   [
+    "5",
+    1,
+    "SPAN 202, plus exemption from a concentration credit at the 350 level"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "BIOL 101"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "ECON 151"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "FREN 202"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "History of Europe: HIST 101 (.5) and HIST 102 (.5). History of the Americas: HIST 103 (.5) and HIST 104 (.5)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "MATH 105"
+    ]
+   ],
+   "SL": [
+    [
+     "6-7",
+     1,
+     "MATH 105"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "PHYS 111"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "PSYC 109"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "6-7",
+     1,
+     "SPAN 202"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     0,
+     "No credit; placement into CHEM 111"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     0,
+     "No credit; placement into a higher-level PHIL course"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "unitLabel": "course credits",
+ "unitShort": "course cr"
+}
