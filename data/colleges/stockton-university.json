@@ -1,0 +1,452 @@
+{
+ "id": "stockton-university",
+ "name": "Stockton University",
+ "short": "Stockton",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "Current AP chart on Stockton's Academic Advising site (undated); IB rule from the Registrar's transfer resources page.",
+ "aliases": [
+  "Stockton University"
+ ],
+ "sources": [
+  {
+   "label": "Stockton AP credit chart",
+   "url": "https://www.stockton.edu/academic-advising/academic-information/advanced-placement-credits.html"
+  },
+  {
+   "label": "AP, CLEP and Credit by Examination",
+   "url": "https://www.stockton.edu/academic-advising/academic-information/ap-clep-credit-by-examination.html"
+  },
+  {
+   "label": "Registrar transfer resources (IB)",
+   "url": "https://stockton.edu/registrar/transfer-student-resources.html"
+  }
+ ],
+ "policy": [
+  "AP credit starts at 3, except Biology, which needs a 4 or 5.",
+  "Maximum 64 AP credits.",
+  "Official score reports must be sent to Stockton. AP exams not listed are reviewed case by case; equivalencies can change.",
+  "The AP chart lists Spanish Language & Culture twice (the score 3 courses differ) and has no Spanish Literature row.",
+  "IB: no subject chart found. Submit an official transcript for evaluation."
+ ],
+ "ibDiploma": "The sources do not state any extra credit for the IB Diploma.",
+ "ibNote": "Higher Level courses with a score of 5 or higher are eligible for transfer credit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3",
+    4,
+    "AFRI elective"
+   ],
+   [
+    "4-5",
+    8,
+    "AFRI 1101 + AFRI 2103"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    4,
+    "ARTV elective"
+   ],
+   [
+    "4-5",
+    4,
+    "ARTV 2175 Art History I"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3",
+    4,
+    "ARTV elective"
+   ],
+   [
+    "4-5",
+    4,
+    "ARTV 1161 2-D Design (art majors get a similar equivalent for 3 credits)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3",
+    4,
+    "ARTV elective"
+   ],
+   [
+    "4-5",
+    4,
+    "ARTV 1169 3-D Design (art majors get a similar equivalent for 3 credits)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3",
+    4,
+    "ARTV elective"
+   ],
+   [
+    "4-5",
+    4,
+    "ARTV 1162 Intro to Drawing (art majors get a similar equivalent for 3 credits)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    5,
+    "BIOL elective"
+   ],
+   [
+    "5",
+    10,
+    "BIOL 1200/1205 + BIOL 1400/1405"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MATH 1100"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    5,
+    "MATH 2215 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    10,
+    "MATH 2215 + MATH 2216"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    5,
+    "CHEM 2110/2115"
+   ],
+   [
+    "5",
+    9,
+    "CHEM 2110/2115 + CHEM 2140"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    4,
+    "CSIS elective"
+   ],
+   [
+    "4-5",
+    4,
+    "CSIS 2101"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    4,
+    "CSIS elective"
+   ],
+   [
+    "4-5",
+    4,
+    "CSIS 1100"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    4,
+    "ECON 1200"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    4,
+    "ECON 1400"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    4,
+    "FRST 2120 + W1"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    4,
+    "LITT elective + W1"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    4,
+    "ENVL 1100"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    4,
+    "International/Multicultural elective"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    4,
+    "Beginning language elective"
+   ],
+   [
+    "4-5",
+    8,
+    "Beginning & intermediate language elective"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    8,
+    "LANG 1230 + 1231"
+   ],
+   [
+    "4",
+    12,
+    "LANG 1230, 1231 + 2230"
+   ],
+   [
+    "5",
+    16,
+    "LANG 1230, 1231, 2230 + 2231"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    8,
+    "LANG 1250 + 1251"
+   ],
+   [
+    "4",
+    12,
+    "LANG 1250, 1251 + 2251"
+   ],
+   [
+    "5",
+    16,
+    "LANG 1250, 1251, 2251 + 2252"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    8,
+    "LANG 1180 + 1181"
+   ],
+   [
+    "4",
+    12,
+    "LANG 1180, 1181 + 2280"
+   ],
+   [
+    "5",
+    16,
+    "LANG 1180, 1181, 2280 + 2281"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    4,
+    "LANG 1220"
+   ],
+   [
+    "4-5",
+    8,
+    "LANG 1220 + 1221"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    12,
+    "LANG 1240, 1241 + 1242 (first of two listings; confirm with college)"
+   ],
+   [
+    "3",
+    12,
+    "LANG 1240, 1241 + 2140 (second listing; confirm with college)"
+   ],
+   [
+    "4-5",
+    16,
+    "LANG 1240, 1241, 2140 + 2141 (listed twice)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    4,
+    "POLS 2160"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    4,
+    "POLS 2100"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    4,
+    "HIST elective"
+   ],
+   [
+    "4-5",
+    8,
+    "HIST 1152 + 1153"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    4,
+    "HIST elective"
+   ],
+   [
+    "4-5",
+    8,
+    "HIST 2120 + 2121"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    4,
+    "HIST elective"
+   ],
+   [
+    "4-5",
+    8,
+    "HIST electives (listed as History - World)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-4",
+    4,
+    "MUSC 2115"
+   ],
+   [
+    "5",
+    8,
+    "MUSC 2115 + 2116"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "General elective + Q1"
+   ],
+   [
+    "4-5",
+    5,
+    "PHYS 2110/2115"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "General elective + Q1"
+   ],
+   [
+    "4-5",
+    5,
+    "PHYS 2120/2125"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "General elective + Q1"
+   ],
+   [
+    "4-5",
+    6,
+    "PHYS 2220/2225"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "General elective + Q1"
+   ],
+   [
+    "4-5",
+    6,
+    "PHYS 2230/2235"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    4,
+    "PSYC 1100"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    4,
+    "General elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    4,
+    "General elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    4,
+    "CSIS 1206 + Q1"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Eligible for transfer credit after evaluation"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,315 @@
+{
+ "id": "kean-university",
+ "name": "Kean University",
+ "short": "Kean",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "AP chart marked 'Updated February 2022', still the one linked from Kean's AP page; IB policy from the 2026-2027 Undergraduate Catalog.",
+ "aliases": [
+  "Kean University"
+ ],
+ "sources": [
+  {
+   "label": "Kean AP page",
+   "url": "https://www.kean.edu/academics/general-studies/advanced-placement-ap-credits"
+  },
+  {
+   "label": "Kean AP equivalency chart (PDF)",
+   "url": "https://www.kean.edu/media/advanced-placement-equivalency-chart-0"
+  },
+  {
+   "label": "2026-2027 catalog: Credit-by-Exam Policies",
+   "url": "https://kean.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/academic-standards-policies-and-procedures/credit-by-exam-policies-ap-clep-ib-nyu-language-cambridge"
+  },
+  {
+   "label": "Kean NJCU merger advisement page",
+   "url": "https://www.kean.edu/njcu-merger-advisement-resource-center"
+  }
+ ],
+ "policy": [
+  "AP credit starts at a score of 3; some exams require a 4 or higher.",
+  "Official score reports must come from College Board (Kean code 2517).",
+  "Italian and Japanese have no preset equivalency; ask the department for a review.",
+  "Some majors that require a B- or higher in a course need a 4 or higher; check the major guide sheet.",
+  "IB: no per-subject chart. Credit is typically awarded for HL scores of 5 or higher, some departments also credit SL, and the department decides eligibility and credits.",
+  "Send official IB score reports to the Office of Admissions.",
+  "New Jersey City University (NJCU) merged into Kean in Summer 2026."
+ ],
+ "ibDiploma": "The catalog says Diploma Programme and Career-related Programme students may be eligible for credit; it states no separate Diploma award.",
+ "ibNote": "Typically HL 5+; some departments also award SL. Each department decides, so confirm with Kean.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    6,
+    "AH 1700 + AH 1701"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    2,
+    "MUS 1101"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    6,
+    "FA 1230 + FA 1100"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    6,
+    "FA 1100 + FA 1230"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    6,
+    "FA 1101 + additional FA course upon portfolio review"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "ENG 1030"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENG 2403"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECO 1020"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECO 1021"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PS 2300"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PS 2100"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    6,
+    "HIST 1030 + HIST 1040 (some majors need a 4)"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 2303 (some majors need a 4)"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 2303 + HIST 2304"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST 1062 (listed as World History)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 2010"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 1000"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    7,
+    "MATH 1054 Precalculus + MATH 2415 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    7,
+    "MATH 1054 + MATH 2415"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 2415 + MATH 2416"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    4,
+    "CPS 1231"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "TECH 1010"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 1016"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "BIO 1000"
+   ],
+   [
+    "4",
+    4,
+    "BIO 1300"
+   ],
+   [
+    "5",
+    8,
+    "BIO 1300 + BIO 1400"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM 1030"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 1083"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 1083 + CHEM 1084"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "ES 1000"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 2091"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 2092"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 2095"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 2097"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    6,
+    "CHIN 2101 + CHIN 2102"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    6,
+    "FREN 2101 + FREN 2102"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    6,
+    "GERM 2101 + GERM 2102"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    6,
+    "FLX 2101 + FLX 2102"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    6,
+    "SPAN 2101 + SPAN 2102"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    6,
+    "SPANX 1003 Spanish free elective (listed twice)"
+   ]
+  ]
+ },
+ "ib": {}
+}

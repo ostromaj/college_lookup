@@ -1,0 +1,653 @@
+{
+ "id": "ramapo-college-of-new-jersey",
+ "name": "Ramapo College of New Jersey",
+ "short": "Ramapo",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "AP and IB credit policy charts currently linked from Ramapo's first-year admissions FAQ. No date is printed on the charts (the PDF file titles read 'as of 2024' for AP and 'as of 2023' for IB).",
+ "aliases": [
+  "Ramapo College of New Jersey"
+ ],
+ "sources": [
+  {
+   "label": "Ramapo first-year FAQ",
+   "url": "https://www.ramapo.edu/undergraduate/freshmen/faqs/"
+  },
+  {
+   "label": "AP Credit Policy (PDF)",
+   "url": "https://drive.google.com/file/d/1Zkn6UVn8UsK-B4nQAd2mqcBfwds_A6oj/view?usp=sharing"
+  },
+  {
+   "label": "IB Credit Policy (PDF)",
+   "url": "https://drive.google.com/file/d/1bl_jLAvwK8HrF7qNyybIsV0NplfFY4M2/view?usp=sharing"
+  },
+  {
+   "label": "Math AP credit note",
+   "url": "https://www.ramapo.edu/snh/math/placement/"
+  }
+ ],
+ "policy": [
+  "AP: a score of 4 or 5 earns course credit.",
+  "IB: 5 or better on Higher Level exams earns course credit.",
+  "Have official scores sent from College Board (AP) or International Baccalaureate (IB)."
+ ],
+ "ibDiploma": "The sources list per-exam credit only; no extra Diploma award is stated.",
+ "ibNote": "HL only, score 5 or higher.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    4,
+    "ARTS 102"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    4,
+    "ARTS 209"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    4,
+    "ARHT 204"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    10,
+    "BIOL 111/111L + BIOL 113/113L"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    0,
+    "No credit; exempt from the CLM placement test"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 121"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 121 + MATH 122"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    10,
+    "CHEM 116/116L + CHEM 117/117L"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    8,
+    "CHIN 101 + CHIN 102"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    4,
+    "POLI 205"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CMPS 147"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    4,
+    "CMPS 198"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    4,
+    "ARTS 101"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    8,
+    "CRWT 101 + CRWT 102"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    8,
+    "LITR 101 + CRWT 102"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "ENSC 103"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    8,
+    "HIST 105 + HIST 106"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    8,
+    "FREN 101 + FREN 102"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    8,
+    "GRMN 101 + GRMN 102"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    4,
+    "GEOG 101"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    8,
+    "ITAL 101 + ITAL 102"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    8,
+    "JAPN 101 + JAPN 102"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    8,
+    "LANG 198 (two courses)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON 102"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON 101"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    8,
+    "MUSI 123 + MUSI 210"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    5,
+    "PHYS 111/118L"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    5,
+    "PHYS 113/119L"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 198"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 198"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MATH 110"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    4,
+    "PSYC 101"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    4,
+    "INTD 199"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    4,
+    "INTD 199"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    8,
+    "SPAN 102 + SPAN 201"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    8,
+    "SPAN 201 + SPAN 202"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "MATH 108"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    4,
+    "POLI 107"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    8,
+    "HIST 101 + HIST 102"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    8,
+    "HIST 109 + HIST 110 (listed as World History)"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     10,
+     "BIOL 111/111L + BIOL 113/113L"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BADM 199"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     10,
+     "CHEM 116/116L + CHEM 117/117L"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "LANG 198 (two courses)"
+    ]
+   ]
+  },
+  "Chinese (any)": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "CHIN 101 + CHIN 102 (listed as Chinese)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CMPS 147"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "COND 198"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BIOL 198"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "COMM 198"
+    ],
+    [
+     "5-7",
+     4,
+     "INFO 224 (listed as Information Technology in a Global Society)"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "ECON 101 + ECON 102"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CRWT 102"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LITR 101"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ENSC 103"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "COMM 199"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "FREN 101 + FREN 102"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "GEOG 101"
+    ]
+   ]
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "GRMN 101 + GRMN 102"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "INTL 127"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "History of Africa and the Middle East: HIST 198 (two courses)"
+    ],
+    [
+     "5-7",
+     8,
+     "History of the Americas: HIST 101 + HIST 102"
+    ],
+    [
+     "5-7",
+     8,
+     "History of Asia and Oceania: HIST 198 (two courses)"
+    ],
+    [
+     "5-7",
+     8,
+     "History of Europe: HIST 105 + HIST 106"
+    ],
+    [
+     "5-7",
+     8,
+     "HIST 109 + HIST 110 (listed as World History)"
+    ]
+   ]
+  },
+  "Italian (any)": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "ITAL 101 + ITAL 102"
+    ]
+   ]
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "JAPN 101 + JAPN 102"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "LANG 198 (two courses)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 121"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 122"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MUSI 101"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "PHIL 106"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     10,
+     "PHYS 111/118L + PHYS 113/119L"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "PSYC 101"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ANTH 102"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "SPAN 101 + SPAN 102"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BIOL 198"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "THEA 199"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ARTS 198"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CHIN 198 (listed as Chinese Literature)"
+    ]
+   ]
+  }
+ }
+}
