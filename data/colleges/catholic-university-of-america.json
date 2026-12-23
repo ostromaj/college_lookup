@@ -1,0 +1,956 @@
+{
+ "id": "catholic-university-of-america",
+ "name": "The Catholic University of America",
+ "short": "Catholic University",
+ "state": "DC",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Catholic University of America"
+ ],
+ "coverage": "Catholic's AP Equivalencies chart (courses taken 2025-26 and after, updated 2026) and IB Guidelines chart, both linked from the current admission page.",
+ "sources": [
+  {
+   "label": "Catholic University: AP, IB and Dual-Enrollment Credit",
+   "url": "https://www.catholic.edu/admission-aid/undergraduate-admission/first-year-students/ap-ib-and-dual-enrollment-credit"
+  },
+  {
+   "label": "AP Equivalencies chart (linked from that page)",
+   "url": "https://docs.google.com/document/d/1mXZGOH19KtKUQZrT1OaFa-9x7nQO8xHZNv1wVcAV9u8/edit"
+  },
+  {
+   "label": "IB Guidelines chart (linked from that page)",
+   "url": "https://docs.google.com/document/d/17JtU1Na__FVFgMNfiqpb1NmqcYCTrbV_kOlNpiglvLI/edit"
+  }
+ ],
+ "policy": [
+  "AP credit typically needs a 4 or 5, though the chart accepts 3 (or 2 for several languages) on some exams.",
+  "IB credit is awarded only to students who complete the full IB Diploma and take the Higher Level exam.",
+  "Music Theory: taking the AP exam also exempts you from the theory entrance test and places you in MUS 121/123.",
+  "The AP chart also lists an 'Art and Design Portfolio' row (score 3, ART elective).",
+  "The IB chart also lists a 'Language and Culture' row (HL 5+, ANTH 110, 3 credits; full IB Diploma required).",
+  "For AP courses taken before 2025-26, ask the Office of Transfer Credit."
+ ],
+ "ibDiploma": "The full IB Diploma is required for any IB credit; there is no extra bonus beyond the per-exam HL credit.",
+ "ibNote": "Only HL exams earn credit, and only with the full Diploma. No SL credit.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 101"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "ART 207"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "SOC 110"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "ART 211"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    3,
+    "BIO 150"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    3,
+    "MATH 121"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    6,
+    "MATH 121 + MATH 122"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    3,
+    "CHEM 103"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL 112"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CSC 223"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CSC 120"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "ART 208"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 101"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 102"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "FREE 101"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "CHEM 101"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIST 150"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "SOC elective"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENG 150"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    3,
+    "PHY 205"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    3,
+    "PHY 206"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHY 216 + 226"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHY 215 + 225"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "MATH 108"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSY 201"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "FREE 101"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "MATH 114"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POL 111"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    3,
+    "HIST 150"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HIST 150"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "2",
+    3,
+    "CHN 101"
+   ],
+   [
+    "3",
+    6,
+    "CHN 101 + 102"
+   ],
+   [
+    "4",
+    6,
+    "CHN 102 + 103"
+   ],
+   [
+    "5",
+    6,
+    "CHN 103 + 104"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "2",
+    3,
+    "FREN 101"
+   ],
+   [
+    "3",
+    6,
+    "FREN 101 + 102"
+   ],
+   [
+    "4",
+    6,
+    "FREN 102 + 103"
+   ],
+   [
+    "5",
+    6,
+    "FREN 103 + 104"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "2",
+    3,
+    "GER 101"
+   ],
+   [
+    "3",
+    6,
+    "GER 101 + 102"
+   ],
+   [
+    "4",
+    6,
+    "GER 102 + 103"
+   ],
+   [
+    "5",
+    6,
+    "GER 103 + 104"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "2",
+    3,
+    "ITAL 101"
+   ],
+   [
+    "3",
+    6,
+    "ITAL 101 + 102"
+   ],
+   [
+    "4",
+    6,
+    "ITAL 102 + 103"
+   ],
+   [
+    "5",
+    6,
+    "ITAL 103 + 104"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "2",
+    3,
+    "LANG 101"
+   ],
+   [
+    "3",
+    6,
+    "LANG 101 + 102"
+   ],
+   [
+    "4",
+    6,
+    "LANG 102 + 103"
+   ],
+   [
+    "5",
+    6,
+    "LANG 103 + 104"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "2",
+    3,
+    "SPAN 101"
+   ],
+   [
+    "3",
+    6,
+    "SPAN 101 + 102"
+   ],
+   [
+    "4",
+    6,
+    "SPAN 102 + 103"
+   ],
+   [
+    "5",
+    6,
+    "SPAN 103 + 104"
+   ]
+  ],
+  "Latin": [
+   [
+    "4",
+    6,
+    "LAT 101 + 102"
+   ],
+   [
+    "5",
+    6,
+    "LAT 103 + 104"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-4",
+    3,
+    "MUS 123"
+   ],
+   [
+    "5",
+    6,
+    "MUS 123 + 124"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    3,
+    "SPAN 250"
+   ],
+   [
+    "5",
+    6,
+    "SPAN 250 + 271"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BIO 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHY 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CHEM 103 + 113 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CSC 120 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "CSC 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "SOC 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MGT 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "SOC 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ECON 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "POL 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HIST 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "PHIL 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PSY 201 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "MUS 111 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "MDIA 150 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "DR 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ART 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "Music elective (listed as Music Theory) (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5",
+     3,
+     "MATH 150 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     3,
+     "MATH 121 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5",
+     3,
+     "MATH 150 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     3,
+     "MATH 121 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "CLAS 150 (listed as Classical Languages) (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "CLAS 150 (listed as Classical Languages) (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 101 (listed as Language A: Literature) (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5",
+     6,
+     "LANG 102 + 103 (LANG = the language taken) (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "LANG 103 + 104 (LANG = the language taken) (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "5",
+     6,
+     "Language & Literature: LANG 102 + 103 (full IB Diploma required)"
+    ],
+    [
+     "6-7",
+     6,
+     "Language & Literature: LANG 103 + 104 (full IB Diploma required)"
+    ],
+    [
+     "5-7",
+     3,
+     "Literature: FREE 101 (full IB Diploma required)"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

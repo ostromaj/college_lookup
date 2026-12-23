@@ -1,0 +1,2087 @@
+{
+ "id": "george-mason-university",
+ "name": "George Mason University",
+ "short": "George Mason",
+ "state": "VA",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "George Mason University"
+ ],
+ "coverage": "George Mason's online 'Academic Credit by Exam' tables (AP and IB HL/SL) as posted December 2026; the page does not state a catalog year.",
+ "sources": [
+  {
+   "label": "GMU Academic Credit by Exam (AP and IB tables)",
+   "url": "https://www.gmu.edu/freshman/requirements/exam-credit"
+  }
+ ],
+ "policy": [
+  "Send official AP scores to the Office of Admissions (AP school code 5827); IB transcripts come from the IB Organization.",
+  "You only get credit once for a particular Mason course; no duplicate credit.",
+  "Calculus subscore: Calculus AB subscore of 3 earns MATH 123 (3 cr); 4 or 5 earns MATH 113 (4 cr).",
+  "IB languages Mason doesn't list have their own 'Foreign Language (non-GMU)' rows (FRLN credit); Persian, Turkish and modern Greek are also on the chart. See the official page."
+ ],
+ "ibDiploma": "No extra credit for the Diploma is listed; the chart awards credit per exam.",
+ "ibNote": "HL exams generally count with a 4 (English A and B need a 5). Many SL exams also count, usually with a 5 or higher.",
+ "ap": {
+  "Art History": [
+   [
+    "3",
+    3,
+    "ARTH 200"
+   ],
+   [
+    "4-5",
+    6,
+    "ARTH 200, 201"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3",
+    3,
+    "AVT elective"
+   ],
+   [
+    "4-5",
+    3,
+    "AVT 104"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3",
+    3,
+    "AVT elective"
+   ],
+   [
+    "4-5",
+    3,
+    "AVT 105"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3",
+    3,
+    "AVT elective"
+   ],
+   [
+    "4-5",
+    3,
+    "AVT 222"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-4",
+    3,
+    "MUSI 100"
+   ],
+   [
+    "5",
+    3,
+    "MUSI 115"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4",
+    3,
+    "ENGH 101"
+   ],
+   [
+    "5",
+    6,
+    "ENGH 101, 201"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4",
+    3,
+    "ENGH 101"
+   ],
+   [
+    "5",
+    6,
+    "ENGH 101, 202"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AFAM elective"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOVT 133"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST 100"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 100, L388"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3",
+    3,
+    "GGS 103"
+   ],
+   [
+    "4-5",
+    6,
+    "GGS 101, 103"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    3,
+    "ECON elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON 104"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    3,
+    "ECON elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON 103"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 100"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "GOVT 103"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 121"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 121, 122"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "HIST 125"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 125, L387"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH 123"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 113"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    3,
+    "MATH 123"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 113, 114"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    4,
+    "CS 108"
+   ],
+   [
+    "4-5",
+    4,
+    "CS 112"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    3,
+    "CS Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "CS 100"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "MATH 103T"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 105"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "STAT 105T"
+   ],
+   [
+    "4",
+    3,
+    "STAT 250"
+   ],
+   [
+    "5",
+    3,
+    "STAT 250 for nonmajors; 260 for majors"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL 103"
+   ],
+   [
+    "4",
+    4,
+    "BIOL 103, 105"
+   ],
+   [
+    "5",
+    8,
+    "BIOL 103, 105, 102"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM 103"
+   ],
+   [
+    "4-5",
+    4,
+    "CHEM 211, 213"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    4,
+    "EVPP 108, 109"
+   ],
+   [
+    "4-5",
+    8,
+    "EVPP 108, 109, 112, 113"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "PHYS 103"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 243, 244"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "PHYS 104"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 245, 246"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "PHYS 245, 246"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 260, 261"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "PHYS 243, 244"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 160, 161"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    6,
+    "CHIN 110"
+   ],
+   [
+    "4",
+    9,
+    "CHIN 110, 201"
+   ],
+   [
+    "5",
+    12,
+    "CHIN 110, 201, 202"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    6,
+    "FREN 110"
+   ],
+   [
+    "4",
+    9,
+    "FREN 110, 201"
+   ],
+   [
+    "5",
+    12,
+    "FREN 110, 201, 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    6,
+    "GERM 110"
+   ],
+   [
+    "4",
+    9,
+    "GERM 110, 201"
+   ],
+   [
+    "5",
+    12,
+    "GERM 110, 201, 202"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    6,
+    "ITAL 110"
+   ],
+   [
+    "4",
+    9,
+    "ITAL 110, 201"
+   ],
+   [
+    "5",
+    12,
+    "ITAL 110, 201, 202"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    6,
+    "JAPA 110"
+   ],
+   [
+    "4",
+    9,
+    "JAPA 110, 201"
+   ],
+   [
+    "5",
+    12,
+    "JAPA 110, 201, 202"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    6,
+    "LATN 101, 102"
+   ],
+   [
+    "4",
+    9,
+    "LATN 101,102, 201"
+   ],
+   [
+    "5",
+    12,
+    "LATN 101,102, 201, 202"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    6,
+    "SPAN 110"
+   ],
+   [
+    "4",
+    9,
+    "SPAN 110, 201"
+   ],
+   [
+    "5",
+    12,
+    "SPAN 110, 201, 202"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    3,
+    "SPAN L488"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    3,
+    "BUS Elective"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3",
+    3,
+    "General Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "CYSE 101"
+   ]
+  ]
+ },
+ "ib": {
+  "Arabic A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "ARAB 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "ARAB 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "ARAB 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "ARAB 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "ARAB 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "ARAB 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "ARAB 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "ARAB 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "ARAB 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "ARAB 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "ARAB 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "ARAB 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "ARAB 110"
+    ],
+    [
+     "6",
+     9,
+     "ARAB 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "ARAB 110, 201, 202"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4",
+     3,
+     "BIOL 103"
+    ],
+    [
+     "5",
+     4,
+     "BIOL 103, 105"
+    ],
+    [
+     "6-7",
+     8,
+     "BIOL 103, 105, 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     3,
+     "BIOL elective"
+    ],
+    [
+     "6",
+     4,
+     "BIOL 102"
+    ],
+    [
+     "7",
+     7,
+     "BIOL 102, elective"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "BUS elective"
+    ],
+    [
+     "6-7",
+     6,
+     "BUS 100, elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "BUS elective"
+    ],
+    [
+     "7",
+     6,
+     "BUS elective"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4",
+     4,
+     "CHEM 103"
+    ],
+    [
+     "5-7",
+     4,
+     "CHEM 211, 213"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CHEM 103"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "FRLN 101, 102, elective (Cantonese, Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "FRLN 101, 102, L330 elective (Cantonese, Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "FRLN 101, 102, elective (Cantonese, Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "FRLN 101, 102, L330 elective (Cantonese, Literature)"
+    ],
+    [
+     "4",
+     9,
+     "CHIN 110, 201 (Mandarin, Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "CHIN 110, 201, 202, FRLN L330 (Mandarin, Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "CHIN 110, 201 (Mandarin, Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "CHIN 110, 201, 202, FRLN L330 (Mandarin, Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "FRLN 101, 102, 201 (Cantonese, Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "FRLN 101, 102, 201, FRLN L330 (Cantonese, Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "FRLN 101, 102, 201, 202, FRLN L330 (Cantonese, Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "FRLN 101, 102, 201 (Cantonese, Literature)"
+    ],
+    [
+     "6",
+     12,
+     "FRLN 101, 102, 201, FRLN L330 (Cantonese, Literature)"
+    ],
+    [
+     "7",
+     15,
+     "FRLN 101, 102, 201, 202, FRLN L330 (Cantonese, Literature)"
+    ],
+    [
+     "5",
+     9,
+     "CHIN 110, 201 (Mandarin, Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "CHIN 110, 201, FRLN L330 (Mandarin, Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "CHIN 110, 201, 202, FRLN L330 (Mandarin, Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "CHIN 110, 201 (Mandarin, Literature)"
+    ],
+    [
+     "6",
+     12,
+     "CHIN 110, 201, FRLN L330 (Mandarin, Literature)"
+    ],
+    [
+     "7",
+     15,
+     "CHIN 110, 201, 202, FRLN L330 (Mandarin, Literature)"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "FRLN 101, 102, 201 (Cantonese)"
+    ],
+    [
+     "5-7",
+     12,
+     "FRLN 101, 102, 201, 202 (Cantonese)"
+    ],
+    [
+     "4",
+     9,
+     "CHIN 110, 201 (Mandarin)"
+    ],
+    [
+     "5-7",
+     12,
+     "CHIN 110, 201, 202 (Mandarin)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "FRLN 101, 102 (Cantonese)"
+    ],
+    [
+     "6",
+     9,
+     "FRLN 101, 102, 201 (Cantonese)"
+    ],
+    [
+     "7",
+     12,
+     "FRLN 101, 102, 201, 202 (Cantonese)"
+    ],
+    [
+     "5",
+     6,
+     "CHIN 110 (Mandarin)"
+    ],
+    [
+     "6",
+     9,
+     "CHIN 110, 201 (Mandarin)"
+    ],
+    [
+     "7",
+     12,
+     "CHIN 110, 201, 202 (Mandarin)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4",
+     4,
+     "CS 112"
+    ],
+    [
+     "5-7",
+     7,
+     "CS 112, 211"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CS 100"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ECON 100"
+    ]
+   ],
+   "SL": [
+    [
+     "7",
+     3,
+     "ECON elective"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "ENGH 101"
+    ],
+    [
+     "6-7",
+     6,
+     "ENGH 101, 201"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "ENGH 101"
+    ],
+    [
+     "6-7",
+     6,
+     "ENGH 101, 201"
+    ]
+   ]
+  },
+  "English B": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ENGH 100"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "EVPP 108, 109"
+    ],
+    [
+     "5",
+     8,
+     "EVPP 108, 109, 112, 113 (page lists this row as \"5 or 7\", which overlaps the 4-or-5 row; confirm with college what 5 and 6 earn)"
+    ],
+    [
+     "7",
+     8,
+     "EVPP 108, 109, 112, 113 (page lists this row as \"5 or 7\", which overlaps the 4-or-5 row; confirm with college what 5 and 6 earn)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     4,
+     "EVPP 108, 109"
+    ],
+    [
+     "6-7",
+     8,
+     "EVPP 108, 109, 112, 113"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "FAVS elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "FAVS elective"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "FREN 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "FREN 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "FREN 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "FREN 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "FREN 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "FREN 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "FREN 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "FREN 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "FREN 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "FREN 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "FREN 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "FREN 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "FREN 110"
+    ],
+    [
+     "6",
+     9,
+     "FREN 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "FREN 110, 201, 202"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4",
+     3,
+     "GGS 101"
+    ],
+    [
+     "5-7",
+     6,
+     "GGS 101, 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "GGS 101"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "GERM 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "GERM 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "GERM 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "GERM 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "GERM 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "GERM 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "GERM 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "GERM 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "GERM 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "GERM 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "GERM 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "GERM 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "GERM 110"
+    ],
+    [
+     "6",
+     9,
+     "GERM 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "GERM 110, 201, 202"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "CONF elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "CONF elective"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "4",
+     9,
+     "GREE 150, 160, elective"
+    ],
+    [
+     "5-7",
+     12,
+     "GREE 150, 160, elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "GREE 150, 160"
+    ],
+    [
+     "6",
+     9,
+     "GREE 150, 160, elective"
+    ],
+    [
+     "7",
+     12,
+     "GREE 150, 160, elective"
+    ]
+   ]
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "HEBR 101, 102, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "HEBR 101, 102, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "HEBR 101, 102, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "HEBR 101, 102, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "HEBR 101, 102, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "HEBR 101, 102, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "HEBR 101, 102, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "HEBR 101, 102, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "HEBR 101, 102, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "HEBR 101, 102, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Hebrew B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "HEBR 101, 102, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "HEBR 101, 102, 201, 202"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4",
+     3,
+     "HIST 125 (Africa and Middle East)"
+    ],
+    [
+     "5-7",
+     6,
+     "HIST 125, 262 (Africa and Middle East)"
+    ],
+    [
+     "4",
+     3,
+     "HIST 122 (The Americas)"
+    ],
+    [
+     "5-7",
+     6,
+     "HIST 122, 125 (The Americas)"
+    ],
+    [
+     "4",
+     3,
+     "HIST 125 (Asia and Oceania)"
+    ],
+    [
+     "5-7",
+     6,
+     "HIST 125, 252 (Asia and Oceania)"
+    ],
+    [
+     "4",
+     3,
+     "HIST 125 (Europe)"
+    ],
+    [
+     "5-7",
+     6,
+     "HIST 100, 125 (Europe)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "HIST L386"
+    ]
+   ]
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "ITAL 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "ITAL 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "ITAL 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "ITAL 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "ITAL 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "ITAL 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "ITAL 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "ITAL 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "ITAL 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "ITAL 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "ITAL 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "ITAL 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "ITAL 110"
+    ],
+    [
+     "6",
+     9,
+     "ITAL 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "ITAL 110, 201, 202"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "JAPA 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "JAPA 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "JAPA 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "JAPA 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "JAPA 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "JAPA 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "JAPA 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "JAPA 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "JAPA 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "JAPA 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "JAPA 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "JAPA 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "JAPA 110"
+    ],
+    [
+     "6",
+     9,
+     "JAPA 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "JAPA 110, 201, 202"
+    ]
+   ]
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "KORE 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "KORE 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "KORE 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "KORE 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "KORE 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "KORE 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "KORE 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "KORE 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "KORE 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "KORE 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "KORE 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "KORE 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "KORE 110"
+    ],
+    [
+     "6",
+     9,
+     "KORE 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "KORE 110, 201, 202"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4",
+     9,
+     "LATN 101, 102, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "LATN 101, 102, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "LATN 101, 102"
+    ],
+    [
+     "6",
+     9,
+     "LATN 101, 102, 201"
+    ],
+    [
+     "7",
+     12,
+     "LATN 101, 102, 201, 202"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4",
+     6,
+     "MATH 110, 123"
+    ],
+    [
+     "5-7",
+     7,
+     "MATH 110, 113"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MATH 108"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4",
+     6,
+     "MATH 103T, Elective"
+    ],
+    [
+     "5-7",
+     6,
+     "MATH 108, 110"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MATH 110"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MUSI 100"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "MUSI 100"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHIL 100"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "PHIL elective"
+    ],
+    [
+     "7",
+     3,
+     "PHIL 100"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4",
+     4,
+     "PHYS 103"
+    ],
+    [
+     "5-7",
+     8,
+     "PHYS 243, 244, 245, 246"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "PHYS 243, 244"
+    ]
+   ]
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "PORT 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "PORT110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "PORT 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "PORT 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "PORT 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "PORT 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "PORT 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "PORT 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "PORT 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "PORT 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "PORT 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "PORT 110, 201, 202"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PSYC 100"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "PSYC elective"
+    ],
+    [
+     "7",
+     3,
+     "PSYC 100"
+    ]
+   ]
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "RUSS 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "RUSS 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "RUSS 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "RUSS 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "RUSS 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "RUSS 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "RUSS 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "RUSS 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     6,
+     "RUSS 110, 201, FRLN L330 (A: Literature) (credits as printed, lower than usual for this score; confirm with college)"
+    ],
+    [
+     "7",
+     12,
+     "RUSS 110, 201, 202, FRLN L330 (A: Literature) (credits as printed, lower than usual for this score; confirm with college)"
+    ]
+   ]
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "RUSS 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "RUSS 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "RUSS 110"
+    ],
+    [
+     "6",
+     9,
+     "RUSS 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "RUSS 110, 201, 202"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ANTH 114"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ANTH 114"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "4",
+     9,
+     "SPAN 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "SPAN 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "4",
+     9,
+     "SPAN 110, 201 (A: Literature)"
+    ],
+    [
+     "5-7",
+     15,
+     "SPAN 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     9,
+     "SPAN 110, 201 (A: Language & Literature)"
+    ],
+    [
+     "6",
+     12,
+     "SPAN 110, 201, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "7",
+     15,
+     "SPAN 110, 201, 202, FRLN L330 (A: Language & Literature)"
+    ],
+    [
+     "5",
+     9,
+     "SPAN 110, 201 (A: Literature)"
+    ],
+    [
+     "6",
+     12,
+     "SPAN 110, 201, FRLN L330 (A: Literature)"
+    ],
+    [
+     "7",
+     15,
+     "SPAN 110, 201, 202, FRLN L330 (A: Literature)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4",
+     9,
+     "SPAN 110, 201"
+    ],
+    [
+     "5-7",
+     12,
+     "SPAN 110, 201, 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5",
+     6,
+     "SPAN 110"
+    ],
+    [
+     "6",
+     9,
+     "SPAN 110, 201"
+    ],
+    [
+     "7",
+     12,
+     "SPAN 110, 201, 202"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "THR 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "THR 101"
+    ],
+    [
+     "7",
+     6,
+     "THR 101, 210"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "AVT 104"
+    ],
+    [
+     "6-7",
+     6,
+     "AVT 104, 105"
+    ]
+   ],
+   "SL": [
+    [
+     "5-6",
+     3,
+     "AVT 104"
+    ],
+    [
+     "7",
+     6,
+     "AVT 104, 105"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "RELI 100"
+    ]
+   ]
+  }
+ }
+}

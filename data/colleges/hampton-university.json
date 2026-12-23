@@ -1,0 +1,323 @@
+{
+ "id": "hampton-university",
+ "name": "Hampton University",
+ "short": "Hampton",
+ "state": "VA",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Hampton University"
+ ],
+ "coverage": "Hampton's online IB awards table (Office of Testing Services) and AP English guidance for incoming students; no catalog year is printed on the IB table. Hampton publishes no full per-exam AP chart that we found.",
+ "sources": [
+  {
+   "label": "Hampton IB credits",
+   "url": "https://home.hamptonu.edu/student-affairs/testing/intl_credits/"
+  },
+  {
+   "label": "Hampton Orientation: AP English guidance",
+   "url": "https://home.hamptonu.edu/orientation/prerequisite-information/"
+  },
+  {
+   "label": "Hampton Office of Testing Services (AP minimum score)",
+   "url": "https://home.hamptonu.edu/student-affairs/testing/"
+  }
+ ],
+ "policy": [
+  "Hampton says AP credit needs at least a 3 on the exam, but it does not publish a full AP chart. Exams not shown here are not confirmed either way.",
+  "Only AP English Language has a published course equivalency; for any other AP exam, ask the Registrar's Office whether it earns credit and for which course.",
+  "College Board sends AP scores to the Registrar; official IB transcripts go to the Testing Services Office. Credit is not granted until official scores arrive.",
+  "Credit hours are not stated on the exam tables.",
+  "The IB table also lists Accounting (HL 4-7: ACC 203 & 304; SL 4-7: ACC 203), Sociology SL 4-5 (SOC 312), and the older Mathematical Studies (5-7: MAT 110)."
+ ],
+ "ibDiploma": "No extra credit for the Diploma is listed; the table awards credit per exam.",
+ "ibNote": "Both HL and SL count in several subjects; most HL and SL minimums are 3 or 4.",
+ "ap": {
+  "English Language & Composition": [
+   [
+    "3",
+    null,
+    "ENG 101"
+   ],
+   [
+    "4-5",
+    null,
+    "ENG 101 + 102"
+   ]
+  ]
+ },
+ "ib": {
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "ECO 201 & 201 (as printed; confirm with college)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "ECO 201"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "3",
+     null,
+     "ENG 101 (listed as English A1)"
+    ],
+    [
+     "4-5",
+     null,
+     "ENG 101, 102 & 210 (listed as English A1)"
+    ],
+    [
+     "6-7",
+     null,
+     "ENG 101, 102 & 210; exemption from ENG 211 (listed as English A1)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "3",
+     null,
+     "ENG 101 (listed as English A1)"
+    ],
+    [
+     "4-5",
+     null,
+     "ENG 101, 102 & 210 (listed as English A1)"
+    ],
+    [
+     "6-7",
+     null,
+     "ENG 101, 102 & 210; exemption from ENG 211 (listed as English A1)"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "4",
+     null,
+     "101 (listed as Spanish/French)"
+    ],
+    [
+     "5",
+     null,
+     "101 & 102 (listed as Spanish/French)"
+    ],
+    [
+     "6-7",
+     null,
+     "101, 102, 201 & 202 (listed as Spanish/French)"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "4",
+     null,
+     "101 (listed as Spanish/French)"
+    ],
+    [
+     "5",
+     null,
+     "101 & 102 (listed as Spanish/French)"
+    ],
+    [
+     "6-7",
+     null,
+     "101, 102, 201 & 202 (listed as Spanish/French)"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "3",
+     null,
+     "PSY 203"
+    ],
+    [
+     "4",
+     null,
+     "PSY 203; exemption from PSY 205"
+    ],
+    [
+     "5-6",
+     null,
+     "PSY 203, 205; exemption from 301"
+    ],
+    [
+     "7",
+     null,
+     "PSY 203, 205 & 301"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "3",
+     null,
+     "MAT 118 (listed as Mathematics HL)"
+    ],
+    [
+     "4-5",
+     null,
+     "MAT 151 (listed as Mathematics HL)"
+    ],
+    [
+     "6-7",
+     null,
+     "MAT 152 (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     null,
+     "MAT 117 (listed as Mathematics SL)"
+    ],
+    [
+     "4-5",
+     null,
+     "MAT 118 (listed as Mathematics SL)"
+    ],
+    [
+     "6-7",
+     null,
+     "MAT 130 & 205 (listed as Mathematics SL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "3",
+     null,
+     "MAT 118 (listed as Mathematics HL)"
+    ],
+    [
+     "4-5",
+     null,
+     "MAT 151 (listed as Mathematics HL)"
+    ],
+    [
+     "6-7",
+     null,
+     "MAT 152 (listed as Mathematics HL)"
+    ]
+   ],
+   "SL": [
+    [
+     "3",
+     null,
+     "MAT 117 (listed as Mathematics SL)"
+    ],
+    [
+     "4-5",
+     null,
+     "MAT 118 (listed as Mathematics SL)"
+    ],
+    [
+     "6-7",
+     null,
+     "MAT 130 & 205 (listed as Mathematics SL)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4",
+     null,
+     "History of Europe: HIS 330 (a 5 is not listed; confirm)"
+    ],
+    [
+     "6-7",
+     null,
+     "History of Europe: HIS 330 & 331"
+    ],
+    [
+     "4-5",
+     null,
+     "History of Africa: HIS 218"
+    ],
+    [
+     "6-7",
+     null,
+     "History of Africa: HIS 218 & 220"
+    ],
+    [
+     "4-5",
+     null,
+     "History of the Americas: HIS 360"
+    ],
+    [
+     "6-7",
+     null,
+     "History of the Americas: HIS 360 & 361"
+    ],
+    [
+     "4-5",
+     null,
+     "History of West and South Africa: HIS 305 (6-7 not listed; confirm)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "Theory: MUS 121, 119, 122, 120"
+    ],
+    [
+     "4-7",
+     null,
+     "History: MUS 204, 305"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "Theory: MUS 121, 119"
+    ],
+    [
+     "4-7",
+     null,
+     "History: MUS 204"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "BIO 103 & BIO elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "BIO 103"
+    ]
+   ]
+  }
+ }
+}
