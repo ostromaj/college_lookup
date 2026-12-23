@@ -1,0 +1,551 @@
+{
+ "id": "university-of-rochester",
+ "name": "University of Rochester",
+ "short": "Rochester",
+ "aliases": [
+  "University of Rochester"
+ ],
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Advising Handbook AP and IB pages as read Dec. 2026. The AP table is headed 'Current Policy'. The IB table is headed 'Policy for the Class of 2028', so it may not be the chart for students entering now; confirm IB awards with Rochester.",
+ "sources": [
+  {
+   "label": "Credit and Placement by Examination",
+   "url": "https://www.rochester.edu/college/ccas/handbook/credit-by-exam.html"
+  },
+  {
+   "label": "Advanced Placement chart",
+   "url": "https://www.rochester.edu/college/ccas/handbook/ap.html"
+  },
+  {
+   "label": "International Baccalaureate chart",
+   "url": "https://www.rochester.edu/college/ccas/handbook/international-baccalaureate.html"
+  }
+ ],
+ "policy": [
+  "Students entering fall 2024 or later: at most 16 credits total from exams (AP, IB, A-Level, CAPE) plus college courses taken on a college campus in high school.",
+  "Scores beyond the 16 credits can still be used for placement and some requirements.",
+  "Exam credit can't satisfy the primary writing requirement or a College cluster, and can't speed up graduation beyond the College's enrollment policy.",
+  "AP English Language: no credit (see the primary writing requirement).",
+  "Physics: earn general elective credit from Physics 1 and 2 or course credit from Physics C, not both.",
+  "Statistics: credit for only one of STAT 180, STAT 190, PSCI 200, STAT 212, STAT 213 or BIOL/STAT 214.",
+  "IB Music: contact the department for credit or placement."
+ ],
+ "ibDiploma": "The Rochester exam pages used here do not mention the IB Diploma.",
+ "ibNote": "Higher Level only; the IB page says no credit is granted for Standard Level exams.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    4,
+    "African and African-American Studies; can count as a 100-level elective for the major/minor"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    null,
+    "Credit awarded after consultation with the department"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    4,
+    "Up to 4 studio art credits after completing a 100-level course with B or better (listed as Studio Arts)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    4,
+    "Up to 4 studio art credits after completing a 100-level course with B or better (listed as Studio Arts)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    4,
+    "Up to 4 studio art credits after completing a 100-level course with B or better (listed as Studio Arts)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "General credits; does not count toward the biology major or minor"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    4,
+    "CHEM 131 (taking CHEM 131 forfeits the credit)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    null,
+    "CSC 161"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    null,
+    "CSC 171"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    null,
+    "EESC 103 (listed as Earth and Environmental Science)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    null,
+    "ECON 108, only together with a 3, 4 or 5 in Macroeconomics"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    null,
+    "ECON 108, only together with a 4 or 5 in Microeconomics"
+   ]
+  ],
+  "English Language & Composition": [],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    4,
+    "Elective English credit (not for major) after completing an English literature course with B or better"
+   ]
+  ],
+  "US History": [
+   [
+    "5",
+    4,
+    "History elective credit; at most 4 credits total across US, European and World History"
+   ]
+  ],
+  "European History": [
+   [
+    "5",
+    4,
+    "History elective credit; at most 4 credits total across US, European and World History"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "5",
+    4,
+    "History elective credit; at most 4 credits total across US, European and World History"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    4,
+    "Anthropology credit; can count as a 100-level elective, not for ANTH 101"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    0,
+    "No AP credit; placed in MATH 161"
+   ],
+   [
+    "4-5",
+    null,
+    "MATH 161; placed in MATH 162 or 171"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    null,
+    "MATH 161; placed in MATH 162 or 171"
+   ],
+   [
+    "4-5",
+    null,
+    "MATH 161 and 162 (choosing MATH 171 gives 4 AP credits for MATH 162)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4",
+    null,
+    "Possible placement into CHIN 151; credit for CHIN 102 after completing 151 with B+ or better"
+   ],
+   [
+    "5",
+    null,
+    "Possible placement into CHIN 152; credit for CHIN 151 after completing 152 with B+ or better"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Placement in FREN 200; credit for FREN 153 after completing 200 with A- or better"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Placement in 152 or 200; credit for 151 after 152 (B+), or 151 and 152 after 200 (B+)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    null,
+    "Placement in ITAL 152; credit for ITAL 151 after completing 152 with B+ or better"
+   ],
+   [
+    "5",
+    null,
+    "Placement in ITAL 200; credit for ITAL 151 and 152 after completing 200 with B+ or better"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    null,
+    "Possible placement into JPNS 152; credit for 151 after completing 152 with B+ or higher (placement test required)"
+   ],
+   [
+    "5",
+    null,
+    "Possible placement into JPNS 201; credit for 151 and 152 after completing 201 with B+ or higher (placement test required)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    null,
+    "Placement into SPAN 152; credit for SPAN 151 after completing 152 with B+ or better (placement exam required)"
+   ],
+   [
+    "5",
+    null,
+    "Placement into SPAN 200; credit for SPAN 151 and 152 after completing 200 with B+ or better (placement exam required)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    null,
+    "Placement into SPAN 152; credit for SPAN 151 after completing 152 with B+ or better (placement exam required)"
+   ],
+   [
+    "5",
+    null,
+    "Placement into SPAN 200; credit for SPAN 151 and 152 after completing 200 with B+ or better (placement exam required)"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    null,
+    "LATN 102. A second Latin exam at 4-5 can earn LATN 208 after a Latin course numbered 103+ with B or better"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    null,
+    "MUSC 110"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4",
+    null,
+    "Conditional credit for PHYS 113 or 121; placement into PHYS 114, 122 or 142"
+   ],
+   [
+    "5",
+    null,
+    "PHYS 113 or 121; placement into PHYS 114, 122 or 142"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4",
+    null,
+    "Conditional credit for PHYS 122 (needs B- in the course placed into); placement into PHYS 123 or 143"
+   ],
+   [
+    "5",
+    null,
+    "PHYS 114, plus conditional credit for PHYS 122; placement into PHYS 123 or 143"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "5",
+    4,
+    "General college credit; not for the physics/astronomy major or minor"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "5",
+    4,
+    "General college credit; not for the physics/astronomy major or minor"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    4,
+    "Political science credit (US or Comparative; no extra credit for taking both)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    4,
+    "Political science credit (US or Comparative; no extra credit for taking both)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    null,
+    "PSYC 101 (a 3 no longer waives it)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    null,
+    "STAT 180"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "ANTH 101, after completing another course with C or better (listed as Social Anthropology)"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Elective biology, not for major (eligible for BIOL 112/113)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "CHEM 131 (taking CHEM 131 forfeits the credit)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "CSC 171; placement into CSC 172"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4",
+     0,
+     "Placement into ECON 207; no credit"
+    ],
+    [
+     "5-7",
+     null,
+     "ECON 108; placement into ECON 207"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Elective English credit, not for major, after an English literature course with C or better (listed as English)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Elective English credit, not for major, after an English literature course with C or better (listed as English)"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Elective international relations credit; can count for the international relations or political science major"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Up to 4 elective history credits; not for geographic, chronological or focus requirements"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese (any)": {
+   "HL": [
+    [
+     "5",
+     null,
+     "Placement into JPNS 152; credit for JPNS 151 after completing 152 with B+ or better"
+    ],
+    [
+     "6-7",
+     null,
+     "Placement into JPNS 201; credit for JPNS 151 and 152 after completing 201 with B+ or better"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "LATN 102"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "MATH 161; placement into MATH 162, or MATH 171 with no advanced credit (listed as HL mathematics)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "MATH 161; placement into MATH 162, or MATH 171 with no advanced credit (listed as HL mathematics)"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "PHIL 101"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "7",
+     4,
+     "General college credit; not for the physics/astronomy major or minor"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "PSYC 101"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "5",
+     null,
+     "Placement into SPAN 152; credit for SPAN 151 after completing 152 with B+ or better"
+    ],
+    [
+     "6-7",
+     null,
+     "Placement into SPAN 200; credit for SPAN 151 and 152 after completing 200 with B+ or better"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Elective English credit, not for major (listed as Theatre Arts)"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "Up to 4 studio art credits after completing a 100-level course with B or better"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "university-of-the-district-of-columbia",
+ "name": "University of the District of Columbia",
+ "short": "UDC",
+ "aliases": [
+  "University of the District of Columbia"
+ ],
+ "state": "DC",
+ "groups": [
+  "dmv"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "UDC's current Transfer Credit Policy web page and the 2024-2026 catalog (the newest catalog UDC's registrar page lists). UDC publishes a blanket rule in these, not an exam-by-exam AP or IB chart.",
+ "sources": [
+  {
+   "label": "Transfer Credit Policy (admissions page)",
+   "url": "https://www.udc.edu/admissions/transfer-students/transfer-credit-policy"
+  },
+  {
+   "label": "2024-2026 Course Catalog (PDF), Transfer Credit: Examinations",
+   "url": "https://www.udc.edu/_docs/academics/course-catalog/2024-2026.catalog.pdf"
+  }
+ ],
+ "policy": [
+  "No exam-by-exam chart was found, so no AP exams are listed individually here. Confirm each exam with UDC.",
+  "AP: the catalog says UDC only considers scores of 3, 4 and 5.",
+  "IB: the catalog says UDC only considers scores of 5 or above.",
+  "Exam credit counts as elective credit; it applies to degree requirements only if the academic department approves. Departments may set the acceptable score for their courses.",
+  "Credit-by-exam limit: 15 credits for community college (associate) students, 30 for Flagship (bachelor's) students.",
+  "Send official results directly from the testing agency. UDC uses American Council on Education standards to evaluate them.",
+  "The catalog says this evaluation is only accepted within your first two semesters."
+ ],
+ "ibDiploma": "The UDC sources used here do not mention the IB Diploma. Ask the registrar.",
+ "ibNote": "The catalog requires a score of 5 or higher and does not say whether Standard Level exams count. Confirm SL with UDC.",
+ "ap": {},
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Scores of 5+ are considered, as elective credit; department approval needed for degree requirements. Amount not stated."
+    ]
+   ]
+  }
+ }
+}

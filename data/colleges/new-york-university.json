@@ -1,0 +1,764 @@
+{
+ "id": "new-york-university",
+ "name": "New York University (College of Arts and Science)",
+ "short": "NYU (CAS)",
+ "aliases": [
+  "New York University"
+ ],
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "NYU College of Arts and Science (CAS), 2026-2027 Bulletin. Other NYU schools (Stern, Tandon, Tisch, Steinhardt and others) set their own rules and are not covered here.",
+ "sources": [
+  {
+   "label": "CAS Bulletin 2026-2027: Admissions (AP and IB charts)",
+   "url": "https://bulletins.nyu.edu/undergraduate/arts-science/admissions/"
+  }
+ ],
+ "policy": [
+  "These rows are for the College of Arts and Science only. Check your own NYU school's bulletin.",
+  "First-year CAS students: at most 32 advanced standing credits, including prior college courses.",
+  "No credit for the same subject twice across AP, IB, A Level and other international exams.",
+  "If you take the equivalent NYU course, you can lose the AP credit.",
+  "A 4 or 5 on any foreign language AP, or HL 6-7 in any foreign language, satisfies the CAS Core language requirement.",
+  "Exam credits can't be applied to the Foundations of Contemporary Culture requirements.",
+  "Official IB reports go to the Undergraduate Admissions Processing Center."
+ ],
+ "ibDiploma": "The CAS bulletin page used here does not mention extra credit tied to the IB Diploma.",
+ "ibNote": "Higher Level only, scores of 6 or 7, normally 8 credits. CAS never awards credit for Standard Level.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "Art History": [
+   [
+    "4",
+    4,
+    "Elective credit; no major/minor credit or ARTH-UA 10 exemption"
+   ],
+   [
+    "5",
+    4,
+    "ARTH-UA 10"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIOL-UA 11, BIOL-UA 12 (prehealth students can't place out with AP)"
+   ]
+  ],
+  "Business Principles & Personal Finance": [],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH-UA 121"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    4,
+    "MATH-UA 121"
+   ],
+   [
+    "5",
+    8,
+    "MATH-UA 121 and MATH-UA 122"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    8,
+    "CHEM-UA 125, CHEM-UA 126 (not for biology/chemistry majors or prehealth placement)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "EAST-UA 204; meets language requirement, not for placement"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSCI-UA 101"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    4,
+    "CSCI-UA 2 or CSCI-UA 3"
+   ]
+  ],
+  "Cybersecurity": [],
+  "English Language & Composition": [],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "Elective credit; satisfies Core Physical Science"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    4,
+    "FREN-UA 30"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    4,
+    "GERM-UA 4"
+   ]
+  ],
+  "Human Geography": [],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    4,
+    "ITAL-UA 12"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "EAST-UA 250; meets language requirement, not for placement"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    4,
+    "CLASS-UA 6"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON-UA 1"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON-UA 2"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    4,
+    "Elective credit; not for the Music major/minor"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS-UA 11 or PHYS-UA 91 (department permission for 91)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS-UA 12 or PHYS-UA 93 (department permission for 93)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    4,
+    "Generic politics credit, no course equivalent"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    4,
+    "Generic politics credit, no course equivalent"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MATH-UA 9"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    4,
+    "PSYCH-UA 1"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    4,
+    "SPAN-UA 4 (language placement exam needed to continue)"
+   ],
+   [
+    "5",
+    4,
+    "SPAN-UA 4 (can enroll in SPAN-UA 50)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    4,
+    "SPAN-UA 50"
+   ],
+   [
+    "5",
+    4,
+    "SPAN-UA 50 or above (placement evaluation to continue)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "PSYCH-UA 10 (not for Economics, International Relations or Sociology majors)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [],
+  "Studio Art: 3-D Design": [],
+  "Studio Art: Drawing": [],
+  "US History": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    4,
+    "Elective credit, no course equivalent"
+   ]
+  ],
+  "Seminar": [],
+  "Research": []
+ },
+ "ib": {
+  "Any subject (any)": {
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6",
+     8,
+     "MATH-UA 121 (4 of the 8 credits)"
+    ],
+    [
+     "7",
+     8,
+     "MATH-UA 121 and MATH-UA 122"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "MATH-UA 121 (4 of the 8 credits)"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "BIOL-UA 11, BIOL-UA 12 (prehealth students can't place out with IB)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "CHEM-UA 125, CHEM-UA 126 (not for biology/chemistry majors or prehealth placement)"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "CLASS-UA 9, CLASS-UA 10"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "CSCI-UA 101, CSCI-UA 102 (CS majors/minors: consult the department)"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "ECON-UA 1, ECON-UA 2"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent"
+    ]
+   ],
+   "SL": []
+  },
+  "English B": {
+   "HL": [],
+   "SL": []
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent (Africa/Middle East, Americas, Asia/Oceania or Europe)"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "CLASS-UA 5, CLASS-UA 6"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6",
+     8,
+     "Elective credit"
+    ],
+    [
+     "7",
+     8,
+     "PHIL-UA 1 (4 of the 8 credits)"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "No course equivalent; not for physics or chemistry majors/minors"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "PSYCH-UA 1 (4 of the 8 credits)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "ANTH-UA 1 (4 of the 8 credits)"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [],
+   "SL": []
+  },
+  "Film": {
+   "HL": [],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [],
+   "SL": []
+  },
+  "Music": {
+   "HL": [],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement; not for placement (take the CAS placement exam to continue)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement, not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement, not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "Elective credit, no course equivalent; meets language requirement, not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "No course equivalent; meets language requirement; not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "EAST-UA 203, EAST-UA 204; meets language requirement; not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "French B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "FREN-UA 11, FREN-UA 12; meets language requirement"
+    ]
+   ],
+   "SL": []
+  },
+  "German B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "GERM-UA 3, GERM-UA 4; meets language requirement"
+    ]
+   ],
+   "SL": []
+  },
+  "Hebrew B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "HBRJD-UA 3, HBRJD-UA 4; meets language requirement; placement exam needed to continue"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "No course equivalent; meets language requirement; not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "ITAL-UA 11, ITAL-UA 12; meets language requirement"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "EAST-UA 249, EAST-UA 250; meets language requirement; not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "EAST-UA 256, EAST-UA 257; meets language requirement; not for placement"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "PORT-UA 3, PORT-UA 4; meets language requirement; placement exam needed to continue"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "RUSSN-UA 3, RUSSN-UA 4; meets language requirement; placement exam needed to continue"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "SPAN-UA 3, SPAN-UA 4; meets language requirement"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

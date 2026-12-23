@@ -1,0 +1,171 @@
+{
+ "id": "princeton-university",
+ "name": "Princeton University",
+ "short": "Princeton",
+ "aliases": [
+  "Princeton University"
+ ],
+ "state": "NJ",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "Academic Year 2026-2027, Class of 2030 AP Table (marked Provisional). Placement and requirement fulfillment only, no credit.",
+ "sources": [
+  {
+   "label": "AP Table for Class of 2030",
+   "url": "https://advising.princeton.edu/placement/advanced-placement/ap-table-class-2030"
+  },
+  {
+   "label": "Advanced Placement",
+   "url": "https://advising.princeton.edu/placement/advanced-placement"
+  },
+  {
+   "label": "Advanced Standing (discontinued)",
+   "url": "https://advising.princeton.edu/placement/advanced-standing"
+  },
+  {
+   "label": "Placement tests (languages)",
+   "url": "https://advising.princeton.edu/placement/princeton-placement-tests"
+  },
+  {
+   "label": "B.S.E. first-year FAQ",
+   "url": "https://engineering.princeton.edu/undergraduate-studies/first-year-advising/first-year-faq"
+  }
+ ],
+ "policy": [
+  "No course credit: scores can fulfill some prerequisites and set placement, but don't reduce the number of courses needed to graduate.",
+  "Advanced standing is discontinued for the Class of 2029 and beyond.",
+  "AP scores don't replace distribution requirements.",
+  "Send official AP and IB scores directly to Princeton.",
+  "Only German and Latin accept standardized test scores for language placement; other languages use a Princeton placement test.",
+  "B.S.E. physics: you can't place out with AP/IB scores; take the department's requirement fulfillment test.",
+  "B.S.E. computing: you can't place out of the requirement; a placement test can move you to COS 217 or 226."
+ ],
+ "ibDiploma": "The Princeton pages used here do not mention the IB Diploma.",
+ "ibNote": "Princeton's table says a 7 on IB Higher Level counts like an AP 5 in most subjects, and a 6 like an AP 4, but doesn't say which subjects. So only IB awards stated for a named subject are listed here; for others (such as Biology, Math, German or Latin, where the table lists AP 5 awards) confirm with the department.",
+ "ap": {
+  "German Language & Culture": [
+   [
+    "5",
+    0,
+    "Exemption from German 101, 102, 105, 107 (language requirement fulfilled); 200-level placement. No credit."
+   ]
+  ],
+  "Latin": [
+   [
+    "5",
+    0,
+    "Exemption from Latin 101, 102, 105, 108 (language requirement fulfilled); 200-level placement. No credit."
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "5",
+    0,
+    "BC exam: exemption from MAT 103. Placement depends on math SAT: under 700 MAT 104/175; 700-740 MAT 201; 750-800 MAT 201/203 (215/216 for potential math majors). No credit."
+   ]
+  ],
+  "Biology": [
+   [
+    "5",
+    0,
+    "Exemption from EEB 211 for non-EEB majors only; EEB majors: recommended placement EEB 211. No credit."
+   ]
+  ],
+  "Chemistry": [
+   [
+    "5",
+    0,
+    "Fulfills one semester of General Chemistry; placement into CHM 215 or 202. No credit."
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "5",
+    0,
+    "Exemption from ECO 101; placement into ECO 100. With 5 in Micro too: exempt from 100 and 101, placement ECO 300/310 or 301/311. No credit."
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "5",
+    0,
+    "Exemption from ECO 100; placement into ECO 101. With 5 in Macro too: exempt from 100 and 101, placement ECO 300/310 or 301/311. No credit."
+   ]
+  ],
+  "Statistics": [
+   [
+    "5",
+    0,
+    "Exemption from ECO 202. No credit."
+   ]
+  ],
+  "Music Theory": [
+   [
+    "5",
+    0,
+    "Exemption from MUS 105; placement into MUS 106. No credit."
+   ]
+  ],
+  "French Language & Culture": [],
+  "Chinese Language & Culture": [],
+  "Italian Language & Culture": [],
+  "Japanese Language & Culture": [],
+  "Spanish Language & Culture": [],
+  "Spanish Literature & Culture": []
+ },
+ "ib": {
+  "Chemistry": {
+   "HL": [
+    [
+     "7",
+     0,
+     "Fulfills one semester of general chemistry (equivalent to CHM 201 or 207) and the B.S.E. chemistry requirement (stated on the B.S.E. FAQ). No credit."
+    ]
+   ]
+  },
+  "Arabic (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Chinese (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "French (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Hebrew (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Hindi (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Italian (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Japanese (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Korean (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Russian (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Spanish (any)": {
+   "HL": [],
+   "SL": []
+  }
+ }
+}

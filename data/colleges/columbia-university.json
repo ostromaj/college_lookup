@@ -1,0 +1,327 @@
+{
+ "id": "columbia-university",
+ "name": "Columbia University",
+ "short": "Columbia",
+ "aliases": [
+  "Columbia University"
+ ],
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "2026-2027: Columbia College and Columbia Engineering Academic Planning Guide and Bulletins. Columbia College and Engineering rules differ; each row says which applies.",
+ "sources": [
+  {
+   "label": "Academic Planning Guide 2026-2027 (PDF, AP charts)",
+   "url": "https://www.cc-seas.columbia.edu/sites/dsa/files/handbooks/Academic_Planning_Guide_2026-2027_1.pdf"
+  },
+  {
+   "label": "Columbia College Bulletin, Academic Regulations (AP, IB)",
+   "url": "https://bulletin.columbia.edu/columbia-college/regulations/"
+  },
+  {
+   "label": "Engineering Bulletin, First Year/Sophomore Program (AP, IB)",
+   "url": "https://bulletin.columbia.edu/columbia-engineering/undergraduate-studies/undergraduate-programs/first-year-sophomore-program/"
+  }
+ ],
+ "policy": [
+  "Maximum 16 points of advanced standing.",
+  "Send official scores to Columbia (CEEB code 2116).",
+  "You can't take a Columbia course covering the same or more basic material, or get credit twice for the same material.",
+  "Columbia College: exam credit can't exempt you from Core, Global Core or Science requirements (it can satisfy the language requirement).",
+  "Columbia College awards this credit after the first year.",
+  "AP Chinese does not satisfy the Columbia College language requirement."
+ ],
+ "ibDiploma": "The Columbia IB statements used here are per Higher Level exam and do not mention the IB Diploma.",
+ "ibNote": "Credit statements are for Higher Level exams with a 6 or 7. The Spanish language-requirement line says 'IB score of 5 or higher' without naming a level.",
+ "ap": {
+  "Art History": [
+   [
+    "5",
+    3,
+    "Engineering: nontechnical elective credit, no exemption from Art Humanities. Not on the CC chart."
+   ]
+  ],
+  "Biology": [
+   [
+    "5",
+    3,
+    "CC and Engineering: 3 points, no exemption"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    "3-6",
+    "CC and Engineering: 3 points after CHEM UN1604 with C or higher, or 6 after CHEM UN2045-2046 with C or higher"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CC and Engineering: exemption from COMS W1004; credit drops to 0 if it is taken"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CC and Engineering: exemption from COMS W1001; credit drops to 0 if it is taken"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    4,
+    "CC and Engineering: 4 points total and ECON UN1105 exemption only with both Micro and Macro: 5 on one and at least 4 on the other"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    4,
+    "CC and Engineering: 4 points total and ECON UN1105 exemption only with both Micro and Macro: 5 on one and at least 4 on the other"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "5",
+    3,
+    "CC and Engineering: 3 points, no exemption"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "5",
+    3,
+    "CC and Engineering: 3 points, no exemption"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: chart gives nothing for a 4."
+   ],
+   [
+    "5",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement; 3 points only after a 3000-level or higher French course with B or better."
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement, 0 points."
+   ],
+   [
+    "5",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement; 3 points only after a 3000-level or higher German course with B or better."
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement, 0 points."
+   ],
+   [
+    "5",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement; 3 points only after a 3000-level or higher Italian course with B or better."
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement, 0 points."
+   ],
+   [
+    "5",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement; 3 points only after a 3300-level or higher Spanish course with B or better."
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement, 0 points."
+   ],
+   [
+    "5",
+    3,
+    "Engineering: 3 points toward nontechnical electives. CC: satisfies language requirement; 3 points only after a 3300-level or higher Spanish course with B or better."
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "5",
+    0,
+    "CC: satisfies the foreign language requirement; no points stated"
+   ]
+  ],
+  "Latin": [
+   [
+    "5",
+    3,
+    "CC: satisfies language requirement; 3 points after a 3000-level+ course with B or better. Engineering: 3 points toward nontechnical electives."
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "5",
+    4,
+    "CC and Engineering: exemption from POLS UN2201"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "5",
+    4,
+    "CC and Engineering: exemption from POLS UN2501"
+   ]
+  ],
+  "European History": [
+   [
+    "5",
+    3,
+    "CC and Engineering: 3 points, no exemption"
+   ]
+  ],
+  "US History": [
+   [
+    "5",
+    3,
+    "CC and Engineering: 3 points, no exemption"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    3,
+    "CC and Engineering: 3 points, granted after completing Calculus II or higher (CC) / MATH UN1102 (Engineering) with C or better; 0 if MATH UN1101 is taken"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    3,
+    "CC and Engineering: 3 points, conditional on a higher math course with C or better; 0 if MATH UN1101 is taken"
+   ],
+   [
+    "5",
+    6,
+    "CC and Engineering: 6 points after MATH UN1201, UN1205 or UN1207 (CC) / APMA E2000 (Engineering) with C or better; 0 if MATH UN1101 is taken, 3 if MATH UN1102 is taken"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    3,
+    "CC and Engineering: 3 points (physics max 6); reduced to 0 if certain intro physics courses are taken"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    3,
+    "CC and Engineering: 3 points (physics max 6); reduced to 0 if certain intro physics courses are taken"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    "3-6",
+    "Needs 4+ on BOTH Physics 1 and 2; no exemption. Total for the pair: CC 6 points (cut to 3 or 0 if 1000-level physics is taken), Engineering 3."
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    "3-6",
+    "Needs 4+ on BOTH Physics 1 and 2; no exemption. Total for the pair: CC 6 points (cut to 3 or 0 if 1000-level physics is taken), Engineering 3."
+   ]
+  ],
+  "Psychology": [
+   [
+    "5",
+    0,
+    "CC and Engineering: exemption from PSYC UN1001, no credit"
+   ]
+  ],
+  "Statistics": [
+   [
+    "5",
+    3,
+    "CC: 3 points. Not on the Engineering chart."
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "Engineering: may grant 6 points per HL 6 or 7 in disciplines offered as Columbia undergraduate programs. CC: HL 6 or 7 can earn credit in disciplines Columbia College offers (points per exam not stated). Cap 16."
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6",
+     null,
+     "HL calculus 6-7: Engineering students start with Calculus II (MATH UN1102). Engineering: may grant 6 points per HL 6 or 7 in disciplines offered as Columbia undergraduate programs. CC: HL 6 or 7 can earn credit in disciplines Columbia College offers (points per exam not stated). Cap 16."
+    ],
+    [
+     "7",
+     null,
+     "A 7 also lets Engineering students take the placement exam for APMA E2000. Engineering: may grant 6 points per HL 6 or 7 in disciplines offered as Columbia undergraduate programs. CC: HL 6 or 7 can earn credit in disciplines Columbia College offers (points per exam not stated). Cap 16."
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "HL calculus 6-7: Engineering students start with Calculus II (MATH UN1102). Engineering: may grant 6 points per HL 6 or 7 in disciplines offered as Columbia undergraduate programs. CC: HL 6 or 7 can earn credit in disciplines Columbia College offers (points per exam not stated). Cap 16."
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "CC: satisfies the language requirement; 6 points of transfer credit (French appendix). Engineering: may grant 6 points under the general HL 6-7 rule. Cap 16."
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "HL": [
+    [
+     "5",
+     0,
+     "CC: satisfies the language requirement (guide says 'IB score of 5 or higher' and names no level)."
+    ],
+    [
+     "6-7",
+     null,
+     "CC: satisfies the language requirement. Engineering: may grant 6 points per HL 6 or 7 in disciplines offered as Columbia undergraduate programs. CC: HL 6 or 7 can earn credit in disciplines Columbia College offers (points per exam not stated). Cap 16."
+    ]
+   ]
+  }
+ },
+ "unitLabel": "points",
+ "unitShort": "pts"
+}
