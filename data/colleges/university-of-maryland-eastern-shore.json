@@ -1,0 +1,921 @@
+{
+ "id": "university-of-maryland-eastern-shore",
+ "name": "University of Maryland Eastern Shore",
+ "short": "UMES",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Public university",
+ "aliases": [
+  "University of Maryland Eastern Shore"
+ ],
+ "checked": "2026-12-23",
+ "coverage": "Old charts: the AP chart file is dated 2019 and the IB chart file 2023, and both use discontinued or older exam and course names. They may not reflect current AP and IB exams. They were still the charts linked by the registrar and transfer pages in Dec 2026; confirm with UMES.",
+ "sources": [
+  {
+   "label": "UMES AP chart (PDF)",
+   "url": "https://www.umes.edu/registrar/wp-content/uploads/sites/129/2023/06/AP-SCORES-1.pdf"
+  },
+  {
+   "label": "UMES IB chart (PDF)",
+   "url": "https://www.umes.edu/registrar/wp-content/uploads/sites/129/2023/06/IB.pdf"
+  },
+  {
+   "label": "UMES Prior Learning Credit Policy (PDF)",
+   "url": "https://www.umes.edu/registrar/wp-content/uploads/sites/129/2024/10/4.2-Prior-Learning-Policy.docx-1-1.pdf"
+  }
+ ],
+ "policy": [
+  "AP: minimum score 3. IB: minimum score 3 at SL or HL.",
+  "Maximum 60 credits of prior learning credit (AP, IB, CLEP and others combined).",
+  "Send official AP scores from College Board and IB scores from the IB results service (the policy document leaves the UMES AP code blank).",
+  "No credit for exams repeated or taken after you enroll, and no credit for both an exam and the equivalent course.",
+  "IB: the UMES policy document says credit is awarded based on departmental approval. The IB chart says credit toward major requirements must be approved by the academic department.",
+  "The AP chart is old: it lists Physics B and does not list AP Physics 1 or 2, Computer Science Principles, Precalculus and other newer exams. Ask UMES about those.",
+  "The IB chart predates the current IB Math courses. It lists Mathematics SL and HL, plus Mathematical Studies SL (MATH 102, 3 credits)."
+ ],
+ "ibDiploma": "The IB chart lists no Diploma credit; it says IB transfer is accepted only course by course.",
+ "ibNote": "SL and HL both count from a score of 3; many HL subjects list more courses at 6-7.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    6,
+    "ARTS 211 Art History I and/or ARTS 212 Art History II"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    6,
+    "ARTS 102 Drawing I and/or ARTS 103 Drawing II (chart: 'Drawing or General Portfolio')"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    8,
+    "BIOL 101 + 103 lab and BIOL 111 + 113 lab"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    "3-4",
+    "MATH 112 Calculus I (chart's hours column says 3 to 4)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    "6-8",
+    "MATH 112 Calculus I and/or MATH 211 Calculus II"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    8,
+    "CHEM 101 + 103 lab and/or CHEM 102 + 104 lab"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    "3-4",
+    "CSDP 220 Intro to Computer Programming (chart's hours column says 3 to 4)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 201"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 202"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    6,
+    "ENGL 101 and/or ENGL 102"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    6,
+    "English elective and/or Gen Ed I D Literature"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    null,
+    "ENVS 101 (chart's hours column says 4 but the course is 3; confirm with college)"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    null,
+    "Gen Ed I B or lower-level History elective (chart's hours column says 6 but the listed item is 3; confirm with college)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    6,
+    "FREN 101 and/or FREN 102"
+   ],
+   [
+    "4",
+    9,
+    "FREN 101, 102 and/or 201"
+   ],
+   [
+    "5",
+    12,
+    "FREN 101, 102, 201 and/or 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    6,
+    "Gen Ed I C and Gen Ed VI"
+   ],
+   [
+    "4-5",
+    null,
+    "Gen Ed I C and Gen Ed VI (chart's hours column says 9 to 12 but lists only 6 credits; confirm with college)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    6,
+    "Gen Ed I C and Gen Ed VI"
+   ],
+   [
+    "4-5",
+    null,
+    "Gen Ed I C and Gen Ed VI (chart's hours column says 9 to 12 but lists only 6 credits; confirm with college)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    null,
+    "Gen Ed I C (chart shows 3 for the course but marks total hours 'Under Review'; confirm with college)"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    null,
+    "Gen Ed I C (chart shows 3 for the course but marks total hours 'Under Review'; confirm with college)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "Lower-level elective"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POLI 200 Intro to American Government"
+   ]
+  ],
+  "Human Geography": [],
+  "Music Theory": [
+   [
+    "3-5",
+    null,
+    "MUSI 102 Music Theory I (chart's hours column says 5 but the course is 4; confirm with college)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 121 + 123 lab"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 122 + 124 lab"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYC 100"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    6,
+    "SPAN 101 and/or 102"
+   ],
+   [
+    "4",
+    9,
+    "SPAN 101, 102 and/or 201"
+   ],
+   [
+    "5",
+    12,
+    "SPAN 101, 102, 201 and/or 202"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    null,
+    "Under review; confirm with college"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 210 Elementary Statistics"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    6,
+    "HIST 201 and/or HIST 202"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    6,
+    "HIST 101 and/or HIST 102 (chart says 'World History')"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Literature": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ENGL 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-4",
+     3,
+     "ENGL 101"
+    ],
+    [
+     "5-7",
+     6,
+     "ENGL 101 + Gen Ed I D"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ENGL 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-4",
+     3,
+     "ENGL 101"
+    ],
+    [
+     "5-7",
+     6,
+     "ENGL 101 + ENGL 102"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ENGL 205 Intro to Drama (English only)"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ARAB 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "ARAB 101"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "ARAB 102 on the 6+ line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "CHIN 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "CHIN 101"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "CHIN 102 on the 6-7 line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "French B": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "FREN 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     6,
+     "FREN 101 + 102"
+    ],
+    [
+     "6-7",
+     "6-12",
+     "FREN 201 + 202 on the 6-7 line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "SPAN 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     6,
+     "SPAN 101 + 102"
+    ],
+    [
+     "6-7",
+     "6-12",
+     "SPAN 201 + 202 on the 6-7 line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "Gen Ed I C language (languages not listed by name)"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "Gen Ed I C language (languages not listed by name)"
+    ],
+    [
+     "6-7",
+     6,
+     "Gen Ed I C language (languages not listed by name)"
+    ]
+   ]
+  },
+  "Arabic ab initio": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ARAB 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "ARAB 101"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "ARAB 102 on the 6-7 line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "Spanish ab initio": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "SPAN 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "SPAN 101"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "SPAN 102 on the 6-7 line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "French ab initio": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "FREN 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "FREN 101"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "FREN 102 on the 6-7 line; chart doesn't say whether the courses for a 3+ are also added; confirm"
+    ]
+   ]
+  },
+  "Language ab initio (any)": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "Gen Ed I C language (languages not listed by name)"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "Gen Ed I C language (languages not listed by name)"
+    ],
+    [
+     "6-7",
+     6,
+     "Gen Ed I C language (languages not listed by name)"
+    ]
+   ]
+  },
+  "Business Management": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "BUAD 132"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "BUAD 132"
+    ],
+    [
+     "6-7",
+     null,
+     "BUAD 132; credits listed as 'Dept. Review'"
+    ]
+   ]
+  },
+  "Economics": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ECON 201 (Macro)"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "ECON 201 (Macro)"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "ECON 202 (Micro) on the 6-7 line; chart doesn't say whether ECON 201 from the 3+ line is also added; confirm"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ENVS 101"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "3-5",
+     3,
+     "GEOG 201"
+    ],
+    [
+     "6-7",
+     6,
+     "GEOG 201 + 202"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "Gen Ed II"
+    ]
+   ]
+  },
+  "History": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "HIST 101 History of World Civ. I"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "HIST 101 (World Civ. I)"
+    ],
+    [
+     "6-7",
+     "3-6",
+     "HIST 102 (World Civ. II) on the 6-7 line; chart reads 'HIST 101 ... or', so confirm whether you get both"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "BUED 212 Computer Concepts I (listed as 'Info Tech')"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "PHIL 201 Intro to Logic"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "PHIL 201"
+    ],
+    [
+     "6-7",
+     6,
+     "PHIL 201 + PHIL 202"
+    ]
+   ]
+  },
+  "Psychology": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "PSYC 100"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "PSYC 100"
+    ],
+    [
+     "6-7",
+     6,
+     "PSYC 100 + PSYC 205"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "SL": [
+    [
+     "3-5",
+     3,
+     "Gen Ed II"
+    ],
+    [
+     "6-7",
+     6,
+     "Gen Ed II"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "Gen Ed II"
+    ],
+    [
+     "6-7",
+     6,
+     "Gen Ed II"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "Gen Ed II"
+    ]
+   ]
+  },
+  "Biology": {
+   "SL": [
+    [
+     "3-7",
+     4,
+     "BIOL 101 + 103 lab"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     4,
+     "BIOL 111 + 113 lab"
+    ],
+    [
+     "6-7",
+     8,
+     "BIOL 111/113 + BIOL 112/114"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "SL": [
+    [
+     "3-7",
+     4,
+     "CHEM 101 + 103 lab"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     4,
+     "CHEM 111 + 113 lab"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 111/113 + CHEM 112/114"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "SL": [
+    [
+     "3-7",
+     4,
+     "CSDP 220"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     4,
+     "CSDP 220"
+    ],
+    [
+     "6-7",
+     null,
+     "Departmental review"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "3-7",
+     3,
+     "Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "3-7",
+     3,
+     "Elective"
+    ]
+   ]
+  },
+  "Physics": {
+   "SL": [
+    [
+     "3-7",
+     4,
+     "PHYS 121 + 123 lab"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     4,
+     "PHYS 121 + 123 lab"
+    ],
+    [
+     "6-7",
+     8,
+     "PHYS 121/123 + PHYS 122/124"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "EXSC 111 Personal Health/Fitness"
+    ]
+   ]
+  },
+  "Dance": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "Gen Ed I"
+    ]
+   ]
+  },
+  "Film": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ENGL 215 Intro to Film"
+    ]
+   ]
+  },
+  "Music": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "MUSI 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-7",
+     3,
+     "MUSI 101"
+    ]
+   ]
+  },
+  "Theatre": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "THAR 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "THAR 101"
+    ],
+    [
+     "6-7",
+     6,
+     "THAR 101 + THAR 102"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "ARTS 101"
+    ]
+   ],
+   "HL": [
+    [
+     "3-7",
+     6,
+     "ARTS 101 + Gen Ed I"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "MATH 109 College Algebra (listed as Mathematics on UMES's older chart — confirm)"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "MATH 109 College Algebra (listed as Mathematics on UMES's older chart — confirm)"
+    ],
+    [
+     "6-7",
+     7,
+     "MATH 109 + MATH 112 Calculus I (listed as Mathematics on UMES's older chart — confirm)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "SL": [
+    [
+     "3-7",
+     3,
+     "MATH 109 College Algebra (listed as Mathematics on UMES's older chart — confirm)"
+    ]
+   ],
+   "HL": [
+    [
+     "3-5",
+     3,
+     "MATH 109 College Algebra (listed as Mathematics on UMES's older chart — confirm)"
+    ],
+    [
+     "6-7",
+     7,
+     "MATH 109 + MATH 112 Calculus I (listed as Mathematics on UMES's older chart — confirm)"
+    ]
+   ]
+  }
+ }
+}

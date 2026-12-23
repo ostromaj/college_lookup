@@ -1,0 +1,410 @@
+{
+ "id": "hood-college",
+ "name": "Hood College",
+ "short": "Hood",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Private college",
+ "aliases": [
+  "Hood College"
+ ],
+ "checked": "2026-12-23",
+ "coverage": "Hood College 2026-2027 catalog. The AP chart applies beginning Fall 2026.",
+ "sources": [
+  {
+   "label": "Hood 2026-27: Credit for Prior Learning (limits)",
+   "url": "https://hood.smartcatalogiq.com/en/2026-2027/hood-college-2026-2027-catalog/undergraduate-studies/undergraduate-academic-policies/transfer-policy-and-credit-for-prior-learning/credit-for-prior-learning"
+  },
+  {
+   "label": "Hood 2026-27: Advanced Placement",
+   "url": "https://hood.smartcatalogiq.com/en/2026-2027/hood-college-2026-2027-catalog/undergraduate-studies/undergraduate-academic-policies/transfer-policy-and-credit-for-prior-learning/credit-for-prior-learning/advanced-placement"
+  },
+  {
+   "label": "Hood 2026-27: International Baccalaureate",
+   "url": "https://hood.smartcatalogiq.com/en/2026-2027/hood-college-2026-2027-catalog/undergraduate-studies/undergraduate-academic-policies/transfer-policy-and-credit-for-prior-learning/credit-for-prior-learning/international-baccalaureate"
+  }
+ ],
+ "policy": [
+  "AP: beginning Fall 2026, scores of 3, 4 or 5 earn credit.",
+  "General rule: AP exams not listed in the catalog's chart get general elective credit.",
+  "Maximum 30 credits from prior learning (AP, IB, CLEP and others) and Satisfactory/Unsatisfactory Hood courses combined.",
+  "Credit by exam can't count toward the minimum 30 Hood credits or the 12 major credits required at Hood.",
+  "Official AP score report or IB transcript required; degree candidates only."
+ ],
+ "ibDiploma": "IB Diploma with 30 or higher and no score below 4 in any of the six groups may be awarded up to 30 credits.",
+ "ibNote": "Without the full Diploma, only HL scores of 5-7 are considered, case by case. No SL credit is listed.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ART 220 or ART 221"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ARTS 123"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 101"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ARTS 101"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BIOL 130-149 (non-lab science)"
+   ],
+   [
+    "4-5",
+    4,
+    "BIOL 110-129 (lab science)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    4,
+    "CHEM 100"
+   ],
+   [
+    "4",
+    4,
+    "CHEM 101"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 101 + CHEM 102"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    3,
+    "100-level CS elective"
+   ],
+   [
+    "4-5",
+    3,
+    "CS elective"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    3,
+    "CS elective"
+   ],
+   [
+    "4-5",
+    3,
+    "CS 201"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 205"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 206"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 102"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENGL 221"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-4",
+    3,
+    "ENSP 101"
+   ],
+   [
+    "5",
+    4,
+    "ENSP 101 (3 cr) + ENSP 102 (1 cr)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 101"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "History elective"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    3,
+    "HIST 218"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 266"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "MATH 201"
+   ],
+   [
+    "4-5",
+    null,
+    "General rule: AP scores of 3, 4 or 5 earn credit, but the Calculus AB line names only a score of 3, so the course and credits for a 4 or 5 aren't stated (confirm with college)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 201 (the catalog's BC/AB subscore line also lists MATH 201)"
+   ],
+   [
+    "4-5",
+    null,
+    "MATH 202 (4 credits). The catalog also lists MATH 201 (4 credits) for the BC/AB subscore but doesn't say whether you get both (confirm with college)"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    3,
+    "MATH 120"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "MATH 112"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 213"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUSC 101"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "General Physics elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 101"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "General Physics elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 102"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "General Physics elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 203"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "General Physics elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 204"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PSCI 210"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PSCI 203"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 101"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    null,
+    "General rule: exams not listed in the catalog get general elective credit (number of credits not stated)"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    null,
+    "General rule: exams not listed in the catalog get general elective credit (number of credits not stated)"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    null,
+    "General rule: exams not listed in the catalog get general elective credit (number of credits not stated)"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    null,
+    "General rule: exams not listed in the catalog get general elective credit (number of credits not stated)"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    null,
+    "General rule: exams not listed in the catalog get general elective credit (number of credits not stated)"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Case by case if you don't have the full Diploma (confirm with college)"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,977 @@
+{
+ "id": "st-mary-s-college-of-maryland",
+ "name": "St. Mary's College of Maryland",
+ "short": "St. Mary's (MD)",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Public university",
+ "aliases": [
+  "St. Mary's College of Maryland"
+ ],
+ "checked": "2026-12-23",
+ "coverage": "Registrar's Transfer of Credit page (AP and IB equivalency tables) and 2026-2027 catalog, checked Dec 2026. The equivalency page is not dated.",
+ "sources": [
+  {
+   "label": "SMCM Transfer of Credit (AP and IB tables)",
+   "url": "https://www.smcm.edu/registrar/academic-records/transfer-of-credit/"
+  },
+  {
+   "label": "SMCM 2026-27 catalog: Academic Policies",
+   "url": "https://catalog.smcm.edu/content.php?catoid=6&navoid=275"
+  }
+ ],
+ "policy": [
+  "AP: minimum score 3; each exam transfers as 4 credits (Music Theory is by subscore).",
+  "IB: minimum score 5; each exam transfers as 4 credits.",
+  "Credit by examination is limited to 45 credit hours and counts only as lower-division credit.",
+  "Scores must be sent directly by the testing agency to the Registrar (AP code 5601).",
+  "The college's pages conflict on IB SL: the registrar table lists SL equivalencies, and the catalog says credit is awarded for standard or higher level courses but also says no credit is awarded for standard-level examinations. Confirm before counting on SL credit.",
+  "IB: departments may change the credit, minimum score or course equivalency."
+ ],
+ "ibDiploma": "The 2026-27 catalog says four credits are awarded for an IB Diploma, in recognition of the Extended Essay and Theory of Knowledge (grade of at least C-). The registrar table also lists Extended Essay, TOK and CAS as lower-division elective; confirm how these combine.",
+ "ibNote": "Score 5+ required. The registrar table lists both HL and SL, but the 2026-27 catalog says no credit for standard-level exams, so confirm SL credit.",
+ "ap": {
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    4,
+    "ART 205"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    4,
+    "ART 205"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    4,
+    "ART 204"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    4,
+    "AADS lower-division elective"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    4,
+    "ARTH 250"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    4,
+    "BIOL 101"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    4,
+    "BADM 101"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    4,
+    "MATH 151"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    4,
+    "MATH 152. If BC is below 3 but the AB subscore is 3-5, you get MATH 151 instead (never both)."
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    4,
+    "CHEM 103"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    4,
+    "ILCC 102"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    4,
+    "POSC lower-level elective"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    4,
+    "COSC 120"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    4,
+    "COSC lower-division elective"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    4,
+    "COSC lower-division elective"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    4,
+    "ENGL 102"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    4,
+    "ENGL 106"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    4,
+    "ENST 250"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    4,
+    "HIST 105"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    4,
+    "ILCF 102"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    4,
+    "LNGU 102"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    4,
+    "College lower-level elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    4,
+    "LNGU 102"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-5",
+    4,
+    "LNGU 102"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    4,
+    "ECON 103"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    4,
+    "ECON 102"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    "1-4",
+    "Subscores only: non-aural subscore = 3 credits (MUSC 203); aural subscore = 1 credit (MUSC 201)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHYS 121"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHYS 122"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHYS 122"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHYS 141"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    4,
+    "MATH 111"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    4,
+    "PSYC 101"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    4,
+    "College lower-level elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    4,
+    "College lower-level elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    4,
+    "ILCS 102 (ILCS lower-level elective for the second exam if you take both Language and Literature)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    4,
+    "ILCS 102 (ILCS lower-level elective for the second exam if you take both Language and Literature)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    4,
+    "MATH 221"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    4,
+    "POSC lower-level elective"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    4,
+    "HIST 200"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    4,
+    "HIST 108"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BIOL 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "BIOL 101 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "BADM 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "BADM 101 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CHEM 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Chemistry lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LNGU 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LNGU 201 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LNGU 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LNGU 201 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "COSC 120"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "COSC 120 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "TDPS 260"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "TDPS 260 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Economics lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Economics lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ENST 285"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "ENST 285 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ENST 285"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "ENST 285 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Political Science lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Political Science lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "History lower-division elective (registrar note: may count as COREHU instead if it is your only History course)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "History lower-division elective (registrar note: may count as COREHU instead if it is your only History course) (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Language ab initio (any)": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LNGU 202"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LNGU 201 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "ENGL 130 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Core Math"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Core Math (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Core Math"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Core Math (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Music lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Music lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "PHIL 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "PHIL 101 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Physics lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Physics lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "PSYC 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "PSYC 101 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ANTH 230"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "ANTH 230 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "TDPS lower-division elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "TDPS lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "ART 233"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "ART 205 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "5-7",
+     4,
+     "College lower-division elective (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LNGU 202 (listed as Language A: Language and Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LNGU 202 (listed as Language A: Language and Literature) (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "Language A: Language and Literature = LNGU 202; Language A: Literature = LNGU 102 (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "LNGU 102 (listed as Language A: Literature; level not specified)"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "LNGU 102 (listed as Language A: Literature; level not specified) (SMCM's 2026-27 catalog also says no credit for SL exams; confirm with college)"
+    ]
+   ]
+  }
+ }
+}

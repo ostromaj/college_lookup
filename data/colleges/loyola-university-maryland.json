@@ -1,0 +1,416 @@
+{
+ "id": "loyola-university-maryland",
+ "name": "Loyola University Maryland",
+ "short": "Loyola Maryland",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Private university",
+ "aliases": [
+  "Loyola University Maryland"
+ ],
+ "checked": "2026-12-23",
+ "coverage": "AP score chart labeled 2026-2027 (Class of 2030). IB rule from the advising page and 2026-2027 undergraduate catalogue.",
+ "sources": [
+  {
+   "label": "Loyola AP chart 2026-2027 (PDF)",
+   "url": "https://www.loyola.edu/_media/department/academic-advising/documents/students/ap-chart/AP-Chart-for-Class-of-2030_4-30-26.pdf"
+  },
+  {
+   "label": "Loyola AP, IB, A-Levels and College Courses",
+   "url": "https://www.loyola.edu/department/academic-advising/students/first-year/ap-ib-college-courses/"
+  },
+  {
+   "label": "Loyola 2026-27 catalogue: Admission (Credit for Prior Learning)",
+   "url": "https://catalogue.loyola.edu/content.php?catoid=43&navoid=1616"
+  }
+ ],
+ "policy": [
+  "AP minimum score depends on the department (3, 4 or 5).",
+  "Maximum 60 credits from AP, IB, A-Level, dual enrollment and other prior learning combined.",
+  "Have AP scores sent directly to Loyola; IB credit requires official score notification.",
+  "No credit for both ST 210 and ST 265."
+ ],
+ "ibDiploma": "No extra credit for the Diploma is stated.",
+ "ibNote": "Scores of 5 or higher can be considered at both HL and SL; Loyola's advising and catalogue pages give no course-by-course IB chart.",
+ "ap": {
+  "Art History": [
+   [
+    "4",
+    3,
+    "AH 111"
+   ],
+   [
+    "5",
+    6,
+    "AH 110 + AH 111"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "SA 224 or PT 270, pending portfolio review by department"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "SA 366, pending portfolio review by department"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "SA 225, pending portfolio review by department"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "BL 150 (3 cr) + BL 151 (1 cr)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CH 110"
+   ],
+   [
+    "4-5",
+    8,
+    "CH 101/105 + CH 102/106"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    0,
+    "Automatic placement into CI 104 (no AP credit)"
+   ],
+   [
+    "4",
+    3,
+    "CI 104"
+   ],
+   [
+    "5",
+    6,
+    "CI 104 + CI 201"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    3,
+    "CS 120"
+   ],
+   [
+    "4-5",
+    4,
+    "CS 151"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CS 120"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-5",
+    3,
+    "IS 355"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "EC 102"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "EC 103"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "EN 101"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "WR 100"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "ENV 114 (may elect to change to BL 111)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    0,
+    "Automatic placement into FR 104 (no AP credit)"
+   ],
+   [
+    "4",
+    3,
+    "FR 104"
+   ],
+   [
+    "5",
+    6,
+    "FR 104 + FR 201"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    0,
+    "Automatic placement into GR 104 (no AP credit)"
+   ],
+   [
+    "4",
+    3,
+    "GR 104"
+   ],
+   [
+    "5",
+    6,
+    "GR 104 + GR 201"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HS 207"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HS 200"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HS 206"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "HS 219"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    0,
+    "Automatic placement into IT 104 (no AP credit)"
+   ],
+   [
+    "4",
+    3,
+    "IT 104"
+   ],
+   [
+    "5",
+    6,
+    "IT 104 + IT 201"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    0,
+    "Automatic placement into LT 104 (no AP credit)"
+   ],
+   [
+    "4-5",
+    6,
+    "LT 103 + LT 104"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "ST 110"
+   ],
+   [
+    "4-5",
+    3,
+    "ST 210, ST 265 or EC 220 (depends on major)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    null,
+    "Credit for MA 151 and placement into MA 252 (chart gives no credit number); can be changed to MA 251 after passing MA 252 with C or higher. AB subscore counts too."
+   ],
+   [
+    "4-5",
+    4,
+    "MA 251 (AB subscore counts too)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MA 251"
+   ],
+   [
+    "4-5",
+    8,
+    "MA 251 + MA 252"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    0,
+    "Automatic placement into MA 151, MA 251 or ST 210 (no AP credit)"
+   ],
+   [
+    "4-5",
+    3,
+    "MA 109"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4",
+    3,
+    "MU 201"
+   ],
+   [
+    "5",
+    6,
+    "MU 201 + MU 302"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PH 101"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PH 102"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PH 201 (PH 291 lab credit possible with Physics Dept. permission)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PH 202 (PH 292 lab credit possible with Physics Dept. permission)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PS 102"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PS 350"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PY 101"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    0,
+    "Automatic placement into SN 104 (no AP credit)"
+   ],
+   [
+    "4",
+    3,
+    "SN 104"
+   ],
+   [
+    "5",
+    6,
+    "SN 104 + SN 201"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    3,
+    "SN 104"
+   ],
+   [
+    "5",
+    6,
+    "SN 104 + SN 200-level literature course"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Credit can be considered at 5+; no course chart is given. Loyola decides case by case with the department (confirm with college)."
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     null,
+     "Credit can be considered at 5+; no course chart is given. Loyola decides case by case with the department (confirm with college)."
+    ]
+   ]
+  }
+ }
+}
