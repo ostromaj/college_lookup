@@ -226,6 +226,23 @@
     $("#my-out").innerHTML = h;
   }
 
+  /* ---------- DIRECTORY ---------- */
+  let DIR = [];
+  const norm = t => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  function renderDir() {
+    const q = norm($("#dir-q").value || ""), st = $("#dir-state").value, show = $("#dir-show").value;
+    const rows = DIR.filter(d => (!q || norm(d.name).includes(q)) && (!st || d.state === st) && (!show || d.full));
+    $("#dir-count").textContent = `${rows.length} of ${DIR.length} colleges · ${DIR.filter(d => d.full).length} with full charts`;
+    $("#dir-out").innerHTML = `<div class="tablewrap"><table><thead><tr><th>College</th><th>State</th><th>AP / IB credit rules</th></tr></thead><tbody>` +
+      rows.map(d => `<tr><td class="exam">${esc(d.name)}</td><td>${esc(d.state)}</td><td>${
+        d.full ? `<a class="res good" href="#lookup" data-open="${esc(d.full)}">Full chart</a> ` : ""}${
+        d.ap_url ? `<a href="${esc(d.ap_url)}" target="_blank" rel="noopener">${d.ib_url ? "AP page" : "Official credit page"}</a>` : ""}${
+        d.ib_url ? ` · <a href="${esc(d.ib_url)}" target="_blank" rel="noopener">IB page</a>` : ""}${
+        !d.full && !d.ap_url ? '<span class="meta">No official page found yet — ask the registrar</span>' : ""}${
+        !d.full && d.caution ? '<div class="meta">⚠ This page may be older or cover only part of the school — confirm with the registrar.</div>' : ""}</td></tr>`).join("") +
+      `</tbody></table></div>`;
+  }
+
   /* ---------- SOURCES ---------- */
   function renderSources() {
     $("#src-out").innerHTML = [...C].sort((a, b) => a.name.localeCompare(b.name)).map(c =>
@@ -236,7 +253,7 @@
   /* ---------- tabs ---------- */
   function showTab() {
     const t = (location.hash || "#lookup").slice(1);
-    const name = ["lookup", "compare", "mine", "learn", "sources"].includes(t) ? t : "lookup";
+    const name = ["lookup", "compare", "mine", "all", "learn", "sources"].includes(t) ? t : "lookup";
     document.querySelectorAll(".tab").forEach(s => s.hidden = s.id !== "tab-" + name);
     document.querySelectorAll("#tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === name));
   }
@@ -268,7 +285,21 @@
     $("#my-diploma").onchange = renderMine;
     groupButtons($("#my-groups"), myState, renderMine);
 
-    renderLookup(); renderCompare(); renderMine(); renderSources();
+    try {
+      const raw = await (await fetch("data/directory.json")).json();
+      const byName = {}; C.forEach(c => { (c.aliases || []).concat([c.name]).forEach(n => byName[norm(n)] = c.id); });
+      const seen = new Set();
+      DIR = raw.map(d => { const id = d.full || byName[norm(d.name)]; if (id) seen.add(id); return Object.assign({}, d, { full: id || null }); });
+      C.filter(c => !seen.has(c.id)).forEach(c => DIR.push({ name: c.name, state: c.state, full: c.id, ap_url: null, ib_url: null }));
+      DIR.sort((a, b) => a.name.localeCompare(b.name));
+      const states = [...new Set(DIR.map(d => d.state))].sort();
+      $("#dir-state").insertAdjacentHTML("beforeend", states.map(s => `<option>${s}</option>`).join(""));
+    } catch (e) { DIR = C.map(c => ({ name: c.name, state: c.state, full: c.id })); }
+    ["#dir-state", "#dir-show"].forEach(s => $(s).onchange = renderDir);
+    $("#dir-q").oninput = renderDir;
+    $("#dir-out").onclick = e => { const a = e.target.closest("[data-open]"); if (!a) return; $("#lk-college").value = a.dataset.open; renderLookup(); };
+
+    renderLookup(); renderCompare(); renderMine(); renderSources(); renderDir();
     window.addEventListener("hashchange", showTab); showTab();
   }
   boot().catch(err => {

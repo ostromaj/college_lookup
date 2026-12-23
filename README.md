@@ -29,3 +29,6 @@ Each college is one file in `data/colleges/<id>.json`, listed in `data/colleges/
 3. Commit. GitHub Pages redeploys automatically.
 
 Colleges update charts every year (often over the summer), so recheck each fall.
+
+## All colleges directory
+`data/directory.json` lists ~300 colleges with links to each one's own official AP/IB credit page (links checked 2026-12-23). `"caution": true` marks pages that may be older or cover only part of the school. Colleges with a full chart in `data/colleges/` are matched by name and marked "Full chart".

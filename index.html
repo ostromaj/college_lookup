@@ -16,6 +16,7 @@
       <a href="#lookup" data-tab="lookup">Look up</a>
       <a href="#compare" data-tab="compare">Compare colleges</a>
       <a href="#mine" data-tab="mine">My scores</a>
+      <a href="#all" data-tab="all">All colleges</a>
       <a href="#learn" data-tab="learn">How it works</a>
       <a href="#sources" data-tab="sources">Sources</a>
     </nav>
@@ -95,6 +96,25 @@
     <ul id="my-list" class="chips"></ul>
     <div class="groupfilter" id="my-groups"></div>
     <div id="my-out"></div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section id="tab-all" class="tab" hidden>
+    <h1>All colleges</h1>
+    <p class="lede">Colleges marked <span class="res good">Full chart</span> have every AP and IB rule on this site, checked line by line. For the rest, we link straight to the college's own official AP/IB credit page so you're reading the real rules, not a guess. More full charts are added over time.</p>
+    <div class="controls">
+      <label class="grow">Search
+        <input id="dir-q" type="search" placeholder="College name">
+      </label>
+      <label>State
+        <select id="dir-state"><option value="">All states</option></select>
+      </label>
+      <label>Show
+        <select id="dir-show"><option value="">Everything</option><option value="full">Full charts only</option></select>
+      </label>
+    </div>
+    <div id="dir-count" class="meta"></div>
+    <div id="dir-out"></div>
   </section>
 
   <!-- LEARN -->
