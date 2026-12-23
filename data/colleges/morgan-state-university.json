@@ -1,0 +1,1152 @@
+{
+ "id": "morgan-state-university",
+ "name": "Morgan State University",
+ "short": "Morgan State",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "Morgan State AP score chart (effective 10/01/2022) and IB score chart (updated 08/25/2025), the charts linked on the registrar page",
+ "sources": [
+  {
+   "label": "Registrar: AP, IB and prior learning credit",
+   "url": "https://www.morgan.edu/office-of-the-registrar/transfer-evaluation-and-articulation-services/ap-ib-cambridge-clep-and-other-forms-of-prior-learning-credit"
+  },
+  {
+   "label": "AP score chart (PDF)",
+   "url": "https://drive.google.com/file/d/1Itnz95pqmCLo9O1kk2QhNTP_uRNj9boO/view"
+  },
+  {
+   "label": "IB score chart (PDF)",
+   "url": "https://drive.google.com/file/d/1hr-jd38WD5UtXRWUVEQ4yGbeX3HX2ZJq/view"
+  }
+ ],
+ "policy": [
+  "Send official score reports to Morgan State (AP school code 5416). High school transcripts don't count. The registrar page says to send them to the Office of the Registrar; the score charts say the Undergraduate Admissions Office.",
+  "Maximum 60 credits of prior learning credit in total.",
+  "Lower-level electives count toward total credits but not toward a specific major or gen-ed requirement.",
+  "The IB chart shows no credit for Math Analysis & Approaches or Math Applications & Interpretation. It still has an old 'Mathematics' row (4+, 8 credits, MATH 109 & 113).",
+  "IB chart also lists Human Rights (4+, 3 credits, Lower-Level Elective).",
+  "The AP chart also has an older 'World History' row (4-5: HIST 101 & 102, 6 credits). The current exam, World History: Modern, is listed here."
+ ],
+ "ibDiploma": "The IB chart awards credit per exam and lists nothing extra for the Diploma.",
+ "ibNote": "Both SL and HL can earn credit; HL often earns more. Minimum is 4 or 5 depending on the subject.",
+ "aliases": [
+  "Morgan State University"
+ ],
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AAAD 100 (chart lists 3 as the score required; no separate 4 or 5 row)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ART 115"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ART 110"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    null,
+    "Chart has two entries: ART 109 (3 credits) under 'Studio Art Drawing' and ART 209 & ART 210 (6 credits) under 'Drawing'; confirm with college"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "ART 308"
+   ],
+   [
+    "4",
+    3,
+    "ART 303"
+   ],
+   [
+    "5",
+    6,
+    "ART 303 & ART 304"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    null,
+    "Awarded by subscore: aural = elective (2 cr); non-aural = elective (3 cr)"
+   ],
+   [
+    "4",
+    null,
+    "Awarded by subscore: aural = MUSC 135 (2 cr); non-aural = MUSC 171 (3 cr)"
+   ],
+   [
+    "5",
+    null,
+    "Awarded by subscore: aural = MUSC 135 & 136 (4 cr); non-aural = MUSC 171 & 172 (6 cr)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ENGL 101"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ENGL 102"
+   ]
+  ],
+  "Research": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "ENGL 488 & ENGL 489"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ENGL 384"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "POSC 314"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "Lower-Level Elective"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GEOG 106"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 211"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 212"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "PSYC 101"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "POSC 201"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 105 & HIST 106"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "HIST 102"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 241"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 241 & 242"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    3,
+    "COSC 110"
+   ],
+   [
+    "4-5",
+    4,
+    "COSC 111"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "COSC 112"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MATH 141"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "MATH 331"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    8,
+    "BIOL 101 & 102, or BIOL 109 & 110 (majors)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    8,
+    "CHEM 101/101L & 102/102L, or CHEM 105/105L & 106/106L (majors)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "EASC 403"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    10,
+    "PHYS 205/205L & PHYS 206/206L"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "PHYS 301 & PHYS 302"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 203/203L"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 204/204L"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "CHIN 203 & 204"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "FREN 203 & 204"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "GERM 203 & 204"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    4,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "ITAL 203"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "JPNS 203 & 204"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "LATN 203 & 204"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 203 & 204"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "Lower-Level Elective"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 315 & 316"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 101"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 101"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ENGL 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "ENGL 102"
+    ]
+   ]
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "A: Literature = ARAB 101 & 102; A: Language & Literature = ARAB 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "A: Literature = ARAB 101; A: Lang & Lit = ARAB 203"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "A: Literature = CHIN 101 & 102; A: Lang & Lit = CHIN 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "A: Literature = CHIN 101; A: Lang & Lit = CHIN 203"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "A: Literature = FREN 101 & 102; A: Lang & Lit = FREN 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "A: Literature = FREN 101; A: Lang & Lit = FREN 203"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "A: Literature = GERM 101 & 102; A: Lang & Lit = GERM 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "A: Literature = GERM 101; A: Lang & Lit = GERM 203"
+    ]
+   ]
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Lower-Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "A: Literature = SPAN 101 & 102; A: Lang & Lit = SPAN 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "A: Literature = SPAN 101; A: Lang & Lit = SPAN 203"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ARAB 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ARAB 203"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "CHIN 203 & 204 (chart also lists 'Mandarin B' as Lower-Level Elective; confirm with college)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "CHIN 203 (chart also lists 'Mandarin B' as Lower-Level Elective)"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "FREN 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "FREN 203"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "GERM 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "GERM 203"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "JPNS 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "JPNS 203"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "SPAN 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "SPAN 203"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Lower-Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "LATN 101 & 102"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     3,
+     "LATN 101"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Lower-Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ECON 211 & 212"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ECON 211"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "GEOG 104 & 105"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "GEOG 101"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "HIST 101 & 102 (general History)"
+    ],
+    [
+     "4-7",
+     6,
+     "Americas: HIST 105 & 106"
+    ],
+    [
+     "4-7",
+     3,
+     "Africa: HIST 350; Asia & Oceania: HIST 387; Europe & Islamic World: HIST 385; Europe & Middle East: HIST 386; Medieval Europe & Islamic World: HIST 312"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "HIST 101 (general History)"
+    ],
+    [
+     "4-7",
+     3,
+     "Americas: HIST 105"
+    ],
+    [
+     "4-7",
+     3,
+     "Other regional History options: Lower-Level Elective"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "COSC 110 & INSS 141 (listed as ITGS)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "COSC 110 (listed as ITGS)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHIL 109"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PHIL 109"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PSYC 101 & 102"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PSYC 101"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "SOCI 110"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "SOCI 110"
+    ]
+   ]
+  },
+  "World Religions": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "RELG 305"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "RELG 305"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "BIOL 101 & 102"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "BIOL 101"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "CHEM 105/105L & 106/106L"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     8,
+     "CHEM 101/101L & 102/102L"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "COSC 111 & COSC 112"
+    ]
+   ],
+   "SL": [
+    [
+     "5-7",
+     4,
+     "COSC 111"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "PHYS 203 & 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "PHYS 101"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [],
+   "SL": []
+  },
+  "Environmental Systems & Societies": {
+   "HL": [],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHEC 122"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PHEC 122"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "SWAN 102"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "SWAN 102"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Lower-Level Elective"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MUSC 391"
+    ],
+    [
+     "4-7",
+     2,
+     "Music: Solo or Group: MUSC 183 & 184"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "MUSC 391"
+    ],
+    [
+     "4-7",
+     1,
+     "Music: Solo or Group: MUSC 183"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "THEA 101"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "THEA 101"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "ART 308"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ART 308"
+    ]
+   ]
+  },
+  "Arabic ab initio": {
+   "SL": []
+  },
+  "Chinese ab initio": {
+   "SL": []
+  },
+  "French ab initio": {
+   "SL": []
+  },
+  "German ab initio": {
+   "SL": []
+  },
+  "Japanese ab initio": {
+   "SL": []
+  },
+  "Spanish ab initio": {
+   "SL": []
+  }
+ }
+}

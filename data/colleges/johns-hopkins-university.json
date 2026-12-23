@@ -1,0 +1,223 @@
+{
+ "id": "johns-hopkins-university",
+ "name": "Johns Hopkins University",
+ "short": "Johns Hopkins",
+ "state": "MD",
+ "groups": [
+  "md",
+  "national"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "coverage": "JHU e-catalogue External Credit Policies, for students entering fall 2026 and after",
+ "sources": [
+  {
+   "label": "JHU External Credit Policies (catalogue)",
+   "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/"
+  }
+ ],
+ "policy": [
+  "Official score reports must be submitted to JHU.",
+  "Exams must be taken no later than the year you are admitted.",
+  "Taking the equivalent JHU course wipes out the exam credit for it.",
+  "Arts & Sciences students can't use exam credit for foundational abilities requirements; Engineering students may.",
+  "Calculus I credit can come from only one exam.",
+  "No Spanish credit from AP, IB or other exams.",
+  "AP exams not in JHU's table are not listed for credit."
+ ],
+ "ibDiploma": "The catalogue lists IB credit by Higher Level exam only; it does not mention extra credit for the Diploma.",
+ "ibNote": "Only Higher Level IB courses are listed, generally needing a 6 or 7. SL is not listed.",
+ "aliases": [
+  "Johns Hopkins University"
+ ],
+ "ap": {
+  "Biology": [
+   [
+    "5",
+    6,
+    "AS.020.151 & AS.020.152 (labs waived, no lab credit)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "AS.030.101 and lab AS.030.105"
+   ],
+   [
+    "5",
+    8,
+    "AS.030.101 & AS.030.102 and labs AS.030.105-106"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "TR.270.100"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "5",
+    3,
+    "EN.500.112 (the major's department decides whether it meets a programming requirement)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "5",
+    4,
+    "AS.110.108 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-4",
+    4,
+    "AS.110.108 Calculus I"
+   ],
+   [
+    "5",
+    8,
+    "AS.110.108 and AS.110.109"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "AS.171.101 (lab course waived, no lab credit)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "AS.171.102 (lab course waived, no lab credit)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "EN.553.111"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    6,
+    "Credit only after you complete two courses in the same language at intermediate level or higher"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    6,
+    "Credit only after you complete two courses in the same language at intermediate level or higher"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    6,
+    "Credit only after you complete two courses in the same language at intermediate level or higher"
+   ]
+  ],
+  "Spanish Language & Culture": [],
+  "Spanish Literature & Culture": []
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "AS.020.151 & AS.020.152 (labs waived, no lab credit)"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "AS.030.101 & AS.030.102 and labs AS.030.105 & 106"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "TR.601.100"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "AS.110.108 (either IB Math HL course)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "AS.110.108 (either IB Math HL course)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6",
+     4,
+     "AS.171.101 (lab course waived, no lab credit)"
+    ],
+    [
+     "7",
+     8,
+     "AS.171.101 & AS.171.102 (labs waived, no lab credit)"
+    ]
+   ]
+  },
+  "French (any)": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "Credit only after you complete two courses in the same language at intermediate level or higher"
+    ]
+   ]
+  },
+  "German (any)": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "Credit only after you complete two courses in the same language at intermediate level or higher"
+    ]
+   ]
+  },
+  "Italian (any)": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "Credit only after you complete two courses in the same language at intermediate level or higher"
+    ]
+   ]
+  },
+  "Spanish (any)": {
+   "HL": [],
+   "SL": []
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "id": "bowie-state-university",
+ "name": "Bowie State University",
+ "short": "Bowie State",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "2026-2027 Undergraduate Academic Catalog, Academic Regulations, Advanced Placement Credit chart",
+ "sources": [
+  {
+   "label": "BSU 2026-2027 catalog: Academic Regulations (AP chart)",
+   "url": "https://catalog.bowiestate.edu/content.php?catoid=35&navoid=2415"
+  }
+ ],
+ "policy": [
+  "Scores of 3 to 5 are considered; some exams need more than a 3.",
+  "Send official AP score reports to the Office of Admissions.",
+  "The catalog chart is short: exams not in it are not listed. Its Physics rows are hard to read, and it has a 'Listen/Literature' music row not shown here.",
+  "No IB credit policy was found on the catalog's Academic Regulations page; ask the college."
+ ],
+ "ibDiploma": "Not stated: no IB credit policy was found on the catalog's Academic Regulations page.",
+ "ibNote": "No IB chart was found; confirm with the college.",
+ "aliases": [
+  "Bowie State University"
+ ],
+ "ap": {
+  "Art History": [
+   [
+    "3-4",
+    3,
+    "ART 300 (catalog lists only scores 3 and 4; confirm with college for a 5)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    4,
+    "BIOL 102"
+   ],
+   [
+    "5",
+    null,
+    "Chart prints 8 credits but 'BIOL 102 or 103 or 105'; confirm credits and courses with college"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    5,
+    "CHEM 107"
+   ],
+   [
+    "4-5",
+    10,
+    "CHEM 107 and CHEM 108"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4",
+    3,
+    "ENGL 101"
+   ],
+   [
+    "5",
+    6,
+    "ENGL 101 and 102"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 101"
+   ],
+   [
+    "5",
+    6,
+    "FREN 101 and 102 (listed as French; no row for a 4, confirm with college)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3",
+    3,
+    "GOVT 330"
+   ],
+   [
+    "4-5",
+    6,
+    "GOVT 330 and 321"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    3,
+    "GOVT 231"
+   ],
+   [
+    "4-5",
+    6,
+    "GOVT 231 and 232"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST 320"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 320 and 322"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 201"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 201 and 202"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "MATH 225"
+   ],
+   [
+    "4-5",
+    null,
+    "Chart prints 8 credits but 'MATH 225 or MATH 225 and 226'; confirm with college"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    null,
+    "Chart prints 8 credits but 'MATH 225 or MATH 225 and 226'; confirm with college"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 225 and 226"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUSC 101"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    null,
+    "Table layout is unclear: a score of 3 lines up with PHYS 271 or PHYS 308, 3 credits; confirm with college"
+   ],
+   [
+    "4-5",
+    null,
+    "Chart appears to show PHYS 308 and 309 (6 credits), but the table labels are offset; confirm with college"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    null,
+    "Table layout is unclear: the chart may show PHYS 308 (3 credits) or no credit for a 3; confirm with college"
+   ],
+   [
+    "4-5",
+    null,
+    "Chart appears to show PHYS 303 (3 credits), but the table labels are offset; confirm with college"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 101"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 101"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 101 and 102"
+   ]
+  ]
+ },
+ "ib": {}
+}

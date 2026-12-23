@@ -1,0 +1,872 @@
+{
+ "id": "frostburg-state-university",
+ "name": "Frostburg State University",
+ "short": "Frostburg State",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Public university",
+ "checked": "2026-12-23",
+ "coverage": "Undergraduate Catalog 2026-2027, policy 'Credit-by-Exam and Other Non-traditional Learning'",
+ "sources": [
+  {
+   "label": "FSU catalog: Credit-by-Exam (AP and IB equivalencies)",
+   "url": "https://www.frostburg.edu/academics/academic-catalogs.php#/policy/BkeWCAXf_"
+  },
+  {
+   "label": "FSU AP/IB/CLEP credit page",
+   "url": "https://frostburg.edu/admissions-and-cost/undergraduate/apply/ap-ib-clep-credit.php"
+  }
+ ],
+ "policy": [
+  "AP: minimum score 3. IB: minimum 4 unless noted.",
+  "Scores must be sent directly by the testing agency. The admissions page says to the Registrar's Office; the catalog says to the Associate Provost.",
+  "Exam credit does not count in your GPA.",
+  "An exam can't be used to replace a failed or low grade, and can't be retaken for a higher score.",
+  "Exams with no equivalency listed may be accepted but are not yet evaluated. The chart's Latin entries (older exam names) are evaluated at student request.",
+  "IB Language B other than French and Spanish, Language A2, ab initio and Special Topics in History need a syllabus review. No French B HL row is listed.",
+  "The IB chart uses old subject names. 'Language A1' is shown here under English A, and 'Mathematics Higher Level' under both current HL math courses. Confirm the match with the college.",
+  "The chart also has old 'Mathematics Methods' and 'Mathematical Studies' rows. Methods HL: 4 = MATH 120 (3 credits), 5-7 = MATH 236 (4 credits)."
+ ],
+ "ibDiploma": "No extra credit for the Diploma is listed; credit is per exam.",
+ "ibNote": "Most IB subjects earn credit at SL or HL; Physics is listed for HL only.",
+ "aliases": [
+  "Frostburg State University"
+ ],
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "AAST 200"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-4",
+    3,
+    "ART 100"
+   ],
+   [
+    "5",
+    3,
+    "ART 111 (Honors)"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-5",
+    4,
+    "BIOL 149"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MATH 120 Pre-Calculus"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 236 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 236"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 236 and MATH 237"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-4",
+    4,
+    "CHEM 201"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 201 and CHEM 202"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-4",
+    3,
+    "COSC 195 elective"
+   ],
+   [
+    "5",
+    4,
+    "COSC 240"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3",
+    3,
+    "COSC 195 elective"
+   ],
+   [
+    "4-5",
+    3,
+    "COSC 101"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-4",
+    3,
+    "ECON 201"
+   ],
+   [
+    "5",
+    3,
+    "ECON 211 (Honors)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-4",
+    3,
+    "ECON 202"
+   ],
+   [
+    "5",
+    3,
+    "ECON 212"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-4",
+    3,
+    "ENGL 101"
+   ],
+   [
+    "5",
+    3,
+    "ENGL 111 (Honors)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "ENGL 101"
+   ],
+   [
+    "4",
+    6,
+    "ENGL 101 and ENGL 150"
+   ],
+   [
+    "5",
+    6,
+    "ENGL 111 and ENGL 250 (Honors)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    4,
+    "ENSC 150"
+   ]
+  ],
+  "European History": [
+   [
+    "3-5",
+    3,
+    "HIST 195 elective"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    6,
+    "FREN 101 and FREN 102 (listed as French Language)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    3,
+    "MDFL 195 elective (listed as German Language)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSC 131"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-4",
+    3,
+    "POSC 110"
+   ],
+   [
+    "5",
+    3,
+    "POSC 112 (Honors)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-4",
+    3,
+    "GEOG 104"
+   ],
+   [
+    "5",
+    3,
+    "GEOG 114 (Honors)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "MUSC 102"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "PHSC 100 and PHSC 101"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 215"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "PHSC 100 and PHSC 101"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 216"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    4,
+    "PHSC 100 and PHSC 101"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 262"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    4,
+    "PHSC 100 and PHSC 101"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 261"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3",
+    3,
+    "MATH 119 College Algebra"
+   ],
+   [
+    "4-5",
+    3,
+    "MATH 120"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-4",
+    3,
+    "PSYC 150"
+   ],
+   [
+    "5",
+    3,
+    "PSYC 151 (Honors)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    6,
+    "SPAN 101 and SPAN 102 (listed as Spanish Language)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    3,
+    "SPAN 195 elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-4",
+    3,
+    "MATH 109"
+   ],
+   [
+    "5",
+    3,
+    "MATH 110 (Honors)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ART 212"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 104"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 105"
+   ]
+  ],
+  "US History": [
+   [
+    "3-5",
+    6,
+    "HIST 103 and HIST 104"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 114 (listed as World History)"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Literature": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ENGL 101 (mapped from old name 'Language A1')"
+    ],
+    [
+     "5",
+     6,
+     "ENGL 101 and ENGL 150 (mapped from old name 'Language A1')"
+    ],
+    [
+     "6-7",
+     6,
+     "ENGL 111 and ENGL 250 (mapped from old name 'Language A1')"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "ENGL 101 (mapped from old name 'Language A1')"
+    ],
+    [
+     "6-7",
+     6,
+     "ENGL 111 and ENGL 250 (mapped from old name 'Language A1')"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4",
+     3,
+     "ENGL 101 (mapped from old name 'Language A1')"
+    ],
+    [
+     "5",
+     6,
+     "ENGL 101 and ENGL 150 (mapped from old name 'Language A1')"
+    ],
+    [
+     "6-7",
+     6,
+     "ENGL 111 and ENGL 250 (mapped from old name 'Language A1')"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "ENGL 101 (mapped from old name 'Language A1')"
+    ],
+    [
+     "6-7",
+     6,
+     "ENGL 111 and ENGL 250 (mapped from old name 'Language A1')"
+    ]
+   ]
+  },
+  "French B": {
+   "SL": [
+    [
+     "4",
+     3,
+     "FREN 101"
+    ],
+    [
+     "5-7",
+     6,
+     "FREN 101 and FREN 102"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "SPAN 101 and SPAN 102"
+    ]
+   ],
+   "SL": [
+    [
+     "4",
+     3,
+     "SPAN 101"
+    ],
+    [
+     "5-7",
+     6,
+     "SPAN 101 and SPAN 102"
+    ]
+   ]
+  },
+  "Language ab initio (any)": {
+   "SL": [
+    [
+     "4-7",
+     null,
+     "Syllabus review required; contact the Department of English and Foreign Languages"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "BUAD 100"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "BUAD 100"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "ECON 200"
+    ],
+    [
+     "6-7",
+     3,
+     "ECON 211 (Honors)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "ECON 200"
+    ],
+    [
+     "6-7",
+     3,
+     "ECON 211 (Honors)"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "GEOG 104"
+    ],
+    [
+     "6-7",
+     3,
+     "GEOG 114 (Honors)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "GEOG 104"
+    ],
+    [
+     "6-7",
+     3,
+     "GEOG 114 (Honors)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "HIST 100"
+    ],
+    [
+     "6-7",
+     3,
+     "HIST 111 (Honors)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "HIST 100"
+    ],
+    [
+     "6-7",
+     3,
+     "HIST 111 (Honors)"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "COSC 100 (listed as ITGS)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "COSC 100 (listed as ITGS)"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-5",
+     6,
+     "PHIL 101 and PHIL 195"
+    ],
+    [
+     "6-7",
+     6,
+     "PHIL 111 (Honors) and PHIL 195"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PHIL 101"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "PSYC 150"
+    ],
+    [
+     "6-7",
+     3,
+     "PSYC 151 (Honors)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "PSYC 150"
+    ],
+    [
+     "6-7",
+     3,
+     "PSYC 151 (Honors)"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "SOCI 224"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "SOCI 224"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     4,
+     "BIOL 149"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "BIOL 149"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-5",
+     4,
+     "CHEM 201"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 201 and CHEM 202"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     4,
+     "CHEM 201"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 201 and CHEM 202"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "PHYS 195 elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PHYS 195 elective"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "IDIS 160"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "IDIS 160"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "PHYS 215"
+    ],
+    [
+     "6-7",
+     6,
+     "PHYS 215 and PHYS 216"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MATH 120 (mapped from old name 'Mathematics Higher Level')"
+    ],
+    [
+     "5-7",
+     "6-7",
+     "MATH 120 plus at least one of MATH 236, 237 or 380; syllabus review required (mapped from old name 'Mathematics Higher Level')"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "No current SL math name is listed. Old 'Mathematics Methods' SL: 4 = MATH 119, 5-7 = MATH 120. Old 'Mathematical Studies' SL: 4 = MATH 104, 5-7 = MATH 104 and possibly one more course (syllabus review). Confirm with college which applies"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4",
+     3,
+     "MATH 120 (mapped from old name 'Mathematics Higher Level')"
+    ],
+    [
+     "5-7",
+     "6-7",
+     "MATH 120 plus at least one of MATH 236, 237 or 380; syllabus review required (mapped from old name 'Mathematics Higher Level')"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     null,
+     "No current SL math name is listed. Old 'Mathematics Methods' SL: 4 = MATH 119, 5-7 = MATH 120. Old 'Mathematical Studies' SL: 4 = MATH 104, 5-7 = MATH 104 and possibly one more course (syllabus review). Confirm with college which applies"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "COSC 100"
+    ],
+    [
+     "6-7",
+     3,
+     "COSC 110 (Honors)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "COSC 100"
+    ],
+    [
+     "6-7",
+     3,
+     "COSC 110 (Honors)"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-5",
+     3,
+     "ART 100"
+    ],
+    [
+     "6-7",
+     3,
+     "ART 111 (Honors)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-5",
+     3,
+     "ART 100"
+    ],
+    [
+     "6-7",
+     3,
+     "ART 111 (Honors)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MUSC 195 elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "MUSC 195 elective"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "THEA 195 elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "THEA 195 elective"
+    ]
+   ]
+  }
+ }
+}
