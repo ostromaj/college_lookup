@@ -69,3 +69,4 @@ td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
   td.exam{white-space:normal}
   .controls label{min-width:46%}
 }
+[hidden]{display:none !important}

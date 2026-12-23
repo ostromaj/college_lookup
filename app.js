@@ -180,6 +180,7 @@
     const type = $("#cp-type").value, exam = $("#cp-exam").value, score = +$("#cp-score").value, level = $("#cp-level").value;
     $("#cp-level-wrap").hidden = type !== "ib";
     const cols = C.filter(c => inGroup(c, cpState.g));
+    $("#cp-note").textContent = `Comparing ${cols.length} colleges with full charts. ${DIR.filter(d => !d.full).length} more are in "All colleges" with links to their official pages; more full charts are being added.`;
     const res = cols.map(c => ({ c, r: evaluate(c, type, exam, score, level) }));
     const order = { credit: 0, diploma: 1, placement: 2, below: 3, nocredit: 4, notlisted: 5 };
     res.sort((a, b) => order[a.r.status] - order[b.r.status] || numCredits(b.r.credits) - numCredits(a.r.credits) || a.c.name.localeCompare(b.c.name));
@@ -189,6 +190,12 @@
       <td>${resultBadge(r, c)}</td>
       <td>${r.award ? esc(r.award) : (r.status === "below" ? "Score too low for credit" : r.status === "notlisted" ? "Not on this college's chart" : "—")}</td>
       <td class="meta">${r.rows ? rowsHTML(r.rows, c) : "—"}</td></tr>`).join("");
+    if ($("#cp-all").checked) {
+      const g = cpState.g;
+      const extra = DIR.filter(d => !d.full && (d.ap_url || d.ib_url) && (g === "all" || (g === "md" && d.state === "MD") || (g === "dmv" && ["DC","VA"].includes(d.state)) || (g === "njny" && ["NJ","NY"].includes(d.state)) || g === "national"));
+      h += extra.map(d => { const u = type === "ib" ? (d.ib_url || d.ap_url) : d.ap_url || d.ib_url;
+        return `<tr><td class="exam">${esc(d.name)}<div class="meta">${esc(d.state)}</div></td><td><span class="res none">No full chart yet</span></td><td colspan="2"><a href="${esc(u)}" target="_blank" rel="noopener">Check the official credit page</a></td></tr>`; }).join("");
+    }
     h += `</tbody></table></div>`;
     if (type === "ib") h += `<p class="meta">IB Diploma rules can change these answers (e.g. SL credit only with the Diploma). See each college in <a href="#lookup">Look up</a>.</p>`;
     $("#cp-out").innerHTML = h;
@@ -272,7 +279,7 @@
 
     fillExam($("#cp-exam"), "ap", "Calculus AB"); fillScore($("#cp-score"), "ap");
     $("#cp-type").onchange = () => { const t = $("#cp-type").value; fillExam($("#cp-exam"), t, t === "ap" ? "Calculus AB" : "Math: Applications & Interpretation"); fillScore($("#cp-score"), t); renderCompare(); };
-    ["#cp-exam", "#cp-score", "#cp-level"].forEach(s => $(s).onchange = renderCompare);
+    ["#cp-exam", "#cp-score", "#cp-level", "#cp-all"].forEach(s => $(s).onchange = renderCompare);
     groupButtons($("#cp-groups"), cpState, renderCompare);
 
     fillExam($("#my-exam"), "ap"); fillScore($("#my-score"), "ap");
