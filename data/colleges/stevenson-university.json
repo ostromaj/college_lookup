@@ -1,0 +1,917 @@
+{
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "checked": "2026-12-23",
+ "id": "stevenson-university",
+ "name": "Stevenson University",
+ "short": "Stevenson",
+ "type": "Private university",
+ "aliases": [
+  "Stevenson University"
+ ],
+ "coverage": "AP and IB equivalency charts labeled 2025-2026 and still linked from Stevenson's AP & IB page (the IB chart is marked 'Revised March 2022'); policy from the 2026-27 catalog.",
+ "sources": [
+  {
+   "label": "Stevenson AP & IB page",
+   "url": "https://www.stevenson.edu/admissions-aid/how-apply/advanced-placement/"
+  },
+  {
+   "label": "AP course equivalencies 2025-2026 (PDF)",
+   "url": "https://www.stevenson.edu/wp-content/uploads/AP-Course-Equivs_2025_2026.pdf"
+  },
+  {
+   "label": "IB course & credit equivalencies 2025-2026 (PDF)",
+   "url": "https://www.stevenson.edu/wp-content/uploads/IB-Credit-Course-Equivalencies_2025_2026-1.pdf"
+  },
+  {
+   "label": "2026-27 catalog: Credit for Prior Learning",
+   "url": "https://catalog.stevenson.edu/content.php?catoid=3&navoid=162"
+  }
+ ],
+ "policy": [
+  "AP: every exam on the chart earns credit with a 3 or higher. IB: 4 or higher (SL and HL).",
+  "Send AP scores directly from College Board to Stevenson.",
+  "No credit for both AP and IB in the same subject, both SL and HL in the same subject, or an exam and the equivalent college course.",
+  "AP and IB credit counts within a 90-credit cap on all outside credit.",
+  "The IB chart also lists Nature of Science (SL 4 credits, HL 8; PHYS 115/125)."
+ ],
+ "ibDiploma": "IB Diploma earners get sophomore status and 30 credits applied to degree requirements as outlined in the IB chart.",
+ "ibNote": "Both SL and HL earn credit with a 4 or higher; HL usually earns more.",
+ "ap": {
+  "Art History": [
+   [
+    "3-5",
+    3,
+    "ART 106"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    3,
+    "ART 116"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 110 or PHOTO 141 (decided with department chair)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    3,
+    "ART 113"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "Fulfills Fine Arts requirement"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "ENG 151"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    3,
+    "ENG 152"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "INDSC 199"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEO 112 (listed as Geography)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSCI 102"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "POSCI 199"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "EC 201"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "EC 202"
+   ]
+  ],
+  "European History": [
+   [
+    "3-4",
+    3,
+    "HIST 211"
+   ],
+   [
+    "5",
+    6,
+    "History elective and HIST 211"
+   ]
+  ],
+  "US History": [
+   [
+    "3-4",
+    3,
+    "HIST 109 or HIST 110"
+   ],
+   [
+    "5",
+    6,
+    "HIST 109 and HIST 110"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-4",
+    3,
+    "HIST 105 or HIST 106"
+   ],
+   [
+    "5",
+    6,
+    "HIST 105 and HIST 106"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSY 101"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    4,
+    "MATH 147"
+   ],
+   [
+    "4-5",
+    4,
+    "MATH 220"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH 220"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH 220 and MATH 221"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "IS 240"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "Information Systems elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    4,
+    "MATH 136"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    4,
+    "BIO 104"
+   ],
+   [
+    "4-5",
+    8,
+    "BIO 113/113L and BIO 115/115L"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "Chemistry elective"
+   ],
+   [
+    "4-5",
+    8,
+    "CHEM 115/115L and CHEM 116/116L"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3",
+    3,
+    "ENV 150"
+   ],
+   [
+    "4-5",
+    3,
+    "ENV 275"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    3,
+    "Physics elective (non-lab)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 210"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    3,
+    "Physics elective (lab)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 211"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    3,
+    "Physics elective (non-lab)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 215"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    3,
+    "Physics elective (lab)"
+   ],
+   [
+    "4-5",
+    4,
+    "PHYS 216"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "FL 102"
+   ],
+   [
+    "4",
+    3,
+    "FL 201"
+   ],
+   [
+    "5",
+    6,
+    "FL 201 and FL 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "FL 102"
+   ],
+   [
+    "4",
+    3,
+    "FL 201"
+   ],
+   [
+    "5",
+    6,
+    "FL 201 and FL 202"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "FL 102"
+   ],
+   [
+    "4",
+    3,
+    "FL 201"
+   ],
+   [
+    "5",
+    6,
+    "FL 201 and FL 202"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "FL 102"
+   ],
+   [
+    "4",
+    3,
+    "FL 201"
+   ],
+   [
+    "5",
+    6,
+    "FL 201 and FL 202"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "FL 102"
+   ],
+   [
+    "4",
+    3,
+    "FL 201"
+   ],
+   [
+    "5",
+    6,
+    "FL 201 and FL 202"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    4,
+    "FR 102"
+   ],
+   [
+    "4",
+    3,
+    "FR 201"
+   ],
+   [
+    "5",
+    6,
+    "FR 201 and FR 202"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    4,
+    "SPN 102"
+   ],
+   [
+    "4",
+    3,
+    "SPN 201"
+   ],
+   [
+    "5",
+    6,
+    "SPN 201 and SPN 202"
+   ]
+  ]
+ },
+ "ib": {
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Fine Arts elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Fine Arts elective"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "FMI 101 and FMI 231"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "FMI 231"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "MUS 201 and MUS elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "MUS 201"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "THEA 121 and THEA elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "THEA 121"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     5,
+     "ART 113 and 2-credit art elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ART 113"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MGT 204"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "MGT 199 business elective"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "General elective (old ITGS exam: IS-199)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "General elective (old ITGS exam: IS-199)"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "EC 201 and EC 202"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "EC 201"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "GEO elective and GEO 112"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "GEO elective"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "POSCI elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "POSCI elective"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "History: HIST 105 and HIST 106"
+    ],
+    [
+     "4-7",
+     "3-6",
+     "History of Africa: HIST 211 African History I, or I and II (the chart lists both 3 and 6 credits at the same minimum score of 4; confirm with college)"
+    ],
+    [
+     "4-7",
+     "3-6",
+     "History of the Americas: HIST 109, or HIST 109-110 (the chart lists both 3 and 6 credits at the same minimum score of 4; confirm with college)"
+    ],
+    [
+     "4-7",
+     "3-6",
+     "History of Europe: HIST 211 History of Europe I, or I and II (the chart lists both 3 and 6 credits at the same minimum score of 4; confirm with college)"
+    ],
+    [
+     "4-7",
+     "3-6",
+     "History of Asia & Oceania: HIST 211 (the chart lists both 3 and 6 credits at the same minimum score of 4; confirm with college)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "HIST 105"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PHIL 101 and PHIL 299"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PHIL 101"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "PSY 101 and PSY electives"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "PSY 101"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "SOC elective and ANTH elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ANTH elective"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "REL 202"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Foreign Language 101TR and 102TR (chart: Classical Languages)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "Foreign Language 101TR (chart: Classical Languages)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Foreign Language 101TR and 102TR (chart: Classical Languages)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "Foreign Language 101TR (chart: Classical Languages)"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "Foreign Language 201 and 202"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "Foreign Language 201"
+    ]
+   ]
+  },
+  "Language ab initio (any)": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "FL 199TR elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "FL 199TR elective"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ENG 152 and ENG 299 elective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ENG 152 (listed as Language A: Literature)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ENG 151 and ENG 299 elective (listed as Language A: Language and Literature)"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ENG 151 (listed as Language A: Language and Literature)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "MATH 135"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "MATH 135"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "4",
+     4,
+     "MATH 147"
+    ],
+    [
+     "5-7",
+     8,
+     "MATH 147 and MATH 220"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     6,
+     "MATH 135 and MATH 299TR math elective"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "BIO 113/113L and BIO 115/115L"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "BIO 113/113L"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "CHEM 115/115L and CHEM 116/116L"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "CHEM 115/115L"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "IS-199 elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "IS-199 elective"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "GDES-199 elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "GDES-199 elective"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "4-7",
+     7,
+     "ENV 275 or ENV 150, plus ENV 199TR lab elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ENV 275 or ENV 150"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "BIOL 199 biology lab elective"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     4,
+     "BIOL 199 biology lab elective"
+    ]
+   ]
+  }
+ }
+}

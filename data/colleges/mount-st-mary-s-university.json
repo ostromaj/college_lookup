@@ -1,0 +1,379 @@
+{
+ "id": "mount-st-mary-s-university",
+ "name": "Mount St. Mary's University",
+ "short": "Mount St. Mary's",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Private university",
+ "aliases": [
+  "Mount St. Mary's University"
+ ],
+ "checked": "2026-12-23",
+ "coverage": "AP Credit and Waiver Policy, academic year 2026-2027 (registrar PDF updated 09/04/2026), and the 2026-2027 Undergraduate Catalog Testing Credit Policy.",
+ "sources": [
+  {
+   "label": "Registrar AP Credit and Waiver Policy 2026-2027 (PDF)",
+   "url": "https://inside.msmary.edu/registrar/documents/ap-credit-policy.pdf"
+  },
+  {
+   "label": "2026-2027 catalog: Testing Credit Policy",
+   "url": "https://catalog.msmary.edu/content.php?catoid=22&navoid=1008"
+  }
+ ],
+ "policy": [
+  "AP: many exams need only a 3; lab sciences, art, English, music theory and world languages need a 4.",
+  "AP credit is recorded as Pass (P) once the official College Board report is received.",
+  "No credit for AP Computer Science Principles.",
+  "A 5 on a language exam also lets you continue at the 300 level and be eligible for six more prior-learning credits.",
+  "IB: Higher Level only, score 4 or higher; the Registrar decides the credit case by case."
+ ],
+ "ibDiploma": "The catalog's testing credit policy mentions no extra credit for the IB Diploma.",
+ "ibNote": "Higher Level only, 4 or higher. Credit is assigned case by case; Standard Level earns no credit.",
+ "ap": {
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "Elective credit (no course waiver)"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "SOC 121"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "FAAR 108"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "FAAR 111"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "FAAR 204"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIOL 110 and BIOL 111"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-5",
+    3,
+    "BUS 125 (listed as Business with Personal Finance)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-5",
+    4,
+    "MATH 247"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    8,
+    "MATH 247 and MATH 248"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    8,
+    "CHEM 101 and CHEM 102"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "CMSCI 125"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    3,
+    "CYBER 100 (in the catalog table; not in the registrar PDF, confirm with college)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 101"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "ECON 102"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 100"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "COMM 200 per registrar PDF (catalog table says COMM 101; confirm with college)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "GEOG 200"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PSCI 100"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PSCI 206"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    3,
+    "HIST 299"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "FAMU 100"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 101"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 102"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 201"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 202"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    3,
+    "MATH 114"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "PSYCH 100"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Elective credit"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Elective credit"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MATH 105"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4",
+    4,
+    "GNSCI 106"
+   ],
+   [
+    "5",
+    4,
+    "BIOL 225"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST 298 per registrar PDF (catalog table says HIST 222; confirm with college)"
+   ],
+   [
+    "4-5",
+    3,
+    "WCIV 201 (chart lists score 4; confirm for a 5)"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 297"
+   ],
+   [
+    "4-5",
+    3,
+    "AMER 202 (chart lists score 4; confirm for a 5)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "Latin": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4",
+    3,
+    "201-level language course (listed as Foreign Language)"
+   ],
+   [
+    "5",
+    6,
+    "201 and 202 language courses (listed as Foreign Language)"
+   ]
+  ],
+  "Computer Science Principles": []
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "4-7",
+     null,
+     "Credit awarded; the Registrar decides the amount and course case by case (confirm with college)"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

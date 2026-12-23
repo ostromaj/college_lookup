@@ -1,0 +1,404 @@
+{
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "checked": "2026-12-23",
+ "id": "washington-college",
+ "name": "Washington College",
+ "short": "Washington College",
+ "type": "Private college",
+ "aliases": [
+  "Washington College"
+ ],
+ "coverage": "2026-2027 Catalog, Transfer Credit & Articulation Agreements (Advanced Standing section).",
+ "sources": [
+  {
+   "label": "2026-2027 catalog: Advanced Standing (PDF)",
+   "url": "https://catalog.washcoll.edu/catalog/academic-policies/transfer-credit-articulation-agreements/transfer-credit-articulation-agreements.pdf"
+  },
+  {
+   "label": "Registrar: Advanced Standing",
+   "url": "https://www.washcoll.edu/people_departments/offices/registrar/advanced-standing.php"
+  }
+ ],
+ "policy": [
+  "AP: most exams need a 4 or 5; Chemistry accepts a 3, and Environmental Science and Art Studio need a 5.",
+  "IB: only Higher Level scores of 5, 6 or 7 are considered.",
+  "The catalog lists course equivalents but not credit hours per exam.",
+  "Maximum 32 credit hours of advanced standing (AP, IB, Cambridge combined).",
+  "Advanced standing does not exempt you from the First-Year Seminar.",
+  "The IB list covers only tests past students have asked about; contact the Registrar about others. It also lists Swedish HL.",
+  "The catalog's AP table still lists some retired exams (Latin-Vergil, Physics B); ask the Registrar about current AP Latin."
+ ],
+ "ibDiploma": "No extra credit for the Diploma is listed; credit is per exam.",
+ "ibNote": "Higher Level only (5 or higher). Standard Level is not considered.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    null,
+    "ART 105"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "5",
+    null,
+    "Subject to portfolio review by the Art + Art History department (listed as Art Studio)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "5",
+    null,
+    "Subject to portfolio review by the Art + Art History department (listed as Art Studio)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "5",
+    null,
+    "Subject to portfolio review by the Art + Art History department (listed as Art Studio)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    null,
+    "BIO 112"
+   ],
+   [
+    "5",
+    null,
+    "BIO 111 and BIO 112"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    null,
+    "MAT 111"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    null,
+    "MAT 111 and MAT 112"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-4",
+    null,
+    "CHE 194"
+   ],
+   [
+    "5",
+    null,
+    "CHE 194 and CHE 220"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    null,
+    "POL 194"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    null,
+    "CSI 111"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    null,
+    "CSI 100"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    null,
+    "ECN 111"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    null,
+    "ECN 112"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    null,
+    "ENG 101"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    null,
+    "ENG 101"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "5",
+    null,
+    "ENV 101 (does not satisfy a distribution requirement)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4",
+    null,
+    "FRS 201 and FRS 202 (catalog lists only a score of 4; confirm a 5 with college)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    null,
+    "GRS 201 and GRS 202"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    null,
+    "POL 102"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    null,
+    "HIS 203 and HIS 204"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    null,
+    "HIS 201 and HIS 202"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    null,
+    "HIS 205 and HIS 206"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    null,
+    "ANT 194"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    null,
+    "MUS 131; may also receive MUS 132 with instructor approval (the catalog lists a 4 twice, once without MUS 132; confirm with college)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    null,
+    "PHY 101"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    null,
+    "PHY 102"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    null,
+    "PHY 112"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    null,
+    "PHY 111"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4",
+    null,
+    "PSY 112"
+   ],
+   [
+    "5",
+    null,
+    "PSY 111 and PSY 112"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    null,
+    "HPS 201 and HPS 202"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    null,
+    "HPS 201 and HPS 202"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    null,
+    "MAT 109"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     null,
+     "BIO 112"
+    ],
+    [
+     "6-7",
+     null,
+     "BIO 111 and BIO 112"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "BUS 194"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "CHE 194 and CHE 220"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "ECN 194"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-6",
+     null,
+     "ENG 211 (listed as English HL)"
+    ],
+    [
+     "7",
+     null,
+     "ENG 211 and ENG 212 (listed as English HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-6",
+     null,
+     "ENG 211 (listed as English HL)"
+    ],
+    [
+     "7",
+     null,
+     "ENG 211 and ENG 212 (listed as English HL)"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "History of Africa & Middle East, or World History: HIS 294"
+    ],
+    [
+     "5-6",
+     null,
+     "U.S. History: HIS 201"
+    ],
+    [
+     "7",
+     null,
+     "U.S. History: HIS 201 and HIS 202"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-6",
+     null,
+     "PSY 112"
+    ],
+    [
+     "7",
+     null,
+     "PSY 111 and PSY 112"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "5-6",
+     null,
+     "HPS 201"
+    ],
+    [
+     "7",
+     null,
+     "HPS 201 and HPS 202"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "id": "mcdaniel-college",
+ "name": "McDaniel College",
+ "short": "McDaniel",
+ "state": "MD",
+ "groups": [
+  "md"
+ ],
+ "type": "Private college",
+ "aliases": [
+  "McDaniel College"
+ ],
+ "checked": "2026-12-23",
+ "coverage": "2026-2027 Undergraduate Catalog, Academic Policies and Grading (Credit by Examination). McDaniel publishes a general rule there, not an exam-by-exam chart.",
+ "sources": [
+  {
+   "label": "2026-2027 catalog: Credit by Examination",
+   "url": "https://catalog.mcdaniel.edu/content.php?catoid=60&navoid=4135"
+  }
+ ],
+ "policy": [
+  "AP: McDaniel states one general rule. For a 3, 4 or 5 you may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours. A 2 or lower earns nothing.",
+  "The catalog page does not list credit or course equivalents exam by exam, so confirm your exam with the college.",
+  "IB: Higher Level only, up to a maximum of 32 credit hours."
+ ],
+ "ibDiploma": "The catalog says McDaniel recognizes the IB Diploma Programme and awards up to 32 credits for Higher Level exams; no separate Diploma bonus is listed.",
+ "ibNote": "Higher Level: 5 or higher normally earns 4 credits (sometimes up to 8); a 4 may earn credit at the department's discretion; 3 or lower earns none. The catalog states no credit rule for Standard Level.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "European History": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Latin": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Networking": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Research": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "US History": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-4",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves"
+   ],
+   [
+    "5",
+    null,
+    "General rule (no exam-by-exam chart): may receive four credit hours or placement in a higher-level course, as the department approves; in some cases a 5 may earn up to 12 credit hours"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "4",
+     null,
+     "General rule (no exam-by-exam chart): credit may be awarded at the discretion of the appropriate department"
+    ],
+    [
+     "5-7",
+     null,
+     "General rule (no exam-by-exam chart): normally four credit hours; in some cases up to 8"
+    ]
+   ]
+  }
+ }
+}
