@@ -1,0 +1,869 @@
+{
+ "id": "rochester-institute-of-technology",
+ "name": "Rochester Institute of Technology",
+ "short": "RIT",
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "coverage": "AP and IB articulation rules for credit awarded in academic year 2026-2027 (both revised 04/15/2026).",
+ "sources": [
+  {
+   "label": "RIT AP credit awards 2026-2027 (PDF)",
+   "url": "https://www.rit.edu/registrar/sites/rit.edu.registrar/files/documents/AP%20Credit%20Awards%20-%20AY%202026-2027.pdf"
+  },
+  {
+   "label": "RIT IB credit awards 2026-2027 (PDF)",
+   "url": "https://www.rit.edu/registrar/sites/rit.edu.registrar/files/documents/IB%20Credit%20Awards%20-%20AY%202026-2027.pdf"
+  },
+  {
+   "label": "RIT Transfer and Test Credit",
+   "url": "https://www.rit.edu/registrar/transfer-and-test-credit"
+  }
+ ],
+ "policy": [
+  "Have official scores sent directly to RIT Admissions; high school transcripts are not accepted for scores.",
+  "A 3 earns credit on many AP exams, often only as a free elective. Several science, computing and art exams need a 4.",
+  "Some majors get no credit for certain science exams (see the notes on those rows).",
+  "If you earn both AP Research and AP Seminar, the chart has a combined row: 6 credits (free electives for a 3; general education electives, one writing intensive, for a 4 or 5).",
+  "At least 25% of the credit hours for a bachelor's degree must be completed at RIT.",
+  "Pre-med students should talk to the pre-health advising director before relying on AP credit."
+ ],
+ "ibDiploma": "The chart lists credit by subject only and mentions nothing extra for the Diploma.",
+ "ibNote": "Higher Level only, minimum score of 5. No SL credit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "SOCI-210 Black America"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4",
+    3,
+    "ARTH-135 History of Western Art"
+   ],
+   [
+    "5",
+    6,
+    "ARTH-135 + GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4",
+    3,
+    "FDTN-131 3-D Design I"
+   ],
+   [
+    "5",
+    6,
+    "FDTN-131 + STUE-100 Studio Elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4",
+    3,
+    "FDTN-111 Drawing I"
+   ],
+   [
+    "5",
+    6,
+    "FDTN-111 + STUE-100 Studio Elective"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4",
+    3,
+    "FDTN-121 2-D Design I"
+   ],
+   [
+    "5",
+    6,
+    "FDTN-121 + STUE-100 Studio Elective"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIOL-101, 102, 103, 104 General Biology I & II with labs (not for BIOL, BIOTECH, BIOINFO, ENVS, BIOMED or PHYA majors)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    4,
+    "CHMG-141 and CHMG-145 General & Analytical Chemistry I & lab (not for CHEM, BIOCHEM, BIOMED or PHYA majors)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MLCH-199 Transferred Credits in Chinese"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSCI-105"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "ISCH-110 Principles of Computing"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4",
+    3,
+    "HIST-105 Themes in History"
+   ],
+   [
+    "5",
+    6,
+    "HIST-105 + GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4",
+    3,
+    "ENGL-210"
+   ],
+   [
+    "5",
+    6,
+    "ENGL-210 + GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON-201 Macroeconomics"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "ECON-101 Microeconomics"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "UWRT-150 First Year Writing"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "ENVS-101"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MLFR-199"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MLGR-199"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "POLS-210"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "POLS-110"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MLIT-199"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MLJP-199"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH-181 Project-Based Calc I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MATH-181 Project-Based Calc I"
+   ],
+   [
+    "4-5",
+    8,
+    "MATH-181 and MATH-182 Project-Based Calc I & II"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    3,
+    "MATH-111 Pre-Calculus"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "PRFL-265 Music Theory I"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS-111 College Physics I (no AP Physics 1/2 credit for BIME, CHME, CMPE, EEEE, ENGRX-UND, ISEE, MCEE, MECE, SOFTENG or PHYS students)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS-112 College Physics II (no AP Physics 1/2 credit for BIME, CHME, CMPE, EEEE, ENGRX-UND, ISEE, MCEE, MECE, SOFTENG or PHYS students)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    3,
+    "PHYS-208 (not for PHYS-BS students)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    3,
+    "PHYS-206 (no credit for Physics majors)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "PSYC-101 Intro to Psychology"
+   ]
+  ],
+  "Research": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    4,
+    "MLSP-199"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4-5",
+    3,
+    "GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "STAT-145 Intro to Statistics"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4",
+    3,
+    "HIST-102 Themes in US History"
+   ],
+   [
+    "5",
+    6,
+    "HIST-102 + GENE-100 Gen Ed Elective"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "FREE-100 Free Elective"
+   ],
+   [
+    "4",
+    3,
+    "HIST-201 Histories of Globalization"
+   ],
+   [
+    "5",
+    6,
+    "HIST-201 + GENE-100 Gen Ed Elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "BIOL 101 & 102 General Biology I & II (lecture only)"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 100 Free Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CHMG 141 & 145 Gen & Analytical Chemistry I & lab (not for CHEM, BIOCHEM, BIOMED or PHYA students)"
+    ],
+    [
+     "6-7",
+     8,
+     "CHMG 141, 145, 142 & 146 Gen & Analytical Chemistry I & II with lab (same major restriction)"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Classical Languages)"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Classical Languages)"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "FREE 100 Free Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PRFN 144 Dance I: Jazz & Hip Hop"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 100 Free Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ECON 101 Principles of Microeconomics"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "VISL 120 Introduction to Film"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERC Scientific Principles Perspective"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "POLS 220 Global Political Economy"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERG 100 Global Perspective"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 100 Free Elective (listed as Information Tech in a Global Society)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERA 100 Artistic Perspective (listed as Language A: Literature)"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PERG 100 Global Perspective"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 181 Calculus I"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "MATH 181 Calculus I"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PRFL 160 Introduction to Music"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHIL 101 Introduction to Philosophy"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PHYS 111 & 112 College Physics I & II"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PSYC 101 Introduction to Psychology"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 102 Cultural Anthropology"
+    ]
+   ],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "FREE 100 Free Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PRFL 130 Introduction to Theater"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "VISL 100 Introduction to Visual Arts"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Rochester Institute of Technology"
+ ]
+}

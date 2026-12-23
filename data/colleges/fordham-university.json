@@ -1,0 +1,840 @@
+{
+ "id": "fordham-university",
+ "name": "Fordham University",
+ "short": "Fordham",
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "coverage": "AP and IB lists on Fordham's undergraduate admission \"How to Apply\" page, as read 2026-12-23. The page does not state a chart year, and it says AP credit \"may be awarded\", so it is not guaranteed.",
+ "sources": [
+  {
+   "label": "Undergraduate Admission: How to Apply (open the AP and IB credit sections)",
+   "url": "https://www.fordham.edu/undergraduate-admission/apply/"
+  },
+  {
+   "label": "Arts and Sciences: AP/IB and College Transfer Credits (Fordham College at Rose Hill rules)",
+   "url": "https://www.fordham.edu/arts-and-sciences/undergraduate-study/student-resources/apib-and-college-transfer-credits/"
+  }
+ ],
+ "policy": [
+  "AP: scores of 4 or 5. The list says these exams \"may be awarded\" 3 credits.",
+  "IB: Higher Level only, scores of 5, 6 or 7. No credit for Standard Level.",
+  "You cannot get credit for both an AP exam and an IB HL exam in the same subject.",
+  "Send all your AP scores, not just recent ones. Fordham code: 2259.",
+  "Fordham College at Rose Hill states it accepts AP scores of 4+ and IB HL scores of 5+, and that its non-major elective credits do not fill any major, minor or pre-professional requirement. If you apply to another Fordham college, confirm its rules.",
+  "The AP list also names Physics B and Latin: Virgil (older exams). It does not list AP Research, Seminar or current AP Latin by that name."
+ ],
+ "ibDiploma": "The pages list credit by exam only and mention nothing extra for the Diploma.",
+ "ibNote": "HL only. A 5 earns 3 general elective credits; a 6 or 7 earns core or elective credit depending on the subject. No SL credit.",
+ "ap": {
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "Non-major elective credit (may be awarded); cannot fill core or major requirements"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "American Pluralism credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "Fine Arts credit that may satisfy core or major requirements (listed as History of Art)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    3,
+    "Life Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "Life Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    3,
+    "Mathematical Reasoning credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    3,
+    "Mathematical Reasoning credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    3,
+    "Physical Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    3,
+    "Physical Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    3,
+    "Physical Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    3,
+    "Physical Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    3,
+    "Physical Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "Social Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "Social Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "Social Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "Social Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "Social Science credit that may satisfy core or major requirements"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "May satisfy major/minor requirements, but not core requirements"
+   ]
+  ]
+ },
+ "ib": {
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit, Social Science"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit, Life Science"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Elective credit in business"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit, Physical Science"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     6,
+     "Core credit, Social Science: 3 Macroeconomics + 3 Microeconomics"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     4,
+     "Elective credit for COMM 2471 Introduction to Film"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit, Social Science"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     4,
+     "3000-level history elective (Americas, Europe or Asia). No core credit and none toward major distribution requirements"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "General elective credit (listed as Information Technology in a Global Society)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "General elective credit (Language A in English)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "General elective credit (Language A in English)"
+    ]
+   ],
+   "SL": []
+  },
+  "English B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "General elective credit (Language B in English)"
+    ]
+   ],
+   "SL": []
+  },
+  "French A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "French B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "German A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "German B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Russian B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language (listed as Mandarin)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language (listed as Mandarin)"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Credit for the 1502 level of the language"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Equivalent to the 1502 level of the language (listed under Language B as a classical language)"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Equivalent to the 1502 level of the language (listed under Language B as a classical language)"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit for MATH 1206"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit for MATH 1700"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "General elective credit"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     null,
+     "Credit for PHYS 1601, 1602, 1511 and 1512; also satisfies the natural science core (number of credits not stated)"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Elective credit for PSYC 1200"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Core credit, Fine Arts"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5",
+     3,
+     "General elective credit"
+    ],
+    [
+     "6-7",
+     3,
+     "Elective credit in visual arts"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Fordham University"
+ ]
+}

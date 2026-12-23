@@ -1,0 +1,804 @@
+{
+ "id": "university-at-albany",
+ "name": "University at Albany",
+ "short": "UAlbany",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "coverage": "AP and IB tables on UAlbany's Credit for Prior Learning page, as read 2026-12-23. The page does not state a chart year.",
+ "sources": [
+  {
+   "label": "UAlbany Credit for Prior Learning (AP and IB tables)",
+   "url": "https://www.albany.edu/undergraduate-education/students/credit-prior-learning"
+  }
+ ],
+ "policy": [
+  "AP: many exams earn credit with a 3. Send scores to UAlbany through the College Board.",
+  "IB: subjects with a 4 or higher, HL or SL, are considered for credit and/or placement course by course. Have an official IB transcript sent to Undergraduate Admissions when you graduate.",
+  "At most 90 transfer credits (credit for prior learning counts as transfer credit) apply to a bachelor's degree.",
+  "The AP table also lists Physics B and Latin - Vergil (older exams); it does not list current AP Latin by that name.",
+  "The IB table also lists Greeks/Romans and Vietnamese A1, not shown here."
+ ],
+ "ibDiploma": "Up to 30 credits with the full Diploma, a total of at least 30 points and no score below 4: 12-24 credits course by course for HL scores of 4-7, plus 6-18 elective credits for the remaining SL courses and Extended Essay.",
+ "ibNote": "Both HL and SL subjects with a 4 or higher are considered for credit and/or placement, course by course; most listed courses are HL.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    6,
+    "AAFS 101, AAFS E10"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    6,
+    "AARH 170, 171"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    6,
+    "AART 110, E10"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    6,
+    "AART 115, E10"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3-5",
+    6,
+    "AART E10, E11"
+   ]
+  ],
+  "Biology": [
+   [
+    "3-4",
+    8,
+    "ABIO E00, E01"
+   ],
+   [
+    "5",
+    8,
+    "ABIO 120, 121, 201, 202Z"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3-5",
+    8,
+    "ACHM 115, 116"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3-5",
+    10,
+    "AEAC 101, 102"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    3,
+    "CINF E00"
+   ],
+   [
+    "4-5",
+    4,
+    "ICSI 201"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "ICSI 105"
+   ]
+  ],
+  "European History": [
+   [
+    "3-4",
+    6,
+    "AHIS E10, E11"
+   ],
+   [
+    "5",
+    6,
+    "AHIS 130, 131"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "AECO 111"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "AECO 110"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    6,
+    "AENG 100Z, E10"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3-5",
+    6,
+    "AENG 121Z, 100Z"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "AENV 105"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    8,
+    "AFRE 221Y, 222Y"
+   ],
+   [
+    "4",
+    8,
+    "AFRE 222Y, 301, E10"
+   ],
+   [
+    "5",
+    8,
+    "AFRE 222Y, 301, E30"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-4",
+    8,
+    "AGER 101, 102"
+   ],
+   [
+    "5",
+    8,
+    "AGER 201, 202"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "RPOS E10"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "RPOS 101"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3-5",
+    3,
+    "AGOG 102"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-4",
+    8,
+    "AITA 100, 101"
+   ],
+   [
+    "5",
+    8,
+    "AITA 103, E10"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    10,
+    "AEAJ 101, 102"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    6,
+    "AMAT 106, E10"
+   ],
+   [
+    "4-5",
+    6,
+    "AMAT 112, E10"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    8,
+    "AMAT 112, E10"
+   ],
+   [
+    "4-5",
+    8,
+    "AMAT 112, 113"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "3-5",
+    3,
+    "AMAT 100"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    6,
+    "AMUS 110, E10"
+   ],
+   [
+    "4-5",
+    7,
+    "AMUS 245, E10"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    4,
+    "APHY E10"
+   ],
+   [
+    "4-5",
+    4,
+    "APHY 105, 106"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    4,
+    "APHY E10"
+   ],
+   [
+    "4-5",
+    4,
+    "APHY 108, 109"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "APHY 150, 155"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "APHY 140, 145"
+   ]
+  ],
+  "Psychology": [
+   [
+    "3-5",
+    3,
+    "APSY 101"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "ACAS E10"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "ACAS E10"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-4",
+    8,
+    "ASPN 100, 101"
+   ],
+   [
+    "5",
+    8,
+    "ASPN 103, E10"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3-5",
+    4,
+    "ASPN E10"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "AMAT 108"
+   ]
+  ],
+  "US History": [
+   [
+    "3-4",
+    6,
+    "AHIS E10, E11"
+   ],
+   [
+    "5",
+    6,
+    "AHIS 100, 101"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3-5",
+    6,
+    "AHIS E10, E11"
+   ]
+  ]
+ },
+ "ib": {
+  "History": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "American History: AHIS 100, 101"
+    ],
+    [
+     "4-7",
+     6,
+     "History - Americas: AHIS E10, E11"
+    ],
+    [
+     "4-7",
+     6,
+     "History - Asia/Oceania: AHIS E10, E11"
+    ],
+    [
+     "4-7",
+     6,
+     "History - Europe: AHIS 130, 131"
+    ],
+    [
+     "4-7",
+     6,
+     "History - Islamic: AHIS E10, E11"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AARA 101, 102"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ABIO E10, E11"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "BBUS E00, E01 (listed as Business & Management)"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "ACHM 115, 116"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "ACHM E10"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AEAC E10, E11 (listed as Chinese A1)"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "AEAC 101, E10"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ICSI 201, E10"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ATHR E10, E11"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ACAS E10, E11"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AECO E10, E11"
+    ]
+   ]
+  },
+  "English B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ACAS E10, E11 (listed as English B or A2)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AENG 121, E10 (listed as English, native language)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AENG 121, E10 (listed as English, native language)"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AENV 105, E00 (listed as Environmental Systems)"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "DPEC E30 (listed as Exercise and Health Science)"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AARH E10, E11"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AFRE E10, E11 (listed as French A1)"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AFRE 101, E10"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     6,
+     "AFRE E10"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AGOG E10, E11"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AGER 101, E10"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "RPOS E10"
+    ]
+   ]
+  },
+  "Hindi B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ALIN E10, E20"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "IINF E10, E11 (listed as Information Technology in a Global Society)"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AITA 100, 101"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AEAJ E10, E11 (listed as Japanese A1)"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "AEAJ 101, E10"
+    ]
+   ]
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AEAK E10, E11 (listed as Korean A1)"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "AMAT E10"
+    ]
+   ],
+   "HL": [
+    [
+     "4-7",
+     7,
+     "AMAT 108, 112 (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "SL": [
+    [
+     "4-7",
+     3,
+     "AMAT E10"
+    ]
+   ],
+   "HL": [
+    [
+     "4-7",
+     7,
+     "AMAT 108, 112 (listed as Mathematics HL)"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "4-7",
+     3,
+     "Music Composition: AMUS 110"
+    ],
+    [
+     "4-7",
+     3,
+     "Music Performance: AMUS 178"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "APHI E10, E11"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "APHY 105, 106, 108, 109"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "APSY 101, E10"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     3,
+     "APSY E10"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "ASPN E10, E11 (listed as Spanish A1)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "4-7",
+     8,
+     "ASPN 100, 101"
+    ]
+   ],
+   "SL": [
+    [
+     "4-7",
+     6,
+     "ASPN E10"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AANT 108, E10"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "ATHRE E10, E11 (listed as Theatre Arts)"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "4-7",
+     6,
+     "AART E10, E11"
+    ]
+   ]
+  },
+  "World Religions": {
+   "SL": [
+    [
+     "4-7",
+     0,
+     "QNCR E00 (0 credits)"
+    ]
+   ]
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "University at Albany"
+ ]
+}

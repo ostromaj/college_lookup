@@ -1,0 +1,427 @@
+{
+ "id": "new-jersey-institute-of-technology",
+ "name": "New Jersey Institute of Technology",
+ "short": "NJIT",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "coverage": "NJIT's AP/IB and College Transfer Credit page, as read 2026-12-23 (includes two AP rows marked effective Fall 2027). No other chart year is stated.",
+ "sources": [
+  {
+   "label": "NJIT AP/IB and College Transfer Credit",
+   "url": "https://www.njit.edu/apib-and-college-transfer-credit"
+  }
+ ],
+ "policy": [
+  "AP: most exams need a 4 or 5; Studio Art: Drawing needs a 5. Exams not on the chart are not accepted as transfer credit.",
+  "Send AP scores electronically to NJIT, school code 2513.",
+  "Math and statistics credit depends on what your major requires. Calculus AB subscores of 4 or 5 earn the same as Calculus AB.",
+  "Only 1 AP language exam can count as a free elective.",
+  "IB: ask the IB to send your official scores to NJIT electronically. IB exams not on the chart are not accepted."
+ ],
+ "ibDiploma": "The chart lists credit by exam only and mentions nothing extra for the Diploma.",
+ "ibNote": "NJIT's IB chart lists Higher Level exams only, mostly scores 5-7 (English A and Psychology need 6-7).",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "R512:233"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    6,
+    "AD 161 and AD 162 (for Architecture and Design students)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "R120:101"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "4-5",
+    3,
+    "MGMT 190, effective Fall 2027 (listed as Business with Personal Finance)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 111 (majors requiring the Math 111 sequence)"
+   ],
+   [
+    "4-5",
+    3,
+    "MATH 113, 135 or 138 (majors not requiring the Math 111 sequence)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4",
+    4,
+    "MATH 111 (majors requiring the Math 111 sequence)"
+   ],
+   [
+    "4",
+    3,
+    "MATH 113, 135 or 138 (majors not requiring the Math 111 sequence)"
+   ],
+   [
+    "5",
+    8,
+    "MATH 111 and MATH 112 (majors requiring the Math 111 sequence)"
+   ],
+   [
+    "5",
+    6,
+    "MATH 138 and MATH 238 (majors not requiring the Math 111 sequence)"
+   ],
+   [
+    "5",
+    3,
+    "MATH 113 or MATH 135 (majors requiring the business or architecture course sequence)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "CHEM 125 and 125A"
+   ],
+   [
+    "5",
+    8,
+    "CHEM 125, 125A, 126 and 126A"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CS 113"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    3,
+    "IT 230, effective Fall 2027"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "ENGL 101"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "EVSC 125"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "R510:202"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "STS 2** (listed as Geography)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "R790:203"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "R790:201"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "R21:087:121 (design elective for Art + Design students)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 102 and 102A"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 103 and 103A"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 111 and 111A"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 121 and 121A"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSY 210"
+   ]
+  ],
+  "Seminar": [
+   [
+    "4-5",
+    null,
+    "ENGL 102. Combined \"Seminar and Research\" award: 3 credits in total, not 3 per exam; confirm with college whether both exams are needed"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    null,
+    "ENGL 102. Combined \"Seminar and Research\" award: 3 credits in total, not 3 per exam; confirm with college whether both exams are needed"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "MATH 105 (majors requiring Elementary Probability and Statistics)"
+   ],
+   [
+    "4-5",
+    1,
+    "MATH 120 (majors not requiring it)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "5",
+    3,
+    "AD 111"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "R512:201"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "R510:201"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "Free Elective (only 1 language exam can count)"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "R120:101"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MGMT 190 (listed as Business)"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CHEM 125 and 125A"
+    ],
+    [
+     "6-7",
+     8,
+     "CHEM 125/125A and 126/126A"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     1,
+     "PE 141"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "Listed as \"ECON 265 or ECON 201, ECON 266 or ECON 201\", 3 credits (confirm with college)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "ENGL 101 and ENGL 102 (chart shows 3 credits; confirm with college)"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "European History: R510:201 and R510:202"
+    ],
+    [
+     "5-7",
+     3,
+     "History: HIST 213"
+    ],
+    [
+     "5-7",
+     6,
+     "History of the Americas/US History: R512:201 and R512:202"
+    ],
+    [
+     "5-7",
+     3,
+     "Islamic History: R510:287"
+    ],
+    [
+     "5-7",
+     3,
+     "World History: R510:202"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     7,
+     "MATH 105 and MATH 111 (listed as Math Analysis)"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "Listed as \"Physics IB Core\": PHYS 102 and 102A (confirm with college)"
+    ],
+    [
+     "5-7",
+     8,
+     "Listed as \"Physics IB Core + HL\": PHYS 102/102A and 103/103A"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "STS 210"
+    ]
+   ]
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "New Jersey Institute of Technology"
+ ]
+}

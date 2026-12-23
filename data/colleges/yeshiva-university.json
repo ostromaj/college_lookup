@@ -1,0 +1,268 @@
+{
+ "id": "yeshiva-university",
+ "name": "Yeshiva University",
+ "short": "Yeshiva",
+ "state": "NY",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "coverage": "AP: registrar's university-wide chart (the revised version linked on the Registrar Forms page), listed there for tests taken after May 2023; the form itself says tests taken in Fall 2023 and after. IB: policy in the 2024-2026 undergraduate catalogs.",
+ "sources": [
+  {
+   "label": "AP university-wide chart, revised (PDF)",
+   "url": "https://www.yu.edu/sites/default/files/inline-files/YU_Policy_on_Credit_Advanced%20Form%20_REVISED2-FInal.pdf"
+  },
+  {
+   "label": "Registrar Forms page (which AP chart applies)",
+   "url": "https://www.yu.edu/registrar/forms"
+  },
+  {
+   "label": "Admissions catalog 2024-2026, Wilf campus (PDF)",
+   "url": "https://www.yu.edu/sites/default/files/inline-files/Admissions%20Wilf-24-26_0.pdf"
+  },
+  {
+   "label": "Admissions catalog 2024-2026, Beren campus (PDF)",
+   "url": "https://www.yu.edu/sites/default/files/inline-files/9%20Admissions%2024-26%20Beren.pdf"
+  }
+ ],
+ "policy": [
+  "AP: scores of 1-3 earn nothing. 4 or 5 earns credit, except Computer Science A and Physics, which need a 5.",
+  "Send AP scores to Yeshiva University, code 2990.",
+  "Check with the registrar: the Beren (women's) 2024-2026 catalog still prints an older AP chart that differs (for example, no credit for English Language). The Registrar Forms page lists the campus-specific charts only for tests taken May 2023 and earlier.",
+  "Tests taken May 2023 or earlier use the older Beren or Wilf campus chart.",
+  "No duplicate credit for an AP exam and the matching YU course.",
+  "International exams including IB: the catalogs say a maximum of 12 credits may be awarded. No credit for language exams in your native or dominant language, or for Hebrew or English language exams."
+ ],
+ "ibDiploma": "The policy is by exam and mentions nothing extra for the Diploma.",
+ "ibNote": "The Wilf catalog requires a 6 or higher on an HL exam; the Beren catalog says a score of at least 6. Departments decide how each exam applies.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    6,
+    "ARTS 1051 and 1052"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    6,
+    "BIOL 1011R and 1012R (lecture only); one more credit possible for lab with a syllabus"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 1412"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 1412 and 1413"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    6,
+    "CHEM 1045R and 1046R (lecture only); Biology and Chemistry majors must take lab CHEM 1047L"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "5",
+    4,
+    "General elective (Stern students can convert to COMP 1300C by passing a Python 3 exam)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "General elective (not toward major or minor)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 1010"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON elective"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "General elective; not toward major, minor or the literature and arts gen ed requirement"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "General elective; not toward major, minor or the literature and arts gen ed requirement"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "Science elective"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HIST 1102"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    6,
+    "FREN 1201 and 1202 (not for native speakers)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLI 1501"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "POLI 1101"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "General elective"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "Music elective"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "5",
+    3,
+    "PHYS 1031R (lecture only)"
+   ]
+  ],
+  "Physics 2": [],
+  "Physics C: Mechanics": [
+   [
+    "5",
+    3,
+    "PHYS 1051R (lecture only)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "MATH 1160"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 1010"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 1201 and 1202 (not for native speakers)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    6,
+    "SPAN 2101 and 2102"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "STAT 1021 (business students need a 5 for it to count as IDS 1131)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "ARTS 2001 (chart lists one \"Studio Art\" row)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "ARTS 2001 (chart lists one \"Studio Art\" row)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "ARTS 2001 (chart lists one \"Studio Art\" row)"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "HIST 1201 and 1202"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "History elective (3) + general elective (3)"
+   ]
+  ]
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "6-7",
+     null,
+     "Credit possible after department review of your documents and syllabus (12-credit maximum stated)"
+    ]
+   ]
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Yeshiva University"
+ ]
+}
