@@ -1,0 +1,582 @@
+{
+ "id": "stevens-institute-of-technology",
+ "name": "Stevens Institute of Technology",
+ "short": "Stevens",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "coverage": "Current Admissions AP, IB & Transfer Credit Guide (no catalog year printed), checked December 2026.",
+ "sources": [
+  {
+   "label": "Stevens AP, IB & Transfer Credit Guide",
+   "url": "https://www.stevens.edu/admissions/undergraduate-admissions/new-students/ap-ib-and-college-transfer-credit"
+  }
+ ],
+ "policy": [
+  "AP scores of 4 or 5 and IB scores of 6 or 7 earn credit; what you get can depend on your major.",
+  "Incoming first-year students may receive up to 30 credits from AP, IB, A-Level and college courses.",
+  "Send official AP scores through College Board, school code 2819; ask IB to send official IB scores.",
+  "The IB table lists 'Language A' without naming languages, so it is shown under each A language here (confirm that yours counts). Math: Applications & Interpretation is not on the list."
+ ],
+ "ibDiploma": "The Stevens page does not mention any extra credit for the IB Diploma.",
+ "ibNote": "Listed awards are Higher Level with 6 or 7, except Computer Science, which also has a Standard Level award.",
+ "ap": {
+  "African American Studies": [
+   [
+    "4-5",
+    3,
+    "HHS-LEQ"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "HAR-LEQ"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "BIO 181 + BIO 182"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    8,
+    "CH 115, 116, 117, 118"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    3,
+    "CS/AI majors: one technical elective; Cybersecurity: one CS elective; Business and Quantitative Finance: MIS 110; others: CS 105"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CS/AI/Cybersecurity majors: one general elective; no credit for School of Business (including QF); others: CS 105 (listed as Principles of Computer Science)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 243 (QF majors with both Macro and Micro also get ECON 242)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 244 (QF majors with both Macro and Micro also get ECON 242)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "HLI-LEQ"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "HLI-LEQ"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "HSSC-LEQ"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "HSSC-LEQ"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    3,
+    "HHS-LEQ"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    3,
+    "HHS-LEQ"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    3,
+    "HHS-LEQ"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "HSSC-LEQ"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "Engineering & Science, Quantitative Finance, Quantitative Social Science: MA 121 + MA 122 (AB subscore not accepted)"
+   ],
+   [
+    "4-5",
+    2,
+    "Business (except QF) and Humanities, Arts & Social Science (except QSS): MA 111 (AB subscore not accepted)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    4,
+    "Engineering & Science and Quantitative Social Science: MA 121 + MA 122"
+   ],
+   [
+    "4-5",
+    6,
+    "Quantitative Finance: MA 121, 122, 123"
+   ],
+   [
+    "4-5",
+    2,
+    "Business (except QF) and Humanities, Arts & Social Science (except QSS): MA 111"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "HMU 201"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    3,
+    "PEP 123 (for Business and Humanities majors)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    3,
+    "PEP 124 (for Business and Humanities majors)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    3,
+    "PEP 111"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    3,
+    "PEP 112"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    3,
+    "Math elective, Humanities, Arts & Social Science majors only (GEN 300)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "HQSS 175"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "HLI-LEQ"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "BT 221, only for listed Business majors and Humanities, Arts & Social Sciences majors (not QF)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "General Elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "BIO 181 + BIO 182 (listed as Biology w/Lab)"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "CH 115, 116, 117, 118 (listed as Chemistry w/Lab)"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Classical Language)"
+    ]
+   ]
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Classical Language)"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "SL": [
+    [
+     "6-7",
+     3,
+     "CS majors/minors: one technical elective; Cybersecurity: a CS elective; others: CS 105"
+    ]
+   ],
+   "HL": [
+    [
+     "6-7",
+     3,
+     "CS and Cybersecurity majors/minors: one general elective, exempt from CS 115 and CS 284 (start in CS 385); others: CS 105"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "BT 243 + BT 244"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "100-level Humanities"
+    ]
+   ]
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "MA 121 + MA 122"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "HPL 111 or 112, chosen with faculty advisor"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     6,
+     "PEP 123 + PEP 124 (for Business and Humanities majors)"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "HQSS 175"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective"
+    ]
+   ]
+  },
+  "World Religions": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective"
+    ]
+   ]
+  },
+  "Arabic A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Chinese A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "French A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "German A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Hindi A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Italian A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Japanese A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Korean A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Portuguese A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Russian A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "Spanish A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A; confirm that English counts)"
+    ]
+   ]
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A; confirm that English counts)"
+    ]
+   ]
+  },
+  "Hebrew A": {
+   "HL": [
+    [
+     "6-7",
+     3,
+     "General Elective (listed as Language A)"
+    ]
+   ]
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Stevens Institute of Technology"
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "id": "rensselaer-polytechnic-institute",
+ "name": "Rensselaer Polytechnic Institute",
+ "short": "RPI",
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "coverage": "Registrar AP chart 'as of Fall 2024' and IB chart 'as of Fall 2025' (live pages, checked December 2026).",
+ "sources": [
+  {
+   "label": "RPI Registrar: AP course credit",
+   "url": "https://registrar.rpi.edu/services/transfer-credits/advanced-placement-ap-course-credit-fall-2024"
+  },
+  {
+   "label": "RPI Registrar: IB credits",
+   "url": "https://registrar.rpi.edu/services/transfer-credits/international-baccalaureate-ib-credits-fall-2025"
+  },
+  {
+   "label": "RPI Registrar: Transfer credits",
+   "url": "https://registrar.rpi.edu/services/transfer-credits"
+  },
+  {
+   "label": "RPI Admissions: AP and IB policy",
+   "url": "https://undergrad.admissions.rpi.edu/prospective-students"
+  }
+ ],
+ "policy": [
+  "AP scores of 4 or 5 earn credit. IB credit is for Higher Level scores of 6 or 7 only.",
+  "First-time first-year students may apply at most 32 transfer credits toward the degree.",
+  "Send AP scores through College Board, code 2757. Submit all credit requests by the end of your first year.",
+  "At most 8 AP/transfer credits (two courses) may count toward the HASS core, and at most 8 transfer credits toward the science core; extra courses go to free electives (admissions page).",
+  "AP credit is forfeited if you take the equivalent RPI course; you may decline any AP award.",
+  "Credit for the AP English exams cannot satisfy the Communication Intensive requirement (admissions page).",
+  "The admissions page's IB list differs from the registrar chart in places (for example it also lists Geography and History of the Islamic World, and gives different codes for Classical Languages and Physics). This entry follows the registrar chart; confirm with college."
+ ],
+ "ibDiploma": "The RPI pages checked do not mention extra credit for the IB Diploma.",
+ "ibNote": "Higher Level only, score 6 or 7. Standard Level exams are not accepted.",
+ "ap": {
+  "Biology": [
+   [
+    "4-5",
+    4,
+    "BIOL 1010 + BIOL 1015 (3 + 1 credits)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 1010 Calculus I (AB sub-score also accepted)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MATH 1010 + MATH 1020 Calculus I and II"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    8,
+    "CHEM 1100 + CHEM 1200"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CSCI 1100 Computer Science I"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    4,
+    "CSCI 1000 Computer Science Elective (with a 4+ on both CS exams you get only CSCI 1100, 4 credits)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "IENV 1000 Environmental Science elective"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 1100 Physics I, only if you also have Calculus I credit"
+   ]
+  ],
+  "Physics 2": [],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 1200 Physics II (registrar chart says 4+; the admissions page says a 5 is needed, so confirm with college)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 1100 Physics I"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    4,
+    "ARTS 1220 Fundamentals of 2D Design"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    4,
+    "ARTS 2210 Sculpture I"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    4,
+    "ARTS 1200 Basic Drawing"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    4,
+    "ARTS 1050 Art in Context"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 2410 Chinese II"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    4,
+    "WRIT 1000 Writing elective"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    4,
+    "WRIT 1000 Writing elective"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON 1000 Economics Elective (with Microeconomics too: ECON 1000 + ECON 1200, 8 credits total)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    4,
+    "ECON 1000 Economics Elective (with Macroeconomics too: ECON 1000 + ECON 1200, 8 credits total)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    4,
+    "ARTS 1380 Fundamentals of Music and Sound (admissions page: subject to faculty portfolio review)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    4,
+    "PSYC 1200 General Psychology"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    4,
+    "MGMT 2100 Statistical Methods (non-Management majors can't count it toward Math/Science; no credit for ENGR 2600)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "Latin": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    4,
+    "LANG 1000 Foreign Language Elective"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    4,
+    "STSO 1000 STSO Elective"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "BIOL 1010 + BIOL 1015"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "MGMT 1100 Management in the Digital Age"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "CHEM 1100 + CHEM 1200"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "LANG 1000 Language Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "STSO 1000 STSO Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "STSO 1000 STSO Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "ECON 1200 Principles of Economics"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "WRIT 1000 Writing Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "WRIT 1000 Writing Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "LANG 1000 Language Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "STSO 1000 STSO Elective (Africa and Middle East, Americas, Asia and Oceania, Europe)"
+    ]
+   ],
+   "SL": []
+  },
+  "Latin": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "LANG 1000 Language Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "MATH 1010 Calculus I"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "ARTS 1000 Arts Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "PHIL 1110 Introduction to Philosophy"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "6-7",
+     8,
+     "PHYS 1110 + PHYS 1200 Physics I & II"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "PSYC 1200 General Psychology"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "STSO 1000 STSO Elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "6-7",
+     4,
+     "ARTS 1000 Arts Elective"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Rensselaer Polytechnic Institute"
+ ]
+}

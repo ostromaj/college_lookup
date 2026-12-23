@@ -1,0 +1,503 @@
+{
+ "id": "syracuse-university",
+ "name": "Syracuse University",
+ "short": "Syracuse",
+ "state": "NY",
+ "groups": [
+  "njny",
+  "national"
+ ],
+ "type": "Private university",
+ "coverage": "University Academic Rules for 2026-27, Table A (AP) and Table C (IB).",
+ "sources": [
+  {
+   "label": "Syracuse 2026-27 Academic Rules (AP and IB tables)",
+   "url": "https://coursecatalog.syracuse.edu/undergraduate/academic-rules/"
+  },
+  {
+   "label": "Academic Rules PDF",
+   "url": "https://coursecatalog.syracuse.edu/undergraduate/academic-rules/academic-rules.pdf"
+  },
+  {
+   "label": "College of Arts and Sciences IB credit page (differs from catalog)",
+   "url": "https://artsandsciences.syracuse.edu/student-success/advising-services/degree-completion/ib-credit/"
+  }
+ ],
+ "policy": [
+  "At most 30 credits from AP, IB, other exams and experiential learning combined may count.",
+  "For AP and CLEP, the rules in effect when you enroll apply. Your home school or college may require higher scores or add conditions.",
+  "Credit for foreign-language IB exams is not awarded; a department proficiency exam can exempt you from language requirements.",
+  "The College of Arts and Sciences has its own IB web page that differs from the 2026-27 catalog (for example 7 Chemistry credits instead of 8, 6 quantitative-skills credits for Mathematics, and PSY 205 and 274 for Psychology). This entry follows the catalog; confirm with your college.",
+  "Pre-health students should talk to an advisor before accepting AP Biology, Chemistry or Math credit."
+ ],
+ "ibDiploma": "No extra credit for the Diploma: the catalog says no credit is awarded for additional requirements beyond the Higher Level exams.",
+ "ibNote": "Higher Level exams with 5 or higher earn credit. No credit for Standard Level exams.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "CAS 200"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "5",
+    3,
+    "Studio elective (counts toward studio electives for Art, Design or Film and Media Arts students)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "5",
+    3,
+    "Studio elective (counts toward studio electives for Art, Design or Film and Media Arts students)"
+   ]
+  ],
+  "Art History": [
+   [
+    "3-5",
+    6,
+    "HOA 105 + HOA 106"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    8,
+    "BIO 121, 122, 123, 124"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "4-5",
+    3,
+    "SU Elective 000 (listed as Business with Personal Finance)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    4,
+    "CHE 103 (in Arts and Sciences only a 5 counts as a science sequence)"
+   ],
+   [
+    "5",
+    8,
+    "CHE 106/107 and CHE 116/117"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    4,
+    "CHI 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ],
+   [
+    "4-5",
+    4,
+    "CHI 201 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PSC 123"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3",
+    3,
+    "CPS 196 (Engineering & Computer Science students need department chair approval)"
+   ],
+   [
+    "4-5",
+    3,
+    "CIS 151 (Engineering & Computer Science students need department chair approval)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "ECS 100 (IST 200 for Information Studies students)"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    3,
+    "IST 323"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    6,
+    "WRT 105 and WRT 205"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    6,
+    "ENG 151 (or ENG 117, 118, 152 or 153) + WRT 105"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "EAR 200 (School of Education adds conditions for its science requirement)"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    6,
+    "HST 111 + HST 112"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3-5",
+    4,
+    "FRE 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3-5",
+    4,
+    "GER 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "GEO 105 or GEO 171"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3-5",
+    4,
+    "ITA 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    4,
+    "JPS 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ],
+   [
+    "4-5",
+    4,
+    "JPS 201 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    4,
+    "LAT 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ],
+   [
+    "4",
+    4,
+    "LAT 201 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ],
+   [
+    "5",
+    7,
+    "LAT 201 + LAT 320 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECN 102"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECN 101"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "3",
+    3,
+    "MAT 285 (no credit in Engineering & Computer Science)"
+   ],
+   [
+    "4-5",
+    "4-6",
+    "MAT 285 + MAT 286, or MAT 295 (6 or 4 credits; Engineering & Computer Science: 4 credits for MAT 295 only, pending math placement exam)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    8,
+    "MAT 295 + MAT 296 (Engineering & Computer Science: up to 8 credits pending math placement exam). AB subscore: 3 = MAT 285 (3 credits), 4+ = 6 or 4 credits; no credit for more than one calculus score or subscore"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MAT 194"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3-5",
+    3,
+    "HOM 125 / MTC 125 (non-music majors only)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3-5",
+    4,
+    "PHY 101"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3-5",
+    4,
+    "PHY 102"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3-5",
+    4,
+    "PHY 102, or PHY 212 + PHY 222"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3-5",
+    4,
+    "PHY 101, or PHY 211 + PHY 221"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSY 205"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3-5",
+    4,
+    "SPA 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    4,
+    "SPA 102 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ],
+   [
+    "4-5",
+    4,
+    "SPA 201 (credit can't be earned twice for the same level; placement exam sets your course level)"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    "3-4",
+    "MAT 221, 3 or 4 credits (Management accepts it as MAS 261)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "PSC 121"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    6,
+    "HST 101 + HST 102"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    6,
+    "HST 121 + HST 122"
+   ]
+  ]
+ },
+ "ib": {
+  "Biology": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "BIO 121, 122, 123, 124"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Lower-division free elective only (listed as Business and Management)"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "CHE 103 + CHE 113"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ECN 101 + ECN 102"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "WRT 105 (listed as English)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "WRT 105 (listed as English)"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "GEO 105 + GEO 273"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "Lower-division free elective only"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     7,
+     "MAT 221 + MAT 285"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "MAT 221 + MAT 295"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PHI 191 + PHI 197"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5-7",
+     8,
+     "PHY 101 + PHY 102"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "PSY 205 + PYS 374 (course code as printed; confirm with college)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "ANT 111 + ANT 121"
+    ]
+   ],
+   "SL": []
+  },
+  "Any subject (any)": {
+   "SL": []
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Syracuse University"
+ ]
+}

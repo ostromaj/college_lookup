@@ -1,0 +1,331 @@
+{
+ "id": "rutgers-university-newark",
+ "name": "Rutgers University-Newark",
+ "short": "Rutgers-Newark",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Public university",
+ "coverage": "AP: School of Arts & Sciences-Newark AP equivalency page (checked December 2026, no year printed). IB and score rules: 2026-2027 Newark Undergraduate Catalog.",
+ "sources": [
+  {
+   "label": "SASN Office of Academic Services: AP exams",
+   "url": "https://sasn.rutgers.edu/office-academic-services-advanced-placement-exams"
+  },
+  {
+   "label": "2026-2027 Newark Undergraduate Catalog (PDF), Advanced Standing Credits",
+   "url": "https://coursedog-pdfs-public-prod.s3.us-east-2.amazonaws.com/rutgers/catalog/77f0cf6a-52c9-42d3-af43-1d09fac7da73-rutgers-catalog-1788979917988.pdf"
+  },
+  {
+   "label": "Newark Undergraduate Catalog 2026-2027",
+   "url": "https://newark-undergrad-26-27.catalogs.rutgers.edu/"
+  }
+ ],
+ "policy": [
+  "AP scores of 4 or 5 earn degree credit; 1-3 earn none. The number of credits per exam is not stated on the chart.",
+  "The AP course chart is from the School of Arts & Sciences-Newark; if you are entering another school (such as Rutgers Business School), confirm how it applies.",
+  "Send AP scores using code 2765 (Newark College of Arts and Sciences / University College-Newark).",
+  "AP Latin appears on the chart only under older exam names (Vergil and Literature), so it is not listed here; confirm with college.",
+  "You may waive exam credit, after talking with an adviser, to take the introductory course instead."
+ ],
+ "ibDiploma": "The catalog describes credit by HL exam and does not mention extra credit for the IB Diploma.",
+ "ibNote": "Higher Level scores of 5, 6 or 7 earn degree credit. No credit for Standard Level exams.",
+ "ap": {
+  "Art History": [
+   [
+    "4-5",
+    null,
+    "Intro to Art History I & II (21:082:101 & 102)"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    null,
+    "Music Theory I (21:087:121). Nonaural subscore 4-5: also Theory I; aural subscore 4-5: Theory II (21:087:122)"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "4-5",
+    null,
+    "Design Fundamentals (21:085:102)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "4-5",
+    null,
+    "3-D Design Fundamentals (21:085:103)"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    null,
+    "Intro to Drawing (21:080:121)"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    null,
+    "English Composition I (21:355:101). With both English exams: Composition I & II (101 & 102)"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    null,
+    "English Composition I (21:355:101). With both English exams: Composition I & II (101 & 102)"
+   ]
+  ],
+  "African American Studies": [
+   [
+    "4-5",
+    null,
+    "Intro Africana Studies (21:014:111)"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    null,
+    "Intro to Comparative Politics (21:790:203)"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    null,
+    "Intro to Economics, Macro (21:220:102)"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    null,
+    "Intro to Economics, Micro (21:220:101)"
+   ]
+  ],
+  "European History": [
+   [
+    "4-5",
+    null,
+    "History of Western Civilization I (21:510:201)"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    null,
+    "Human Geography (01:450:103)"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    null,
+    "Principles of Psychology (21:830:102)"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    null,
+    "American National Government (21:790:201)"
+   ]
+  ],
+  "US History": [
+   [
+    "4-5",
+    null,
+    "History of the United States I (21:512:201)"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "4-5",
+    null,
+    "History of Western Civilization II (21:510:202) (listed as World History)"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    null,
+    "Precalculus (21:640:114)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    null,
+    "Calculus I (21:640:135)"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "4-5",
+    null,
+    "Calculus I & II (21:640:135 & 136). AB subscore 4-5: Calculus I"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    null,
+    "Computers & Programming I and II (21:198:101 & 102)"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    null,
+    "Introduction to Cybersecurity (21:198:351)"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    null,
+    "Computers & Programming I (21:198:101)"
+   ]
+  ],
+  "Networking": [],
+  "Statistics": [
+   [
+    "4-5",
+    null,
+    "Statistics (21:220:203)"
+   ]
+  ],
+  "Biology": [
+   [
+    "4-5",
+    null,
+    "General Biology I & II (21:120:101 & 102)"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4",
+    null,
+    "General Chemistry I (21:160:115)"
+   ],
+   [
+    "5",
+    null,
+    "General Chemistry I & II with labs (21:160:113-116)"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    null,
+    "Intro to Environmental Sciences (11:375:101)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    null,
+    "Calculus-Based Intro Physics I & Lab (21:750:213 & 215)"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    null,
+    "Calculus-Based Intro Physics II & Lab (21:750:214 & 216)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    null,
+    "Algebra-Based Intro Physics I with lab (21:750:203 & 205)"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    null,
+    "Algebra-Based Intro Physics II with lab (21:750:204 & 206)"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Elementary Chinese I & II (21:165:101 & 102)"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Elementary French I & II (21:420:101 & 102)"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Elementary German I & II (21:470:101 & 102)"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Elementary Italian I & II (21:560:101 & 102)"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Elementary Japanese I & II (21:565:101 & 102)"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "4-5",
+    null,
+    "Elementary Spanish I & II (21:940:101 & 102)"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4",
+    null,
+    "Intermediate Spanish I (21:940:131) (listed as Spanish Literature)"
+   ],
+   [
+    "5",
+    null,
+    "Intermediate Spanish I & II (21:940:131 & 132) (listed as Spanish Literature)"
+   ]
+  ],
+  "Seminar": [],
+  "Research": []
+ },
+ "ib": {
+  "Any subject (any)": {
+   "HL": [
+    [
+     "5-7",
+     null,
+     "Degree credit; the pages checked give no course-by-course IB chart, so confirm with college"
+    ]
+   ],
+   "SL": []
+  }
+ },
+ "checked": "2026-12-23",
+ "aliases": [
+  "Rutgers University-Newark"
+ ]
+}
