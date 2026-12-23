@@ -1,0 +1,695 @@
+{
+ "id": "monmouth-university",
+ "name": "Monmouth University",
+ "short": "Monmouth",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Monmouth University"
+ ],
+ "coverage": "Monmouth University 2026-2027 Undergraduate Catalog, AP and IB credit charts.",
+ "sources": [
+  {
+   "label": "Monmouth AP credit chart",
+   "url": "https://catalog.monmouth.edu/undergraduate-catalog/undergraduate-admission/credits-awarded-advanced-placement-exams/"
+  },
+  {
+   "label": "Monmouth IB credit chart",
+   "url": "https://catalog.monmouth.edu/undergraduate-catalog/undergraduate-admission/international-baccalaureate-credit-acceptance/"
+  },
+  {
+   "label": "Monmouth: Credit accumulation (AP/IB rules)",
+   "url": "https://catalog.monmouth.edu/undergraduate-catalog/undergraduate-admission/credit-accumulation/"
+  }
+ ],
+ "policy": [
+  "In most cases AP credit is given for scores of 3, 4 or 5; several exams need a 4.",
+  "IB credit is for Higher Level exams with a 5, 6 or 7 only; no IB credit for Standard Level.",
+  "Send official IB transcripts to the Office of Undergraduate Admission.",
+  "A 3 in Calculus AB earns no credit.",
+  "The AP chart still lists Latin as 'until 7/2021' and 'Latin Literature', so ask Monmouth about current AP Latin.",
+  "IB Information Technology (HL) is also listed (IT-100); rows marked as ending in 2021 are left out here, including the only Environmental Systems and Societies row."
+ ],
+ "ibDiploma": "The catalog awards IB credit course by course and doesn't mention extra credit for the Diploma.",
+ "ibNote": "Higher Level only (5+); Standard Level earns nothing.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3-5",
+    3,
+    "ADS-246"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "4-5",
+    3,
+    "AR-191"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3-5",
+    0,
+    "Apply to the department (chart lists 0 credits)"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3-5",
+    0,
+    "Apply to the department (chart lists 0 credits)"
+   ]
+  ],
+  "Art History": [
+   [
+    "4-5",
+    3,
+    "AR-241"
+   ]
+  ],
+  "Biology": [
+   [
+    "3",
+    3,
+    "BY-104"
+   ],
+   [
+    "4-5",
+    4,
+    "BY-110"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MA-125"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3",
+    4,
+    "MA-125"
+   ],
+   [
+    "4-5",
+    8,
+    "MA-125 + MA-126"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "3",
+    3,
+    "CE-101"
+   ],
+   [
+    "4-5",
+    5,
+    "CE-111, 111L, 111R"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "FO-002"
+   ],
+   [
+    "4-5",
+    6,
+    "FO-002"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "4-5",
+    4,
+    "CS-175 + 175L"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "4-5",
+    3,
+    "CS-001"
+   ]
+  ],
+  "Cybersecurity": [
+   [
+    "4-5",
+    3,
+    "CS-001"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "3-5",
+    3,
+    "BY-220"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "FE-001 (free elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "HS-102"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FF-201"
+   ],
+   [
+    "4-5",
+    6,
+    "FF-201 + 202"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "FG-201"
+   ],
+   [
+    "4-5",
+    6,
+    "FG-201 + 202"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PS-102"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "3-5",
+    3,
+    "PS-103"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "3",
+    3,
+    "FE-001 (free elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "GO-101"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "FI-201"
+   ],
+   [
+    "4-5",
+    6,
+    "FI-201 + 202"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3-5",
+    3,
+    "FO-002"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "3-5",
+    3,
+    "EN-101"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "3",
+    3,
+    "EN-001"
+   ],
+   [
+    "4-5",
+    3,
+    "EN-202"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "3-5",
+    3,
+    "BE-202"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "3-5",
+    3,
+    "BE-201"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "4-5",
+    3,
+    "MU-221"
+   ]
+  ],
+  "Networking": [
+   [
+    "4-5",
+    3,
+    "CS-001"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "3",
+    3,
+    "PH-101"
+   ],
+   [
+    "4-5",
+    4,
+    "PH-105 + 105L"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "3",
+    3,
+    "PH-101"
+   ],
+   [
+    "4-5",
+    4,
+    "PH-106 + 106L"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "3",
+    3,
+    "PH-101"
+   ],
+   [
+    "4-5",
+    5,
+    "PH-211 + 211L"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "3",
+    3,
+    "PH-101"
+   ],
+   [
+    "4-5",
+    5,
+    "PH-212 + 212L"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MA-109"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PY-103"
+   ]
+  ],
+  "Research": [
+   [
+    "3-5",
+    3,
+    "Apply to the department"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "Apply to the department"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "FS-201"
+   ],
+   [
+    "4-5",
+    6,
+    "FS-201 + 202"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "4-5",
+    3,
+    "FS-301"
+   ]
+  ],
+  "Statistics": [
+   [
+    "3-5",
+    3,
+    "MA-151 or CJ-211"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "FE-001 (free elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "HS-202 for History majors; FE-001 for non-majors"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "FE-001 (free elective)"
+   ],
+   [
+    "4-5",
+    3,
+    "HS-101 or HS-102"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "EN-201 or EN-202; apply to department (listed as English)"
+    ]
+   ],
+   "SL": []
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "EN-201 or EN-202; apply to department (listed as English)"
+    ]
+   ],
+   "SL": []
+  },
+  "Language B (any)": {
+   "HL": [
+    [
+     "5",
+     6,
+     "201 + 202 of the language (listed as Second Language)"
+    ],
+    [
+     "6-7",
+     9,
+     "201 + 202 and 300A or 300B of the language (listed as Second Language)"
+    ]
+   ],
+   "SL": []
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "AN-103 (listed as Anthropology)"
+    ]
+   ],
+   "SL": []
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BM-250"
+    ]
+   ],
+   "SL": []
+  },
+  "Classical Greek": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ZZ-001"
+    ]
+   ],
+   "SL": []
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BE-200"
+    ]
+   ],
+   "SL": []
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GO-101"
+    ]
+   ],
+   "SL": []
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PS-102"
+    ]
+   ],
+   "SL": []
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HS-102 (may apply for a different 100-level course)"
+    ]
+   ],
+   "SL": []
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PL-001 Philosophy free elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PY-103"
+    ]
+   ],
+   "SL": []
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     3,
+     "BY-104"
+    ],
+    [
+     "6-7",
+     6,
+     "BY-110 + BY-111"
+    ]
+   ],
+   "SL": []
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5-6",
+     3,
+     "CE-101"
+    ],
+    [
+     "7",
+     5,
+     "CE-111, 111L, 111R"
+    ]
+   ],
+   "SL": []
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     4,
+     "CS-175 + 175L"
+    ]
+   ],
+   "SL": []
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ZZ-001"
+    ]
+   ],
+   "SL": []
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ZZ-001"
+    ]
+   ],
+   "SL": []
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5",
+     3,
+     "PH-101"
+    ],
+    [
+     "6-7",
+     4,
+     "PH-105 + 105L"
+    ]
+   ],
+   "SL": []
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HE-002"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MA-001"
+    ]
+   ],
+   "SL": []
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MA-001"
+    ]
+   ],
+   "SL": []
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "DA-001 Dance free elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CO-241"
+    ]
+   ],
+   "SL": []
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MU-001 Music free elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "TH-001 Theatre free elective"
+    ]
+   ],
+   "SL": []
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "AR-001 Arts free elective"
+    ]
+   ],
+   "SL": []
+  }
+ }
+}

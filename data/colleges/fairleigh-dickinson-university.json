@@ -1,0 +1,806 @@
+{
+ "id": "fairleigh-dickinson-university",
+ "name": "Fairleigh Dickinson University",
+ "short": "FDU",
+ "state": "NJ",
+ "groups": [
+  "njny"
+ ],
+ "type": "Private university",
+ "checked": "2026-12-23",
+ "aliases": [
+  "Fairleigh Dickinson University"
+ ],
+ "coverage": "FDU's AP and IB credit pages as posted December 2026 (the pages don't name a catalog year).",
+ "sources": [
+  {
+   "label": "FDU AP credit chart",
+   "url": "https://www.fdu.edu/academics/academic-policies/ap-exam-scores/"
+  },
+  {
+   "label": "FDU IB credit chart",
+   "url": "https://www.fdu.edu/academics/academic-policies/international-baccalaureate-courses/"
+  },
+  {
+   "label": "FDU academic policies (credit by examination)",
+   "url": "https://www.fdu.edu/academics/academic-policies/"
+  }
+ ],
+ "policy": [
+  "Send official AP scores (College Board) or your IB transcript to FDU Admissions.",
+  "Many AP exams need a 4; some give credit for a 3.",
+  "AP subject caps: History 18; Art 12; Spanish 12; Government & Politics/Human Geography 9; Biology, Calculus and Physics 8 each; Precalculus 4; Psychology 3; most other groups 3-6.",
+  "Up to 33 proficiency-exam credits may count toward some bachelor's degrees, and they apply within the first 64 credits (with some exceptions).",
+  "FDU warns that preprofessional schools may not accept AP scores in place of Biology, Chemistry or Calculus courses.",
+  "The IB chart lists 'Language A' courses without naming a language; ask FDU about a non-English Language A."
+ ],
+ "ibDiploma": "The IB page lists credit per course and doesn't mention extra credit for the Diploma.",
+ "ibNote": "The IB page covers Higher Level courses; it lists no Standard Level credit.",
+ "ap": {
+  "African American Studies": [
+   [
+    "3",
+    3,
+    "AFAM 1100"
+   ],
+   [
+    "4-5",
+    6,
+    "AFAM 1100 + AFAM 2010"
+   ]
+  ],
+  "Studio Art: Drawing": [
+   [
+    "3",
+    3,
+    "ART 1151 General Drawing I"
+   ],
+   [
+    "4-5",
+    6,
+    "ART 1151 + ART 1153 General Life Drawing I"
+   ]
+  ],
+  "Art History": [
+   [
+    "3",
+    3,
+    "ARTH 1205 Art History: Prehistory to Medieval"
+   ],
+   [
+    "4-5",
+    6,
+    "ARTH 1205 + 1206"
+   ]
+  ],
+  "Studio Art: 2-D Design": [
+   [
+    "3",
+    3,
+    "ART 1231 2 Dimensional Design"
+   ],
+   [
+    "4-5",
+    6,
+    "ART 1231 + art free elective"
+   ]
+  ],
+  "Studio Art: 3-D Design": [
+   [
+    "3",
+    3,
+    "ART 2233 3-Dimensional Design"
+   ],
+   [
+    "4-5",
+    6,
+    "ART 2233 + ART 1315 Ceramics I"
+   ]
+  ],
+  "Biology": [
+   [
+    "4",
+    4,
+    "BIOL 1233/1234/1235 Intro to Molecules, Cells, and Genes"
+   ],
+   [
+    "5",
+    4,
+    "BIOL 1233/1234/1235 + BIOL 1000 (chart lists 4 credits)"
+   ]
+  ],
+  "Calculus AB": [
+   [
+    "4-5",
+    4,
+    "MATH 1203 Calculus I"
+   ]
+  ],
+  "Calculus BC": [
+   [
+    "3-5",
+    4,
+    "MATH 1203 Calculus I + MATH 2202 Calculus II (chart lists 4 credits; confirm with college)"
+   ]
+  ],
+  "Research": [
+   [
+    "4-5",
+    3,
+    "WRIT 1003 Comp II Research and Argument"
+   ]
+  ],
+  "Seminar": [
+   [
+    "3-5",
+    3,
+    "WRIT 1800 AP Seminar"
+   ]
+  ],
+  "Business Principles & Personal Finance": [
+   [
+    "4-5",
+    3,
+    "BUSI 1000 Foundations of Business"
+   ]
+  ],
+  "Chemistry": [
+   [
+    "4-5",
+    4,
+    "CHEM 1201/1203/1211 General Chemistry I"
+   ]
+  ],
+  "Chinese Language & Culture": [
+   [
+    "3",
+    3,
+    "CHIN 1101"
+   ],
+   [
+    "4-5",
+    6,
+    "CHIN 1101 + 1102"
+   ]
+  ],
+  "Computer Science A": [
+   [
+    "3-5",
+    3,
+    "CSCI 1201 Computer Programming I"
+   ]
+  ],
+  "Computer Science Principles": [
+   [
+    "3-5",
+    3,
+    "CSCI 1145 Computer Science Fundamentals"
+   ]
+  ],
+  "Microeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 2001"
+   ]
+  ],
+  "Macroeconomics": [
+   [
+    "4-5",
+    3,
+    "ECON 2102"
+   ]
+  ],
+  "Environmental Science": [
+   [
+    "4-5",
+    4,
+    "ENVR 1000 Environmental Science"
+   ]
+  ],
+  "English Language & Composition": [
+   [
+    "4-5",
+    3,
+    "WRIT 1002 Composition I"
+   ]
+  ],
+  "English Literature & Composition": [
+   [
+    "4-5",
+    3,
+    "WRIT 1500"
+   ]
+  ],
+  "French Language & Culture": [
+   [
+    "3",
+    3,
+    "FREN 1001"
+   ],
+   [
+    "4-5",
+    6,
+    "FREN 1001 + 1002"
+   ]
+  ],
+  "German Language & Culture": [
+   [
+    "3",
+    3,
+    "GERM 1001"
+   ],
+   [
+    "4-5",
+    6,
+    "GERM 1001 + 1002"
+   ]
+  ],
+  "US Government & Politics": [
+   [
+    "4-5",
+    3,
+    "GOVT 1000 American Government & Politics"
+   ]
+  ],
+  "Human Geography": [
+   [
+    "4-5",
+    3,
+    "GEOG 1102 Geography and World Issues"
+   ]
+  ],
+  "Comparative Government & Politics": [
+   [
+    "4-5",
+    3,
+    "GOVT 2231"
+   ]
+  ],
+  "US History": [
+   [
+    "3",
+    3,
+    "HIST 1130"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 1130 + 1131"
+   ]
+  ],
+  "European History": [
+   [
+    "3",
+    3,
+    "HIST 1170"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 1170 + 1171"
+   ]
+  ],
+  "World History: Modern": [
+   [
+    "3",
+    3,
+    "HIST 1150"
+   ],
+   [
+    "4-5",
+    6,
+    "HIST 1150 + 1151"
+   ]
+  ],
+  "Italian Language & Culture": [
+   [
+    "3",
+    3,
+    "ITAL 1001"
+   ],
+   [
+    "4-5",
+    6,
+    "ITAL 1001 + 1002"
+   ]
+  ],
+  "Japanese Language & Culture": [
+   [
+    "3",
+    3,
+    "JAPN 1001"
+   ],
+   [
+    "4-5",
+    6,
+    "JAPN 1001 + Beginning Japanese II"
+   ]
+  ],
+  "Latin": [
+   [
+    "3",
+    3,
+    "LATN 1101"
+   ],
+   [
+    "4-5",
+    6,
+    "LATN 1101 + 1102"
+   ]
+  ],
+  "Music Theory": [
+   [
+    "3",
+    3,
+    "MUSIC 2221 (chart lists only a score of 3; ask FDU about a 4 or 5)"
+   ]
+  ],
+  "Physics 1": [
+   [
+    "4-5",
+    4,
+    "PHYS 2101 + lab PHYS 2201"
+   ]
+  ],
+  "Physics 2": [
+   [
+    "4-5",
+    4,
+    "PHYS 2101 + lab PHYS 2201 (same courses as Physics 1)"
+   ]
+  ],
+  "Physics C: Mechanics": [
+   [
+    "4-5",
+    4,
+    "PHYS 2203 + lab PHYS 2201"
+   ]
+  ],
+  "Physics C: Electricity & Magnetism": [
+   [
+    "4-5",
+    4,
+    "PHYS 2203 + lab PHYS 2201"
+   ]
+  ],
+  "Precalculus": [
+   [
+    "4-5",
+    4,
+    "MATH 1107 Precalculus"
+   ]
+  ],
+  "Psychology": [
+   [
+    "4-5",
+    3,
+    "PSYC 1201 General Psychology"
+   ]
+  ],
+  "Spanish Language & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 1001"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 1001 + 1002"
+   ]
+  ],
+  "Spanish Literature & Culture": [
+   [
+    "3",
+    3,
+    "SPAN 3551"
+   ],
+   [
+    "4-5",
+    6,
+    "SPAN 3551 + 3552"
+   ]
+  ],
+  "Statistics": [
+   [
+    "4-5",
+    3,
+    "MATH 2337 Applied Statistics I"
+   ]
+  ]
+ },
+ "ib": {
+  "English A: Language & Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "LITS 1100 + 1001 (listed as Language A: Language and Literature)"
+    ]
+   ]
+  },
+  "English A: Literature": {
+   "HL": [
+    [
+     "5-7",
+     6,
+     "LITS 1100 + 1001 (listed as Language A: Literature)"
+    ]
+   ]
+  },
+  "Literature and Performance": {
+   "SL": [
+    [
+     "5-7",
+     3,
+     "THEAH 1103 Intro to Theater (listed as Language and Performance) — FDU lists this on its Higher Level page, but IB offers Literature and Performance at SL only; confirm with FDU"
+    ]
+   ]
+  },
+  "Arabic B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "ARAB 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "ARAB 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "ARAB 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "Chinese B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "CHIN 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "CHIN 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "CHIN 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "French B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "FREN 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "FREN 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "FREN 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "German B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "GERM 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "GERM 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "GERM 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "Italian B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "ITAL 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "ITAL 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "ITAL 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "Japanese B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "JAPN 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "JAPN 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "JAPN 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "Spanish B": {
+   "HL": [
+    [
+     "5",
+     6,
+     "SPAN 1101, 1102 Elementary I and II"
+    ],
+    [
+     "6",
+     9,
+     "SPAN 1101, 1102, 2103 (adds Intermediate I)"
+    ],
+    [
+     "7",
+     12,
+     "SPAN 1101, 1102, 2103, 2104 (adds Intermediate I and II)"
+    ]
+   ]
+  },
+  "Latin": {
+   "HL": [
+    [
+     "5",
+     6,
+     "LATN 1101, 1102 Elementary Latin I and II (chart lists only a score of 5; ask FDU about a 6 or 7)"
+    ]
+   ]
+  },
+  "Business Management": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BUSI 1111 Principles of Management"
+    ]
+   ]
+  },
+  "Economics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ECON 2001 Intro to Microeconomics"
+    ]
+   ]
+  },
+  "History": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "HIST 1151 World History Since 1500"
+    ]
+   ]
+  },
+  "Digital Society": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "INFO 1201 Information Technology"
+    ]
+   ]
+  },
+  "Philosophy": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PHIL 1102 Introduction to Philosophy"
+    ]
+   ]
+  },
+  "Psychology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "PSYC 1201 General Psychology"
+    ]
+   ]
+  },
+  "Social & Cultural Anthropology": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ANTH 1202 Cultural Anthropology"
+    ]
+   ]
+  },
+  "Geography": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GEOG 1102 Geography and World Issues"
+    ]
+   ]
+  },
+  "Global Politics": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "GOVT 1000 Global Politics"
+    ]
+   ]
+  },
+  "Biology": {
+   "HL": [
+    [
+     "5",
+     4,
+     "BIOL 1201/1203 Biological Diversity"
+    ],
+    [
+     "6-7",
+     4,
+     "BIOL 1202/1204 Intro to Molecules, Cells and Genes"
+    ]
+   ]
+  },
+  "Chemistry": {
+   "HL": [
+    [
+     "5",
+     4,
+     "CHEM 1201/03 General Chemistry I and lab"
+    ],
+    [
+     "6-7",
+     4,
+     "CHEM 1202/04 General Chemistry II and lab"
+    ]
+   ]
+  },
+  "Physics": {
+   "HL": [
+    [
+     "5",
+     4,
+     "PHYS 1001/1011 General Physics I and lab"
+    ],
+    [
+     "6-7",
+     4,
+     "PHYS 1002/1012 General Physics II and lab"
+    ]
+   ]
+  },
+  "Design Technology": {
+   "HL": [
+    [
+     "5",
+     3,
+     "ENGR 1301 Engineering Practices, Graphics, and Design (chart lists only a score of 5; ask FDU about a 6 or 7)"
+    ]
+   ]
+  },
+  "Environmental Systems & Societies": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "BIOL 1070/1071 Ecosystems and Environmental Science"
+    ]
+   ]
+  },
+  "Computer Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CSCI 1205 Intro to Computer Programming"
+    ]
+   ]
+  },
+  "Sports, Exercise & Health Science": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "SPAD 2013 Exercise Sci Sports Admin Prof"
+    ]
+   ]
+  },
+  "Math: Analysis & Approaches": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MATH 1128 Math Methods"
+    ]
+   ]
+  },
+  "Math: Applications & Interpretation": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MATH 1128 Math Methods"
+    ]
+   ]
+  },
+  "Dance": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "DAN 1320 Beginning Dance"
+    ]
+   ]
+  },
+  "Visual Arts": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "ART 1201 Drawing I"
+    ]
+   ]
+  },
+  "Film": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "CINE 1501 Intro to Cinematic Storytelling"
+    ]
+   ]
+  },
+  "Music": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "MUSIC 2221 Fundamentals of Music Theory"
+    ]
+   ]
+  },
+  "Theatre": {
+   "HL": [
+    [
+     "5-7",
+     3,
+     "THEAH 1201 Theater Through the Ages"
+    ]
+   ]
+  }
+ }
+}
